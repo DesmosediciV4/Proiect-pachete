@@ -1,0 +1,1501 @@
+order_id,order_date,city,customer_id,customer_age,customer_gender,loyalty_tier,product_category,quantity,unit_price,discount_pct,order_value,payment_method,delivery_type,delivery_time_days,returned,rating
+100793,2024-01-01,Constanta,20773,31.0,M,Business,Telefoane,4,2758.93,25,8276.79,Rate online,Curier,3.8,1,4.0
+100651,2024-01-01,Constanta,20040,36.0,M,Standard,Laptopuri,1,5212.39,15,4430.54,Card,Easybox,3.5,0,4.4
+100690,2024-01-01,Craiova,20630,37.0,F,Standard,Gaming,3,2434.56,5,6938.49,Card,Easybox,2.7,0,4.7
+100418,2024-01-02,Constanta,20773,33.0,M,Standard,Fashion,1,384.42,10,345.98,Rate online,Curier,1.9,0,5.0
+100119,2024-01-02,Brasov,20610,35.0,M,Genius,Laptopuri,3,6969.2,10,18816.85,Ramburs,Curier,1.4,0,5.0
+101087,2024-01-03,Cluj-Napoca,20448,36.0,F,Business,Fashion,2,220.43,0,440.86,Ramburs,Curier,3.2,0,4.9
+100850,2024-01-03,Bucuresti,20552,30.0,M,Standard,Casa si gradina,1,130.88,10,117.8,Rate online,Easybox,3.2,0,4.5
+100419,2024-01-04,Craiova,20603,51.0,F,Standard,Telefoane,4,2717.88,10,9784.37,Card,Curier,3.1,0,4.7
+100356,2024-01-04,Brasov,20671,34.0,M,Standard,Gaming,2,2597.25,0,5194.49,Transfer,Ridicare showroom,2.0,0,4.4
+100493,2024-01-05,Constanta,20585,39.0,F,Standard,TV,2,2558.94,10,4606.1,Ramburs,Easybox,3.0,0,4.5
+100348,2024-01-05,Bucuresti,20319,37.0,F,Genius,Telefoane,4,2873.78,10,10345.6,Rate online,Curier,2.0,0,4.2
+100917,2024-01-06,Iasi,20231,21.0,M,Standard,Electrocasnice,1,645.88,15,549.0,Card,Easybox,2.1,0,4.5
+101357,2024-01-06,Constanta,20776,51.0,M,Business,Gaming,2,1803.04,0,3606.08,Ramburs,Ridicare showroom,4.1,0,3.8
+100899,2024-01-06,Bucuresti,20793,39.0,F,Standard,Telefoane,4,958.53,5,3642.4,Card,Easybox,1.8,0,4.7
+100570,2024-01-06,Bucuresti,20714,36.0,F,Standard,Gaming,1,1435.68,10,1292.11,Card,Easybox,1.0,0,4.6
+100427,2024-01-07,Timisoara,20188,28.0,M,Standard,Telefoane,4,1803.19,10,6491.47,Transfer,Curier,2.4,0,4.2
+101023,2024-01-08,Oradea,20672,47.0,M,Genius,Casa si gradina,3,578.52,0,1735.56,Rate online,Easybox,2.3,0,4.5
+100684,2024-01-08,Sibiu,20758,53.0,F,Business,Laptopuri,4,2538.94,5,9647.97,Card,Curier,2.5,0,4.8
+100876,2024-01-09,Bucuresti,20651,43.0,F,Genius,Casa si gradina,2,294.92,10,530.86,Rate online,Curier,1.0,0,4.6
+101500,2024-01-09,Iasi,20116,39.0,M,Genius,TV,1,1592.32,20,1273.86,Ramburs,Curier,2.3,0,4.9
+100089,2024-01-10,Sibiu,20395,27.0,F,Standard,Telefoane,2,1596.31,15,2713.72,Card,Ridicare showroom,2.3,0,
+100790,2024-01-10,Iasi,20568,35.0,M,Genius,Gaming,3,936.93,5,2670.26,Rate online,Ridicare showroom,3.8,0,4.6
+100912,2024-01-10,Iasi,20603,26.0,F,Standard,Fashion,4,489.33,20,1565.85,Card,Easybox,1.9,0,4.9
+100798,2024-01-12,Craiova,20666,21.0,M,Standard,Telefoane,3,659.75,5,1880.28,Ramburs,Easybox,3.0,0,5.0
+100436,2024-01-13,Bucuresti,20076,38.0,M,Standard,Telefoane,1,880.35,15,748.3,Card,Easybox,2.4,0,5.0
+100073,2024-01-13,Constanta,20358,32.0,M,Standard,Fashion,3,311.91,10,842.15,Card,Curier,1.3,0,4.4
+100703,2024-01-14,Brasov,20288,29.0,F,Standard,Electrocasnice,3,1468.41,15,3744.45,Rate online,Curier,2.8,0,4.4
+100439,2024-01-14,Constanta,20101,39.0,M,Standard,Fashion,1,183.14,0,183.14,Ramburs,Curier,2.5,0,4.7
+100930,2024-01-17,Iasi,20552,,M,Standard,TV,4,4229.4,20,13534.07,Card,Curier,1.5,0,4.5
+100608,2024-01-17,Timisoara,20539,31.0,M,Standard,Electrocasnice,4,1591.01,5,6045.84,Card,Curier,3.4,0,4.6
+100106,2024-01-17,Timisoara,20096,29.0,M,Genius,TV,3,2304.83,5,6568.76,Transfer,Easybox,1.0,1,4.2
+101408,2024-01-17,Constanta,20027,19.0,F,Genius,Electrocasnice,3,422.0,10,1139.4,Card,Easybox,3.9,0,4.2
+100963,2024-01-17,Cluj-Napoca,20276,27.0,F,Genius,Electrocasnice,2,463.01,10,833.42,Card,Ridicare showroom,2.3,0,4.7
+100032,2024-01-18,Ploiesti,20628,28.0,F,Business,Casa si gradina,3,265.46,20,637.1,Ramburs,Easybox,3.5,0,4.4
+101054,2024-01-18,Brasov,20455,34.0,M,Standard,Electrocasnice,1,1537.5,10,1383.75,Rate online,Curier,2.6,0,4.8
+101010,2024-01-18,Brasov,20351,23.0,M,Standard,Gaming,3,1759.45,20,4222.67,Transfer,Ridicare showroom,2.7,0,4.5
+101331,2024-01-18,Iasi,20446,37.0,F,Business,Fashion,2,173.22,0,346.44,Rate online,Easybox,1.8,0,4.6
+100849,2024-01-18,Brasov,20279,34.0,M,Standard,Electrocasnice,2,461.16,5,876.21,Card,Easybox,1.7,0,4.2
+101265,2024-01-19,Constanta,20764,20.0,F,Standard,Gaming,3,420.27,5,1197.77,Rate online,Curier,2.1,0,5.0
+101295,2024-01-19,Cluj-Napoca,20034,40.0,M,Standard,Laptopuri,1,6202.31,5,5892.2,Rate online,Curier,2.2,0,4.9
+100400,2024-01-19,Oradea,20028,39.0,F,Genius,Laptopuri,4,2085.66,10,7508.38,Card,Curier,2.2,0,5.0
+100417,2024-01-19,Constanta,20635,22.0,F,Genius,Electrocasnice,1,1174.98,0,1174.98,Card,Curier,2.1,0,4.7
+100578,2024-01-20,Craiova,20603,,M,Standard,Gaming,1,688.24,15,585.0,Card,Ridicare showroom,3.3,0,4.5
+101028,2024-01-20,Bucuresti,20380,52.0,F,Standard,Laptopuri,4,6492.95,0,25971.79,Ramburs,Curier,2.2,0,5.0
+100657,2024-01-20,Iasi,20351,29.0,M,Genius,Fashion,4,121.11,20,387.56,Card,Ridicare showroom,4.0,0,4.3
+100087,2024-01-20,Iasi,20434,30.0,F,Genius,TV,2,2578.56,15,4383.56,Rate online,Easybox,2.7,0,4.4
+100843,2024-01-21,Constanta,20414,49.0,M,Business,Gaming,2,1960.52,15,3332.88,Card,Easybox,3.5,1,4.3
+100673,2024-01-22,Craiova,20414,38.0,M,Standard,Casa si gradina,2,753.48,10,1356.27,Ramburs,Easybox,2.0,1,4.5
+100289,2024-01-22,Constanta,20420,18.0,M,Standard,Gaming,2,2262.56,5,4298.87,Card,Ridicare showroom,2.2,0,4.6
+101079,2024-01-23,Timisoara,20109,18.0,F,Genius,TV,1,1689.16,15,1435.78,Ramburs,Ridicare showroom,4.3,0,4.6
+101139,2024-01-23,Constanta,20676,23.0,M,Standard,Electrocasnice,1,1378.67,10,1240.8,Ramburs,Easybox,2.8,0,4.5
+100393,2024-01-24,Bucuresti,20020,24.0,M,Genius,Gaming,2,1551.86,0,3103.71,Card,Curier,1.3,0,4.6
+101173,2024-01-25,Bucuresti,20366,28.0,F,Genius,Telefoane,4,1974.99,5,7504.95,Card,Curier,1.0,0,5.0
+100262,2024-01-25,Bucuresti,20296,25.0,F,Business,Fashion,2,151.04,0,302.07,Transfer,Easybox,3.2,0,4.0
+100236,2024-01-25,Bucuresti,20678,53.0,M,Standard,Fashion,3,393.35,0,1180.05,Card,Curier,3.6,0,5.0
+100488,2024-01-26,Bucuresti,20393,42.0,F,Genius,Telefoane,2,3063.83,20,4902.13,Rate online,Easybox,1.0,0,5.0
+100606,2024-01-26,Bucuresti,20292,48.0,F,Standard,Fashion,2,378.35,15,643.2,Card,Easybox,1.0,0,4.5
+101032,2024-01-27,Bucuresti,20320,24.0,M,Standard,TV,4,3756.85,25,11270.55,Rate online,Curier,1.8,0,4.9
+100381,2024-01-28,Bucuresti,20614,22.0,M,Standard,Gaming,2,1437.93,15,2444.48,Ramburs,Curier,2.0,0,5.0
+101205,2024-01-29,Timisoara,20764,36.0,M,Standard,Electrocasnice,1,1236.95,5,1175.1,Rate online,Curier,2.3,0,4.7
+100926,2024-01-30,Ploiesti,20595,22.0,M,Standard,Telefoane,1,3185.09,0,3185.09,Transfer,Curier,2.5,0,4.6
+100637,2024-01-31,Brasov,20009,53.0,F,Genius,TV,1,2458.33,5,2335.41,Card,Curier,2.6,0,4.4
+100966,2024-01-31,Sibiu,20150,31.0,F,Genius,Gaming,4,1974.94,5,7504.77,Rate online,Curier,3.4,0,4.7
+101468,2024-01-31,Sibiu,20480,28.0,F,Standard,Telefoane,3,1548.82,0,4646.47,Card,Ridicare showroom,2.4,1,4.4
+100743,2024-02-01,Bucuresti,20627,54.0,F,Genius,Fashion,3,234.93,25,528.59,Card,Easybox,1.0,0,4.6
+100059,2024-02-01,Bucuresti,20036,36.0,M,Standard,Electrocasnice,3,1153.75,20,2769.0,Card,Curier,2.1,0,4.3
+101097,2024-02-01,Bucuresti,20639,42.0,F,Genius,Telefoane,1,828.32,0,828.32,Rate online,Ridicare showroom,1.0,0,5.0
+101179,2024-02-03,Craiova,20419,55.0,F,Genius,Telefoane,2,3258.9,15,5540.13,Card,Easybox,2.1,0,4.8
+101323,2024-02-03,Iasi,20268,49.0,M,Standard,Electrocasnice,4,417.57,10,1503.24,Ramburs,Easybox,3.0,0,4.4
+100804,2024-02-04,Constanta,20767,39.0,F,Standard,Gaming,4,1392.21,15,4733.5,Rate online,Easybox,1.7,0,4.9
+101441,2024-02-05,Sibiu,20260,24.0,M,Standard,Telefoane,1,4150.52,10,3735.46,Card,Ridicare showroom,2.3,0,4.7
+100559,2024-02-05,Timisoara,20454,18.0,F,Genius,Gaming,4,557.67,20,1784.53,Card,Easybox,1.4,0,5.0
+101232,2024-02-07,Brasov,20681,45.0,F,Standard,Gaming,3,952.08,5,2713.44,Card,Curier,2.7,0,4.4
+100781,2024-02-08,Sibiu,20622,25.0,F,Genius,Telefoane,4,2054.82,15,6986.4,Transfer,Ridicare showroom,2.6,0,4.6
+100512,2024-02-08,Craiova,20357,38.0,M,Standard,Fashion,4,200.37,20,641.18,Ramburs,Ridicare showroom,1.3,1,4.7
+101490,2024-02-08,Bucuresti,20600,35.0,F,Genius,Gaming,1,1684.46,10,1516.01,Rate online,Easybox,1.9,0,4.7
+101239,2024-02-08,Bucuresti,20611,31.0,F,Genius,Telefoane,2,3114.77,20,4983.64,Card,Curier,2.5,1,4.8
+100737,2024-02-09,Iasi,20688,39.0,M,Standard,Telefoane,2,1004.94,15,1708.4,Card,Curier,1.5,0,5.0
+101208,2024-02-09,Bucuresti,20635,,M,Business,Gaming,1,790.38,5,750.86,Ramburs,Easybox,1.7,0,4.8
+101011,2024-02-10,Craiova,20403,18.0,M,Genius,TV,1,3050.4,10,2745.36,Ramburs,Curier,2.8,0,
+100224,2024-02-10,Timisoara,20490,28.0,M,Standard,Casa si gradina,2,832.58,5,1581.9,Card,Easybox,2.8,0,4.6
+100639,2024-02-11,Bucuresti,20764,35.0,M,Standard,Fashion,4,401.2,15,1364.07,Card,Easybox,1.6,0,4.9
+100629,2024-02-11,Brasov,20349,36.0,M,Business,Gaming,2,460.87,20,737.39,Card,Ridicare showroom,3.2,0,4.7
+101429,2024-02-11,Cluj-Napoca,20745,35.0,F,Standard,Fashion,4,233.38,10,840.16,Card,Curier,2.2,0,4.3
+100424,2024-02-12,Bucuresti,20210,41.0,M,Business,Electrocasnice,3,799.58,5,2278.81,Card,Easybox,2.1,0,4.9
+100607,2024-02-12,Cluj-Napoca,20305,34.0,M,Standard,Fashion,4,379.71,25,1139.12,Rate online,Curier,2.4,0,4.6
+101391,2024-02-12,Iasi,20268,25.0,M,Standard,Casa si gradina,4,290.51,10,1045.84,Card,Easybox,1.6,0,4.4
+100480,2024-02-12,Craiova,20609,32.0,M,Standard,Laptopuri,2,2919.27,5,5546.61,Card,Easybox,2.7,1,
+100974,2024-02-13,Brasov,20524,31.0,M,Standard,Casa si gradina,3,775.68,10,2094.34,Card,Easybox,1.7,1,4.8
+100169,2024-02-13,Bucuresti,20457,49.0,M,Business,Telefoane,4,686.98,15,2335.74,Card,Easybox,1.8,0,4.8
+101392,2024-02-14,Iasi,20500,38.0,M,Standard,Fashion,2,492.14,10,885.85,Card,Curier,1.6,0,4.6
+100142,2024-02-14,Timisoara,20264,41.0,M,Genius,Gaming,1,479.8,15,407.83,Card,Easybox,2.6,0,4.5
+100707,2024-02-14,Bucuresti,20260,26.0,F,Standard,Fashion,1,381.59,0,381.59,Card,Easybox,1.6,1,4.1
+100228,2024-02-15,Timisoara,20419,34.0,M,Genius,Gaming,3,2282.99,0,6848.96,Card,Ridicare showroom,2.9,0,5.0
+100057,2024-02-15,Brasov,20391,,M,Genius,Laptopuri,1,6636.02,15,5640.61,Card,Easybox,1.8,0,4.9
+100972,2024-02-15,Iasi,20746,44.0,M,Genius,Electrocasnice,3,1430.14,10,3861.37,Card,Curier,3.6,0,4.8
+100387,2024-02-15,Brasov,20099,28.0,M,Standard,TV,2,1708.9,10,3076.03,Rate online,Easybox,2.6,0,5.0
+101186,2024-02-15,Ploiesti,20478,35.0,F,Standard,Fashion,4,390.45,0,1561.81,Rate online,Ridicare showroom,1.3,0,4.8
+101430,2024-02-15,Bucuresti,20551,40.0,M,Genius,Laptopuri,4,5425.87,10,19533.12,Ramburs,Ridicare showroom,2.6,0,4.3
+100455,2024-02-15,Timisoara,20281,39.0,F,Genius,Electrocasnice,2,1482.38,15,2520.04,Rate online,Ridicare showroom,2.6,0,4.8
+101076,2024-02-17,Bucuresti,20455,35.0,M,Standard,Telefoane,3,2793.69,10,7542.96,Ramburs,Curier,,1,4.6
+100514,2024-02-17,Iasi,20352,30.0,M,Standard,Telefoane,1,2131.99,15,1812.19,Transfer,Easybox,1.6,0,4.5
+100461,2024-02-17,Iasi,20582,42.0,M,Genius,Gaming,1,1694.63,15,1440.44,Card,Curier,2.1,0,5.0
+100944,2024-02-18,Iasi,20342,23.0,F,Standard,Laptopuri,2,4605.08,20,7368.12,Rate online,Easybox,1.9,0,4.4
+100338,2024-02-19,Iasi,20295,24.0,M,Standard,TV,1,2927.78,10,2635.0,Ramburs,Ridicare showroom,,0,4.9
+101410,2024-02-19,Iasi,20142,22.0,F,Standard,TV,1,3471.25,5,3297.68,Card,Curier,3.1,0,4.9
+100405,2024-02-20,Iasi,20296,40.0,M,Business,Casa si gradina,4,888.54,10,3198.73,Ramburs,Easybox,2.4,0,4.2
+100238,2024-02-20,Bucuresti,20793,37.0,F,Business,Fashion,2,170.69,10,307.24,Transfer,Curier,3.1,0,4.5
+100797,2024-02-21,Craiova,20673,22.0,F,Standard,Electrocasnice,1,1260.6,25,945.45,Card,Ridicare showroom,1.4,0,4.9
+101201,2024-02-21,Bucuresti,20110,30.0,F,Business,Gaming,3,1868.57,5,5325.42,Card,Ridicare showroom,1.8,0,4.7
+101361,2024-02-22,Ploiesti,20286,34.0,M,Genius,TV,1,2857.71,0,2857.71,Card,Easybox,2.1,0,4.8
+100931,2024-02-22,Bucuresti,20602,23.0,F,Standard,Telefoane,1,3564.33,25,2673.25,Rate online,Ridicare showroom,2.2,0,4.7
+100386,2024-02-23,Iasi,20484,19.0,M,Genius,Casa si gradina,3,529.88,0,1589.64,Card,Easybox,2.5,0,4.3
+101096,2024-02-24,Sibiu,20323,34.0,M,Business,Laptopuri,4,6549.26,5,24887.17,Ramburs,Easybox,1.0,1,4.1
+101350,2024-02-24,Constanta,20144,34.0,M,Business,Electrocasnice,4,820.59,20,2625.88,Ramburs,Ridicare showroom,2.8,0,4.4
+100664,2024-02-25,Constanta,20554,45.0,M,Genius,Electrocasnice,2,881.38,0,1762.76,Rate online,Curier,1.8,0,4.6
+100927,2024-02-25,Bucuresti,20369,54.0,M,Standard,Telefoane,2,753.9,0,1507.79,Card,Curier,3.5,0,4.4
+101218,2024-02-26,Cluj-Napoca,20256,24.0,M,Standard,Gaming,1,2578.55,5,2449.62,Ramburs,Curier,2.2,0,4.6
+100002,2024-02-26,Bucuresti,20775,37.0,F,Genius,Laptopuri,4,6795.05,10,24462.19,Ramburs,Curier,1.4,1,4.3
+100144,2024-02-26,Cluj-Napoca,20429,43.0,F,Genius,Gaming,4,721.32,10,2596.76,Card,Curier,2.6,1,4.1
+100173,2024-02-27,Constanta,20442,38.0,F,Standard,Telefoane,4,3311.88,5,12585.13,Card,Ridicare showroom,2.1,0,4.8
+100773,2024-02-27,Sibiu,20672,39.0,F,Standard,Gaming,4,2023.24,15,6879.02,Ramburs,Easybox,2.0,0,4.0
+100250,2024-02-27,Oradea,20337,34.0,F,Standard,Laptopuri,1,4137.57,5,3930.69,Rate online,Easybox,3.2,0,4.2
+100615,2024-02-28,Craiova,20751,45.0,M,Genius,Telefoane,1,552.26,15,469.42,Ramburs,Easybox,1.3,0,5.0
+100623,2024-02-28,Iasi,20439,33.0,M,Standard,Casa si gradina,4,463.16,10,1667.38,Card,Easybox,3.5,1,4.3
+101002,2024-03-02,Ploiesti,20177,47.0,M,Standard,Laptopuri,2,5351.68,10,9633.02,Card,Ridicare showroom,3.3,0,4.8
+100231,2024-03-04,Constanta,20158,33.0,F,Standard,Electrocasnice,2,1531.44,0,3062.87,Card,Easybox,2.2,0,4.2
+100617,2024-03-06,Bucuresti,20399,,M,Business,Fashion,2,191.12,10,344.02,Rate online,Curier,2.7,0,4.7
+100893,2024-03-07,Iasi,20437,32.0,F,Standard,Telefoane,1,1829.06,10,1646.15,Card,Easybox,1.6,0,5.0
+100019,2024-03-07,Timisoara,20651,35.0,F,Genius,Fashion,4,144.86,15,492.52,Rate online,Easybox,3.0,0,4.7
+101006,2024-03-08,Craiova,20557,43.0,M,Standard,Laptopuri,1,2077.29,10,1869.56,Card,Ridicare showroom,2.8,0,4.3
+100745,2024-03-08,Sibiu,20250,,F,Standard,Gaming,4,1156.92,5,4396.28,Ramburs,Ridicare showroom,1.0,0,4.9
+100662,2024-03-10,Craiova,20261,27.0,F,Standard,Casa si gradina,4,444.78,0,1779.11,Ramburs,Ridicare showroom,3.4,0,4.1
+101284,2024-03-10,Oradea,20003,52.0,F,Business,TV,1,2605.64,10,2345.08,Card,Curier,2.6,0,5.0
+101119,2024-03-11,Sibiu,20724,47.0,M,Standard,Telefoane,2,3545.35,10,6381.63,Card,Curier,1.3,0,4.5
+101376,2024-03-11,Brasov,20340,62.0,F,Genius,Electrocasnice,4,620.99,0,2483.97,Rate online,Easybox,1.6,0,5.0
+100970,2024-03-11,Bucuresti,20459,44.0,F,Genius,Telefoane,3,1752.79,0,5258.37,Card,Ridicare showroom,2.5,0,4.3
+101367,2024-03-11,Bucuresti,20334,34.0,M,Standard,Telefoane,3,2018.63,10,5450.31,Rate online,Ridicare showroom,1.9,1,4.6
+100364,2024-03-11,Bucuresti,20119,31.0,M,Standard,Electrocasnice,2,1008.47,10,1815.24,Rate online,Curier,2.1,0,5.0
+100157,2024-03-11,Bucuresti,20778,43.0,M,Standard,Telefoane,1,1331.35,15,1131.65,Card,Easybox,1.4,0,4.4
+100817,2024-03-12,Brasov,20457,18.0,M,Standard,Casa si gradina,4,326.9,15,1111.45,Transfer,Curier,1.4,1,5.0
+100138,2024-03-12,Brasov,20796,24.0,F,Standard,Gaming,3,2419.87,20,5807.68,Ramburs,Curier,2.5,0,4.7
+100510,2024-03-12,Iasi,20665,38.0,F,Standard,Electrocasnice,1,1209.42,5,1148.95,Card,Curier,1.5,0,5.0
+101075,2024-03-13,Bucuresti,20322,26.0,M,Standard,Fashion,3,308.99,10,834.26,Ramburs,Easybox,1.0,0,4.8
+101347,2024-03-14,Cluj-Napoca,20761,24.0,M,Standard,Laptopuri,1,3009.28,15,2557.88,Card,Ridicare showroom,,0,4.9
+101338,2024-03-14,Craiova,20573,35.0,M,Standard,Gaming,2,885.6,10,1594.09,Ramburs,Easybox,1.6,0,4.3
+100081,2024-03-15,Bucuresti,20606,24.0,M,Genius,TV,4,4759.6,10,17134.55,Card,Ridicare showroom,1.3,0,5.0
+101263,2024-03-16,Brasov,20292,38.0,F,Genius,Telefoane,4,871.93,5,3313.34,Rate online,Curier,2.7,0,5.0
+101322,2024-03-16,Cluj-Napoca,20675,29.0,M,Genius,Gaming,1,1845.99,5,1753.69,Rate online,Curier,2.2,0,4.7
+101083,2024-03-16,Oradea,20624,28.0,M,Standard,Casa si gradina,3,199.76,15,509.39,Card,Curier,2.1,0,4.8
+101421,2024-03-16,Ploiesti,20269,51.0,M,Standard,TV,3,5197.56,15,13253.78,Card,Curier,2.9,0,4.5
+101170,2024-03-17,Craiova,20633,21.0,F,Business,Electrocasnice,4,934.09,10,3362.73,Card,Curier,1.2,0,4.6
+100516,2024-03-17,Cluj-Napoca,20125,41.0,M,Business,Telefoane,2,2430.94,10,4375.7,Card,Easybox,2.0,1,4.5
+100048,2024-03-17,Cluj-Napoca,20131,55.0,M,Genius,Telefoane,3,3281.59,15,8368.05,Card,Curier,3.2,0,4.8
+101355,2024-03-18,Timisoara,20798,27.0,F,Genius,Fashion,4,398.38,20,1274.8,Card,Easybox,,0,4.6
+101074,2024-03-18,Brasov,20633,49.0,M,Business,Casa si gradina,1,1174.81,15,998.59,Ramburs,Ridicare showroom,3.1,0,4.7
+100939,2024-03-18,Craiova,20795,38.0,F,Genius,Casa si gradina,4,668.27,20,2138.45,Transfer,Curier,3.0,1,4.7
+101342,2024-03-18,Bucuresti,20139,60.0,M,Standard,Fashion,2,261.86,15,445.16,Card,Easybox,1.5,0,
+101407,2024-03-18,Bucuresti,20540,50.0,M,Genius,Casa si gradina,4,1358.28,5,5161.46,Card,Ridicare showroom,1.0,0,4.9
+101495,2024-03-18,Brasov,20066,23.0,F,Standard,Laptopuri,4,4727.66,10,17019.56,Card,Easybox,1.9,0,5.0
+100336,2024-03-19,Brasov,20700,23.0,M,Business,Gaming,1,473.69,20,378.95,Transfer,Curier,2.6,0,4.8
+101091,2024-03-19,Cluj-Napoca,20236,27.0,M,Standard,Telefoane,3,3340.35,20,8016.83,Card,Curier,2.9,0,4.5
+100372,2024-03-19,Bucuresti,20209,41.0,M,Standard,Telefoane,1,2127.29,15,1808.2,Transfer,Easybox,1.0,0,4.3
+101368,2024-03-20,Bucuresti,20706,35.0,M,Genius,Electrocasnice,2,1046.17,15,1778.48,Card,Ridicare showroom,3.2,0,4.2
+100655,2024-03-20,Bucuresti,20451,19.0,F,Standard,Fashion,1,333.01,10,299.71,Rate online,Curier,1.0,0,5.0
+100760,2024-03-21,Sibiu,20047,38.0,F,Genius,Gaming,4,1258.38,5,4781.85,Card,Ridicare showroom,,0,4.5
+100560,2024-03-21,Iasi,20792,49.0,M,Standard,Gaming,1,371.55,10,334.39,Ramburs,Easybox,2.5,0,4.6
+101383,2024-03-22,Timisoara,20624,38.0,M,Standard,Gaming,1,1541.73,5,1464.65,Card,Easybox,4.5,0,4.5
+100334,2024-03-23,Cluj-Napoca,20418,,M,Standard,Fashion,1,155.97,5,148.17,Card,Ridicare showroom,3.4,0,4.3
+101427,2024-03-23,Cluj-Napoca,20149,33.0,F,Standard,Electrocasnice,3,1205.0,5,3434.25,Card,Curier,2.8,0,4.6
+100960,2024-03-23,Sibiu,20006,42.0,M,Business,Gaming,3,1489.39,5,4244.76,Card,Curier,2.0,0,4.8
+100766,2024-03-24,Cluj-Napoca,20177,54.0,F,Genius,Electrocasnice,4,508.2,5,1931.18,Ramburs,Ridicare showroom,2.8,0,4.6
+100968,2024-03-25,Cluj-Napoca,20395,39.0,M,Standard,Telefoane,3,2695.79,10,7278.63,Card,Curier,3.2,0,4.5
+101104,2024-03-25,Cluj-Napoca,20591,34.0,M,Business,Fashion,3,396.45,0,1189.36,Card,Easybox,1.6,0,4.7
+101175,2024-03-26,Constanta,20406,27.0,M,Standard,Gaming,1,1617.7,10,1455.93,Rate online,Easybox,2.3,0,4.4
+100097,2024-03-26,Bucuresti,20477,38.0,M,Standard,Laptopuri,3,2797.99,15,7134.87,Card,Curier,2.2,0,4.8
+100556,2024-03-26,Bucuresti,20402,30.0,M,Genius,Telefoane,3,2275.25,0,6825.76,Card,Curier,3.0,0,4.8
+100030,2024-03-27,Timisoara,20442,28.0,M,Business,TV,2,2293.72,25,3440.58,Rate online,Easybox,1.2,0,5.0
+100638,2024-03-27,Bucuresti,20411,,M,Standard,TV,1,4295.76,0,4295.76,Card,Ridicare showroom,1.7,0,5.0
+100245,2024-03-27,Brasov,20067,37.0,M,Standard,Gaming,4,1918.54,5,7290.45,Card,Curier,3.3,0,3.6
+101166,2024-03-27,Bucuresti,20668,35.0,F,Standard,Fashion,2,418.44,15,711.35,Transfer,Curier,1.8,0,4.8
+100521,2024-03-27,Ploiesti,20303,26.0,M,Standard,Fashion,1,353.56,25,265.17,Transfer,Ridicare showroom,2.3,0,4.7
+101398,2024-03-27,Sibiu,20377,36.0,F,Genius,Casa si gradina,1,365.22,10,328.7,Card,Curier,2.5,0,4.3
+100199,2024-03-28,Craiova,20296,50.0,M,Business,Telefoane,1,4054.32,20,3243.45,Card,Easybox,2.9,0,4.5
+100352,2024-03-28,Craiova,20577,43.0,M,Genius,Telefoane,1,3851.43,15,3273.72,Rate online,Curier,3.0,0,4.0
+100074,2024-03-28,Timisoara,20118,37.0,F,Genius,Telefoane,3,3595.47,0,10786.4,Card,Ridicare showroom,2.1,0,4.6
+101093,2024-03-28,Brasov,20733,27.0,F,Standard,Telefoane,2,2914.5,5,5537.55,Card,Ridicare showroom,2.2,0,4.5
+101131,2024-03-29,Bucuresti,20685,34.0,M,Standard,Casa si gradina,2,207.16,0,414.31,Card,Easybox,1.0,0,4.5
+101221,2024-03-29,Craiova,20089,,F,Genius,Electrocasnice,2,990.36,10,1782.65,Card,Easybox,2.0,1,5.0
+100563,2024-03-29,Cluj-Napoca,20279,25.0,F,Standard,Fashion,2,291.71,5,554.24,Card,Ridicare showroom,2.9,0,4.6
+100129,2024-03-30,Cluj-Napoca,20266,21.0,M,Standard,Electrocasnice,2,594.37,0,1188.74,Card,Easybox,3.1,0,4.4
+100546,2024-03-31,Cluj-Napoca,20259,34.0,F,Genius,Laptopuri,3,2020.2,10,5454.54,Transfer,Easybox,3.8,0,4.3
+101343,2024-03-31,Craiova,20796,49.0,F,Business,Gaming,4,1279.86,5,4863.47,Card,Easybox,3.2,0,
+100249,2024-04-01,Oradea,20249,43.0,M,Standard,Laptopuri,1,4275.9,5,4062.1,Ramburs,Curier,1.0,0,4.8
+101474,2024-04-01,Cluj-Napoca,20309,43.0,M,Standard,Gaming,2,2436.9,0,4873.79,Rate online,Curier,2.2,0,5.0
+100207,2024-04-01,Constanta,20598,51.0,M,Standard,Electrocasnice,3,467.26,25,1051.33,Ramburs,Ridicare showroom,2.9,1,4.7
+100543,2024-04-01,Bucuresti,20129,39.0,M,Genius,Fashion,2,345.59,0,691.18,Card,Curier,2.0,0,
+100015,2024-04-02,Bucuresti,20785,18.0,F,Business,Laptopuri,3,6452.38,0,19357.13,Card,Curier,1.7,0,5.0
+100551,2024-04-02,Cluj-Napoca,20332,38.0,F,Standard,Gaming,3,2570.97,10,6941.62,Ramburs,Curier,2.3,0,5.0
+101234,2024-04-02,Constanta,20763,45.0,M,Standard,TV,2,2536.38,0,5072.75,Card,Easybox,2.5,0,5.0
+101182,2024-04-02,Oradea,20251,47.0,M,Standard,Electrocasnice,4,1417.06,10,5101.43,Ramburs,Curier,1.6,0,4.7
+100506,2024-04-02,Constanta,20689,18.0,F,Business,Fashion,2,451.74,0,903.48,Card,Easybox,3.1,0,4.5
+101137,2024-04-03,Bucuresti,20239,28.0,F,Genius,Gaming,3,1341.34,0,4024.03,Transfer,Curier,3.4,0,4.5
+101317,2024-04-03,Sibiu,20736,33.0,M,Standard,Gaming,3,913.96,10,2467.68,Ramburs,Curier,1.9,0,5.0
+100354,2024-04-03,Constanta,20008,41.0,F,Genius,Gaming,4,2026.82,5,7701.91,Transfer,Easybox,4.0,0,4.2
+101296,2024-04-03,Bucuresti,20726,18.0,M,Genius,Laptopuri,2,4814.26,25,7221.38,Rate online,Ridicare showroom,3.9,0,4.3
+100190,2024-04-04,Constanta,20244,42.0,M,Standard,Telefoane,2,1961.88,0,3923.75,Card,Easybox,3.1,0,4.6
+100636,2024-04-04,Constanta,20533,28.0,F,Standard,Electrocasnice,1,1014.78,20,811.82,Ramburs,Curier,2.4,0,4.5
+101259,2024-04-04,Sibiu,20433,55.0,M,Genius,Gaming,1,1834.26,15,1559.12,Card,Curier,1.6,0,4.8
+100341,2024-04-05,Bucuresti,20460,49.0,M,Standard,Electrocasnice,2,390.19,0,780.37,Rate online,Easybox,2.4,0,4.8
+100462,2024-04-05,Sibiu,20297,32.0,M,Standard,Electrocasnice,2,871.57,5,1655.98,Card,Easybox,3.1,0,4.6
+100768,2024-04-05,Iasi,20580,34.0,M,Standard,Electrocasnice,3,984.6,5,2806.1,Ramburs,Curier,1.5,1,5.0
+100613,2024-04-06,Constanta,20293,45.0,M,Standard,Casa si gradina,4,331.29,15,1126.37,Card,Curier,2.0,0,5.0
+100995,2024-04-07,Brasov,20404,44.0,M,Standard,Casa si gradina,3,1248.77,0,3746.3,Rate online,Ridicare showroom,1.4,0,5.0
+101111,2024-04-08,Constanta,20517,21.0,F,Standard,Electrocasnice,1,1458.31,10,1312.48,Card,Curier,1.6,0,4.8
+100937,2024-04-08,Cluj-Napoca,20075,39.0,M,Genius,Casa si gradina,2,863.78,5,1641.18,Card,Curier,3.5,0,4.6
+100259,2024-04-08,Bucuresti,20541,45.0,F,Standard,Electrocasnice,3,1478.62,0,4435.85,Ramburs,Curier,1.2,0,4.4
+101300,2024-04-08,Ploiesti,20001,44.0,F,Standard,Laptopuri,4,5806.06,25,17418.17,Rate online,Curier,2.5,0,4.9
+101200,2024-04-08,Cluj-Napoca,20606,33.0,M,Genius,TV,2,4682.93,15,7960.99,Ramburs,Ridicare showroom,2.7,0,5.0
+101187,2024-04-09,Sibiu,20456,40.0,M,Standard,Laptopuri,2,3041.68,5,5779.2,Ramburs,Curier,2.8,0,5.0
+101080,2024-04-11,Bucuresti,20292,48.0,F,Genius,Telefoane,2,3926.87,20,6283.0,Card,Curier,2.0,0,4.7
+100786,2024-04-11,Ploiesti,20373,40.0,F,Standard,Laptopuri,4,2286.63,0,9146.53,Transfer,Curier,2.3,0,5.0
+100823,2024-04-12,Brasov,20385,65.0,F,Standard,Telefoane,4,1992.11,0,7968.45,Rate online,Curier,2.2,0,4.2
+100423,2024-04-12,Cluj-Napoca,20698,24.0,F,Standard,Electrocasnice,1,946.54,25,709.91,Card,Easybox,2.5,0,4.3
+100955,2024-04-12,Ploiesti,20683,18.0,M,Business,Casa si gradina,2,912.19,0,1824.38,Card,Ridicare showroom,1.4,0,4.0
+100479,2024-04-12,Brasov,20309,21.0,F,Standard,TV,3,4136.59,10,11168.78,Rate online,Curier,1.0,0,4.6
+100083,2024-04-12,Brasov,20702,21.0,M,Standard,Fashion,1,248.7,10,223.83,Rate online,Ridicare showroom,2.2,0,4.7
+100633,2024-04-13,Constanta,20536,18.0,M,Standard,Electrocasnice,1,1588.51,5,1509.09,Rate online,Ridicare showroom,2.7,0,4.9
+100971,2024-04-13,Brasov,20305,26.0,F,Standard,Telefoane,1,2151.13,10,1936.01,Ramburs,Curier,3.1,1,4.2
+101209,2024-04-14,Craiova,20485,18.0,M,Standard,Telefoane,2,1130.45,5,2147.85,Ramburs,Easybox,,0,4.5
+101167,2024-04-14,Brasov,20249,28.0,F,Genius,Fashion,3,455.97,15,1162.72,Card,Curier,3.5,0,3.8
+101422,2024-04-14,Constanta,20575,,M,Standard,Gaming,4,267.59,10,963.31,Card,Curier,2.5,0,4.9
+101141,2024-04-15,Bucuresti,20580,45.0,F,Genius,Laptopuri,1,5526.44,5,5250.12,Ramburs,Ridicare showroom,2.5,0,4.2
+101379,2024-04-15,Bucuresti,20376,44.0,M,Standard,TV,2,3316.16,20,5305.85,Card,Easybox,1.3,0,4.7
+100430,2024-04-16,Bucuresti,20728,36.0,M,Standard,Fashion,1,264.45,20,211.56,Card,Easybox,,1,5.0
+100392,2024-04-16,Cluj-Napoca,20091,42.0,M,Standard,Electrocasnice,2,1299.18,10,2338.52,Ramburs,Easybox,2.1,0,5.0
+100096,2024-04-17,Cluj-Napoca,20266,48.0,F,Genius,TV,3,3925.32,10,10598.36,Transfer,Ridicare showroom,3.8,0,3.9
+101224,2024-04-17,Constanta,20587,38.0,F,Genius,TV,2,2841.37,20,4546.18,Card,Easybox,1.0,0,5.0
+101299,2024-04-17,Bucuresti,20646,49.0,M,Standard,TV,2,3917.94,0,7835.88,Ramburs,Ridicare showroom,1.1,0,5.0
+100689,2024-04-17,Cluj-Napoca,20148,30.0,M,Standard,Fashion,3,190.65,5,543.35,Card,Ridicare showroom,,0,4.2
+100495,2024-04-17,Cluj-Napoca,20418,36.0,M,Standard,Fashion,2,279.63,15,475.37,Ramburs,Curier,1.8,0,5.0
+101262,2024-04-18,Cluj-Napoca,20468,29.0,F,Business,Laptopuri,1,6579.37,10,5921.43,Ramburs,Curier,1.4,0,4.8
+101254,2024-04-18,Brasov,20161,30.0,F,Standard,Gaming,4,439.85,0,1759.38,Ramburs,Ridicare showroom,1.9,0,5.0
+100388,2024-04-19,Cluj-Napoca,20253,30.0,M,Standard,Casa si gradina,3,345.33,20,828.78,Card,Easybox,3.3,0,4.8
+100208,2024-04-19,Timisoara,20161,45.0,M,Standard,TV,4,2849.5,25,8548.5,Ramburs,Curier,2.7,0,4.1
+100244,2024-04-19,Sibiu,20014,42.0,M,Genius,Gaming,2,2502.51,5,4754.77,Ramburs,Curier,3.6,0,4.7
+100904,2024-04-20,Constanta,20098,37.0,F,Business,Gaming,3,2347.47,0,7042.42,Ramburs,Easybox,2.5,0,5.0
+100582,2024-04-20,Oradea,20275,36.0,M,Standard,Gaming,2,720.43,20,1152.69,Card,Curier,2.1,0,4.9
+100024,2024-04-21,Oradea,20007,50.0,M,Standard,Casa si gradina,4,1088.71,15,3701.61,Rate online,Curier,3.0,0,4.5
+100116,2024-04-21,Constanta,20625,42.0,F,Genius,Fashion,1,169.49,5,161.02,Ramburs,Curier,2.3,0,4.2
+101191,2024-04-21,Sibiu,20774,29.0,F,Genius,Laptopuri,2,6732.96,20,10772.74,Rate online,Curier,2.4,0,4.5
+100614,2024-04-21,Bucuresti,20081,42.0,M,Standard,Casa si gradina,1,897.04,25,672.78,Rate online,Curier,1.4,0,5.0
+101373,2024-04-21,Bucuresti,20220,56.0,M,Genius,Laptopuri,3,1905.36,10,5144.47,Ramburs,Curier,1.2,0,4.9
+100155,2024-04-22,Constanta,20125,38.0,M,Standard,Electrocasnice,1,1529.75,5,1453.26,Card,Easybox,1.9,0,4.7
+101388,2024-04-23,Bucuresti,20765,18.0,F,Genius,Telefoane,3,3983.06,0,11949.17,Card,Easybox,1.9,0,4.6
+101359,2024-04-23,Constanta,20322,28.0,F,Standard,TV,4,4191.16,10,15088.17,Rate online,Curier,3.4,1,4.8
+100273,2024-04-24,Iasi,20722,46.0,F,Standard,Electrocasnice,3,1138.64,5,3245.12,Rate online,Easybox,2.6,0,4.1
+100976,2024-04-24,Bucuresti,20024,28.0,F,Standard,Gaming,3,368.39,5,1049.92,Card,Easybox,1.0,0,4.3
+100774,2024-04-24,Oradea,20290,35.0,M,Standard,Fashion,3,433.83,20,1041.19,Ramburs,Easybox,2.0,0,5.0
+100581,2024-04-25,Bucuresti,20373,38.0,F,Business,Gaming,2,1170.82,0,2341.64,Ramburs,Easybox,1.0,0,5.0
+100327,2024-04-25,Oradea,20721,24.0,M,Standard,Fashion,1,296.59,15,252.1,Rate online,Easybox,2.6,0,4.4
+100649,2024-04-26,Bucuresti,20750,37.0,F,Genius,TV,3,4280.36,0,12841.09,Rate online,Easybox,1.2,0,4.7
+101133,2024-04-26,Bucuresti,20433,24.0,M,Genius,Electrocasnice,4,1459.7,10,5254.93,Card,Curier,1.0,0,5.0
+100243,2024-04-27,Ploiesti,20618,52.0,M,Business,Telefoane,4,600.57,0,2402.3,Card,Curier,1.2,0,5.0
+100014,2024-04-27,Craiova,20556,32.0,M,Standard,Fashion,3,393.85,5,1122.48,Card,Curier,1.7,0,4.7
+100652,2024-04-29,Cluj-Napoca,20465,47.0,F,Standard,Casa si gradina,4,144.43,15,491.07,Card,Curier,2.7,0,4.6
+100630,2024-04-29,Bucuresti,20405,26.0,M,Genius,Fashion,2,90.59,0,181.17,Card,Easybox,2.4,0,5.0
+101250,2024-04-29,Bucuresti,20174,18.0,F,Business,Casa si gradina,3,142.82,10,385.61,Rate online,Easybox,1.7,0,4.7
+101157,2024-04-29,Ploiesti,20436,22.0,F,Genius,Electrocasnice,3,843.03,20,2023.28,Card,Easybox,2.9,0,4.5
+100779,2024-04-29,Bucuresti,20485,32.0,M,Standard,Fashion,1,441.35,5,419.28,Card,Easybox,1.7,0,4.9
+101245,2024-04-30,Bucuresti,20153,,F,Genius,Laptopuri,3,3674.94,10,9922.33,Card,Ridicare showroom,1.0,0,5.0
+101372,2024-04-30,Oradea,20478,39.0,M,Business,Casa si gradina,1,695.06,5,660.3,Ramburs,Curier,1.3,0,4.6
+100810,2024-04-30,Oradea,20358,23.0,F,Genius,Casa si gradina,4,1267.56,15,4309.69,Transfer,Ridicare showroom,2.6,0,4.8
+101401,2024-05-01,Constanta,20175,38.0,F,Standard,Laptopuri,3,3796.55,15,9681.2,Card,Easybox,2.2,0,4.5
+100275,2024-05-02,Brasov,20679,41.0,F,Genius,TV,3,3753.87,15,9572.37,Rate online,Ridicare showroom,2.8,0,4.7
+100807,2024-05-02,Timisoara,20133,34.0,F,Standard,TV,2,3286.86,15,5587.66,Rate online,Easybox,1.3,0,4.9
+100490,2024-05-02,Sibiu,20389,33.0,F,Standard,Gaming,1,603.91,15,513.32,Transfer,Easybox,3.4,0,4.3
+101008,2024-05-03,Timisoara,20775,41.0,M,Business,Telefoane,3,3967.13,25,8926.05,Card,Ridicare showroom,2.5,0,4.2
+100425,2024-05-04,Bucuresti,20007,32.0,M,Genius,Gaming,4,777.38,15,2643.08,Rate online,Easybox,1.4,0,4.6
+100587,2024-05-05,Sibiu,20517,60.0,F,Genius,Telefoane,3,1814.31,0,5442.92,Card,Easybox,3.5,0,4.7
+100026,2024-05-05,Sibiu,20566,34.0,M,Standard,Telefoane,4,1148.17,10,4133.41,Transfer,Curier,3.1,0,4.7
+101269,2024-05-06,Sibiu,20162,31.0,M,Business,Gaming,2,2226.63,10,4007.94,Card,Ridicare showroom,1.0,0,5.0
+100803,2024-05-06,Iasi,20738,36.0,F,Standard,Casa si gradina,3,713.13,0,2139.4,Card,Curier,2.3,0,4.9
+101047,2024-05-06,Bucuresti,20271,22.0,M,Genius,Telefoane,3,4088.75,5,11652.93,Card,Curier,1.0,0,5.0
+101100,2024-05-07,Constanta,20595,34.0,M,Standard,Telefoane,4,4017.46,15,13659.36,Rate online,Curier,2.2,0,4.4
+100482,2024-05-07,Constanta,20166,36.0,M,Standard,Telefoane,4,1899.34,0,7597.37,Ramburs,Ridicare showroom,2.4,0,5.0
+100916,2024-05-07,Craiova,20349,21.0,F,Business,Casa si gradina,4,239.47,10,862.1,Card,Easybox,1.6,0,4.9
+100902,2024-05-07,Ploiesti,20301,43.0,F,Standard,Telefoane,3,3431.4,15,8750.08,Card,Easybox,1.1,0,4.8
+101447,2024-05-07,Oradea,20359,23.0,M,Standard,Casa si gradina,1,521.73,10,469.55,Card,Ridicare showroom,2.4,0,4.5
+100213,2024-05-07,Bucuresti,20411,45.0,M,Standard,Telefoane,3,4125.92,15,10521.1,Ramburs,Easybox,1.4,0,5.0
+100531,2024-05-08,Oradea,20371,31.0,M,Standard,TV,1,1287.33,0,1287.33,Rate online,Easybox,1.9,0,5.0
+101297,2024-05-08,Cluj-Napoca,20639,36.0,F,Standard,Electrocasnice,2,1133.46,5,2153.57,Card,Ridicare showroom,1.2,0,5.0
+100715,2024-05-09,Constanta,20490,31.0,M,Genius,Fashion,4,467.39,0,1869.56,Transfer,Easybox,2.0,0,4.6
+100318,2024-05-09,Timisoara,20497,46.0,M,Business,TV,4,3090.22,15,10506.76,Rate online,Ridicare showroom,1.7,0,4.6
+101144,2024-05-10,Constanta,20368,38.0,M,Genius,Fashion,1,442.43,5,420.31,Card,Easybox,2.5,0,5.0
+100042,2024-05-11,Constanta,20244,44.0,F,Standard,Fashion,2,181.12,5,344.12,Rate online,Ridicare showroom,2.9,0,5.0
+100744,2024-05-11,Cluj-Napoca,20777,36.0,M,Standard,Electrocasnice,1,668.19,0,668.19,Card,Curier,2.8,0,4.4
+100997,2024-05-11,Bucuresti,20135,31.0,M,Genius,TV,2,3409.01,10,6136.22,Card,Ridicare showroom,2.7,0,4.7
+100132,2024-05-11,Sibiu,20166,19.0,F,Standard,Casa si gradina,2,1220.36,20,1952.57,Ramburs,Easybox,1.3,1,3.6
+100555,2024-05-12,Bucuresti,20418,53.0,F,Genius,Electrocasnice,2,754.88,0,1509.75,Rate online,Curier,1.7,0,4.5
+101069,2024-05-13,Brasov,20021,33.0,F,Business,Electrocasnice,3,1168.74,10,3155.61,Card,Easybox,3.7,0,4.5
+100672,2024-05-13,Bucuresti,20565,26.0,M,Standard,Gaming,2,854.82,5,1624.17,Ramburs,Easybox,1.9,0,4.6
+100005,2024-05-14,Iasi,20480,34.0,F,Business,Electrocasnice,2,1365.15,10,2457.28,Card,Curier,3.4,0,4.7
+100572,2024-05-14,Craiova,20709,28.0,F,Standard,Fashion,3,268.27,10,724.32,Ramburs,Curier,2.8,1,4.2
+100528,2024-05-14,Sibiu,20287,29.0,M,Standard,Casa si gradina,2,591.19,20,945.9,Card,Curier,3.1,0,4.0
+100620,2024-05-14,Ploiesti,20052,18.0,F,Genius,Electrocasnice,1,650.31,10,585.28,Ramburs,Easybox,3.4,0,4.3
+101089,2024-05-14,Bucuresti,20354,31.0,F,Genius,Gaming,1,1310.06,0,1310.06,Card,Easybox,1.2,0,4.1
+100654,2024-05-14,Timisoara,20381,31.0,F,Standard,Telefoane,2,3457.12,5,6568.54,Rate online,Curier,1.0,0,5.0
+100377,2024-05-14,Brasov,20473,27.0,M,Standard,Casa si gradina,1,449.87,10,404.88,Card,Ridicare showroom,2.6,0,5.0
+101489,2024-05-15,Bucuresti,20073,40.0,F,Standard,Casa si gradina,1,308.44,10,277.6,Card,Ridicare showroom,,0,4.4
+101433,2024-05-15,Sibiu,20309,32.0,M,Standard,Electrocasnice,2,1053.92,0,2107.84,Rate online,Curier,2.6,0,4.5
+100660,2024-05-15,Timisoara,20681,39.0,F,Genius,Laptopuri,1,2020.78,0,2020.78,Transfer,Curier,2.0,0,4.1
+100263,2024-05-16,Constanta,20288,31.0,F,Genius,Telefoane,1,1283.56,20,1026.85,Card,Curier,4.1,0,4.0
+100718,2024-05-17,Brasov,20766,48.0,M,Business,Electrocasnice,3,1512.04,15,3855.7,Card,Ridicare showroom,2.8,0,4.8
+101268,2024-05-17,Craiova,20045,53.0,F,Standard,Casa si gradina,2,977.95,10,1760.31,Card,Easybox,1.9,0,4.9
+101043,2024-05-18,Brasov,20270,55.0,F,Standard,TV,3,2558.87,5,7292.77,Card,Curier,1.6,0,4.9
+100859,2024-05-18,Bucuresti,20534,40.0,F,Standard,Laptopuri,2,6943.28,0,13886.56,Rate online,Curier,2.2,0,4.7
+100013,2024-05-19,Iasi,20234,39.0,M,Business,TV,3,3707.3,0,11121.9,Card,Curier,1.0,0,4.8
+100274,2024-05-19,Brasov,20570,31.0,F,Standard,Gaming,4,2323.11,20,7433.96,Ramburs,Curier,1.6,0,5.0
+100133,2024-05-19,Cluj-Napoca,20128,36.0,F,Standard,Gaming,4,1759.29,15,5981.6,Rate online,Curier,1.9,0,4.6
+100071,2024-05-21,Timisoara,20039,22.0,F,Genius,Telefoane,1,2007.24,15,1706.15,Card,Easybox,2.4,0,4.5
+100895,2024-05-21,Bucuresti,20100,18.0,F,Standard,Fashion,3,329.98,5,940.44,Card,Easybox,2.4,0,4.7
+100457,2024-05-22,Ploiesti,20267,23.0,F,Business,Casa si gradina,2,815.42,5,1549.3,Card,Easybox,2.2,0,4.8
+100391,2024-05-22,Cluj-Napoca,20282,48.0,F,Standard,TV,4,2111.47,10,7601.3,Rate online,Easybox,2.3,0,4.5
+100874,2024-05-22,Timisoara,20690,36.0,M,Standard,Laptopuri,2,3104.44,20,4967.1,Card,Easybox,1.5,0,4.7
+100861,2024-05-23,Craiova,20627,29.0,M,Standard,Fashion,3,428.9,20,1029.35,Card,Ridicare showroom,1.0,0,
+100928,2024-05-23,Iasi,20575,,F,Standard,Fashion,2,370.58,0,741.15,Rate online,Curier,2.8,0,4.8
+100029,2024-05-23,Constanta,20489,25.0,M,Genius,Electrocasnice,3,534.28,15,1362.42,Card,Easybox,3.5,0,4.3
+101217,2024-05-24,Brasov,20234,26.0,M,Standard,Telefoane,3,2361.76,5,6731.02,Ramburs,Curier,1.6,0,4.9
+101183,2024-05-24,Sibiu,20123,20.0,M,Genius,Electrocasnice,1,541.87,15,460.59,Card,Curier,1.0,0,5.0
+101106,2024-05-24,Constanta,20757,33.0,M,Standard,Fashion,2,140.55,25,210.82,Card,Ridicare showroom,1.6,0,4.5
+101496,2024-05-25,Sibiu,20746,48.0,M,Standard,TV,4,3091.55,15,10511.27,Ramburs,Curier,1.8,0,5.0
+100538,2024-05-25,Constanta,20221,44.0,F,Standard,Telefoane,4,582.39,5,2213.1,Card,Curier,3.2,0,4.2
+100816,2024-05-25,Brasov,20637,41.0,F,Standard,Casa si gradina,2,473.71,15,805.32,Transfer,Ridicare showroom,1.2,0,5.0
+100075,2024-05-25,Brasov,20046,29.0,M,Standard,Electrocasnice,4,485.82,15,1651.79,Card,Easybox,1.9,0,4.4
+101316,2024-05-26,Cluj-Napoca,20553,46.0,M,Standard,TV,2,3434.7,10,6182.45,Card,Easybox,2.7,1,4.1
+101465,2024-05-26,Cluj-Napoca,20738,51.0,F,Genius,TV,2,2228.6,10,4011.48,Ramburs,Ridicare showroom,2.5,0,5.0
+100343,2024-05-26,Brasov,20240,43.0,M,Standard,Fashion,3,144.8,20,347.52,Card,Curier,3.2,0,5.0
+100401,2024-05-26,Bucuresti,20369,36.0,M,Standard,Telefoane,3,2652.39,5,7559.31,Rate online,Easybox,2.6,0,4.4
+101493,2024-05-27,Cluj-Napoca,20705,28.0,M,Standard,TV,1,2438.17,5,2316.27,Card,Curier,2.4,0,4.5
+100222,2024-05-27,Bucuresti,20202,39.0,F,Standard,Gaming,2,767.37,0,1534.74,Ramburs,Curier,1.0,0,4.9
+101177,2024-05-27,Timisoara,20200,23.0,M,Standard,Gaming,3,1359.54,5,3874.69,Rate online,Curier,1.7,0,4.7
+101352,2024-05-28,Bucuresti,20595,29.0,F,Business,Fashion,4,261.15,5,992.38,Rate online,Curier,1.3,0,5.0
+100134,2024-05-29,Oradea,20156,39.0,M,Standard,Laptopuri,2,5390.09,10,9702.16,Rate online,Easybox,2.5,0,4.3
+101196,2024-05-29,Sibiu,20705,35.0,M,Genius,Telefoane,4,1113.7,15,3786.59,Card,Ridicare showroom,2.6,0,4.4
+100007,2024-05-29,Timisoara,20710,20.0,M,Business,Fashion,2,389.36,5,739.79,Card,Ridicare showroom,1.4,1,4.8
+100041,2024-05-29,Bucuresti,20459,23.0,F,Standard,Laptopuri,2,6066.9,5,11527.1,Rate online,Ridicare showroom,1.0,0,5.0
+100109,2024-05-29,Timisoara,20045,32.0,M,Genius,Electrocasnice,3,887.45,15,2262.99,Ramburs,Ridicare showroom,3.4,0,4.6
+100326,2024-05-29,Bucuresti,20281,52.0,M,Standard,TV,1,1487.4,10,1338.66,Card,Curier,1.5,1,4.2
+101040,2024-05-30,Cluj-Napoca,20265,41.0,M,Genius,Electrocasnice,4,987.17,15,3356.37,Card,Easybox,2.3,0,5.0
+100610,2024-05-30,Bucuresti,20011,39.0,M,Genius,Laptopuri,3,2646.85,15,6749.48,Transfer,Curier,1.4,0,5.0
+100898,2024-05-30,Bucuresti,20045,21.0,F,Genius,Telefoane,2,1201.12,5,2282.12,Rate online,Curier,2.9,0,4.7
+100117,2024-05-30,Brasov,20448,42.0,F,Standard,Fashion,4,81.81,10,294.51,Ramburs,Curier,2.9,0,4.4
+101169,2024-05-31,Bucuresti,20121,18.0,M,Standard,Fashion,2,321.42,20,514.28,Card,Curier,3.7,0,4.4
+100758,2024-05-31,Bucuresti,20301,42.0,F,Standard,Casa si gradina,2,1131.77,5,2150.37,Card,Curier,1.4,0,4.6
+101220,2024-06-01,Bucuresti,20702,38.0,M,Standard,Electrocasnice,1,1045.61,10,941.05,Ramburs,Curier,1.9,0,5.0
+100965,2024-06-01,Cluj-Napoca,20234,21.0,M,Business,Casa si gradina,1,388.26,10,349.43,Ramburs,Curier,3.1,1,
+100562,2024-06-01,Bucuresti,20719,40.0,M,Standard,Telefoane,3,1483.49,15,3782.91,Ramburs,Curier,1.0,0,
+101086,2024-06-03,Bucuresti,20642,44.0,M,Standard,Fashion,4,267.01,20,854.43,Card,Curier,1.4,0,4.4
+101000,2024-06-04,Brasov,20615,42.0,F,Standard,Telefoane,4,2344.82,0,9379.28,Card,Easybox,1.3,0,4.8
+100734,2024-06-05,Bucuresti,20344,46.0,F,Business,Laptopuri,3,6739.23,5,19206.8,Rate online,Curier,2.3,0,4.6
+101143,2024-06-06,Bucuresti,20713,32.0,F,Genius,Fashion,4,321.44,10,1157.2,Ramburs,Curier,1.7,1,4.6
+100183,2024-06-06,Craiova,20421,41.0,M,Standard,Gaming,1,2010.98,10,1809.88,Rate online,Easybox,,0,4.1
+100485,2024-06-06,Brasov,20250,27.0,F,Genius,Electrocasnice,3,1123.33,0,3369.98,Card,Easybox,1.0,0,5.0
+100248,2024-06-07,Bucuresti,20492,35.0,M,Genius,Laptopuri,2,4564.39,10,8215.9,Card,Curier,1.3,1,4.5
+101461,2024-06-07,Craiova,20431,37.0,F,Standard,Fashion,3,414.85,10,1120.1,Card,Easybox,1.9,0,5.0
+100717,2024-06-07,Bucuresti,20451,39.0,M,Standard,Gaming,3,517.95,0,1553.84,Card,Easybox,2.1,0,4.4
+100266,2024-06-08,Bucuresti,20507,18.0,M,Standard,Telefoane,1,763.83,10,687.44,Rate online,Ridicare showroom,1.6,0,
+100935,2024-06-09,Constanta,20625,25.0,F,Standard,Fashion,2,372.85,25,559.28,Card,Easybox,2.4,0,4.6
+100171,2024-06-09,Timisoara,20113,34.0,M,Business,Telefoane,3,1631.46,5,4649.66,Rate online,Curier,3.5,0,4.0
+100834,2024-06-10,Ploiesti,20303,30.0,F,Standard,TV,3,1754.32,25,3947.22,Transfer,Easybox,1.8,0,
+100835,2024-06-10,Timisoara,20264,,F,Genius,TV,1,2913.57,15,2476.53,Card,Ridicare showroom,3.1,0,5.0
+101052,2024-06-10,Cluj-Napoca,20677,18.0,F,Standard,Electrocasnice,2,974.1,5,1850.79,Card,Ridicare showroom,1.6,0,5.0
+100983,2024-06-10,Bucuresti,20619,27.0,M,Business,Fashion,4,124.42,5,472.78,Ramburs,Curier,1.4,0,5.0
+100195,2024-06-11,Bucuresti,20633,19.0,F,Standard,Electrocasnice,2,1197.46,0,2394.93,Card,Curier,1.6,0,5.0
+101494,2024-06-11,Bucuresti,20075,33.0,F,Standard,Fashion,2,310.56,5,590.07,Card,Ridicare showroom,2.2,0,4.9
+101334,2024-06-12,Iasi,20796,47.0,F,Genius,Casa si gradina,1,1174.33,0,1174.33,Card,Curier,1.4,0,4.6
+100301,2024-06-12,Timisoara,20315,35.0,F,Business,Fashion,2,336.34,25,504.51,Card,Easybox,1.9,0,4.1
+101453,2024-06-12,Iasi,20513,39.0,F,Business,Fashion,4,142.14,0,568.55,Ramburs,Curier,1.7,1,4.8
+101088,2024-06-13,Brasov,20218,42.0,M,Business,Fashion,1,149.72,0,149.72,Rate online,Curier,,0,4.5
+100812,2024-06-13,Bucuresti,20629,36.0,F,Standard,Electrocasnice,4,448.43,5,1704.03,Rate online,Easybox,1.0,0,5.0
+100435,2024-06-14,Cluj-Napoca,20095,59.0,M,Standard,Electrocasnice,3,1239.63,20,2975.12,Card,Ridicare showroom,2.9,0,4.5
+100626,2024-06-15,Bucuresti,20762,45.0,M,Genius,Laptopuri,3,3802.87,0,11408.62,Transfer,Ridicare showroom,3.6,0,3.8
+100882,2024-06-15,Oradea,20749,32.0,M,Genius,Gaming,2,808.21,10,1454.78,Card,Curier,,0,5.0
+100782,2024-06-16,Bucuresti,20363,41.0,M,Standard,Casa si gradina,1,344.54,5,327.31,Ramburs,Curier,1.0,0,5.0
+100733,2024-06-17,Iasi,20206,47.0,M,Standard,Electrocasnice,3,467.53,15,1192.19,Card,Easybox,1.0,1,4.1
+101363,2024-06-17,Bucuresti,20366,26.0,M,Standard,Gaming,1,996.65,15,847.15,Card,Ridicare showroom,1.5,0,5.0
+100593,2024-06-17,Bucuresti,20434,39.0,F,Standard,Telefoane,2,2616.22,10,4709.19,Rate online,Ridicare showroom,1.5,0,5.0
+100001,2024-06-17,Craiova,20537,48.0,M,Standard,Fashion,3,362.18,0,1086.54,Ramburs,Ridicare showroom,2.2,0,4.9
+100316,2024-06-18,Constanta,20524,41.0,M,Standard,Telefoane,1,2519.45,15,2141.54,Card,Curier,3.0,0,4.5
+101294,2024-06-18,Bucuresti,20012,34.0,M,Business,Telefoane,2,4157.26,10,7483.06,Ramburs,Easybox,1.7,0,4.4
+100281,2024-06-20,Bucuresti,20549,34.0,M,Standard,Electrocasnice,1,562.14,10,505.93,Card,Ridicare showroom,1.0,1,4.8
+100287,2024-06-20,Craiova,20710,43.0,M,Business,Electrocasnice,1,762.75,5,724.61,Rate online,Easybox,3.6,0,4.6
+100644,2024-06-20,Sibiu,20564,46.0,F,Genius,Telefoane,2,3483.68,15,5922.25,Card,Ridicare showroom,2.8,0,4.3
+101116,2024-06-20,Bucuresti,20081,29.0,M,Business,Electrocasnice,4,967.82,0,3871.3,Rate online,Ridicare showroom,1.3,0,4.6
+101110,2024-06-20,Bucuresti,20499,32.0,M,Standard,Telefoane,2,1799.52,5,3419.1,Card,Easybox,1.6,0,4.6
+100211,2024-06-21,Craiova,20283,43.0,F,Genius,TV,1,4351.17,5,4133.61,Ramburs,Easybox,1.3,0,5.0
+100669,2024-06-21,Oradea,20359,38.0,M,Standard,Telefoane,2,1712.89,0,3425.78,Transfer,Easybox,3.5,1,4.2
+100062,2024-06-21,Cluj-Napoca,20208,35.0,F,Standard,Gaming,4,1691.76,0,6767.05,Card,Curier,1.0,0,4.7
+100764,2024-06-21,Ploiesti,20670,,F,Genius,Electrocasnice,4,465.98,0,1863.93,Ramburs,Easybox,1.5,0,4.4
+100854,2024-06-24,Brasov,20381,26.0,M,Standard,Casa si gradina,1,812.76,15,690.84,Card,Curier,3.3,0,3.8
+100192,2024-06-24,Bucuresti,20076,18.0,F,Business,Telefoane,1,3878.67,5,3684.74,Ramburs,Curier,2.4,0,4.6
+101018,2024-06-25,Bucuresti,20050,44.0,M,Genius,Fashion,3,175.21,10,473.08,Card,Curier,1.6,0,5.0
+100012,2024-06-25,Oradea,20491,28.0,M,Standard,Casa si gradina,4,358.16,5,1361.0,Ramburs,Curier,3.2,0,4.7
+100398,2024-06-26,Timisoara,20017,32.0,M,Standard,Telefoane,1,1517.61,15,1289.97,Card,Curier,2.9,0,4.4
+100434,2024-06-26,Oradea,20676,50.0,M,Standard,Fashion,2,420.42,10,756.75,Rate online,Curier,2.8,0,4.7
+100088,2024-06-26,Craiova,20637,39.0,M,Standard,Gaming,2,1558.95,0,3117.91,Rate online,Curier,2.8,0,4.2
+101124,2024-06-27,Iasi,20434,31.0,F,Genius,Telefoane,3,3947.75,10,10658.92,Ramburs,Curier,2.0,0,5.0
+100344,2024-06-27,Bucuresti,20128,31.0,M,Standard,Gaming,3,2461.53,5,7015.36,Rate online,Easybox,1.7,0,4.8
+101226,2024-06-28,Cluj-Napoca,20010,,M,Standard,Casa si gradina,3,1063.06,10,2870.26,Card,Easybox,1.0,0,4.2
+100794,2024-06-29,Iasi,20193,32.0,F,Standard,Electrocasnice,1,734.54,10,661.08,Rate online,Curier,1.9,0,4.5
+100787,2024-06-30,Bucuresti,20216,32.0,F,Genius,Fashion,3,452.97,15,1155.08,Card,Curier,1.0,0,4.8
+100586,2024-06-30,Iasi,20447,38.0,M,Standard,TV,3,2253.9,0,6761.71,Card,Curier,3.0,0,4.3
+101060,2024-06-30,Craiova,20477,36.0,F,Standard,TV,2,1323.98,10,2383.16,Card,Curier,2.6,0,4.9
+101235,2024-07-04,Constanta,20029,52.0,F,Business,Telefoane,2,1506.57,5,2862.48,Card,Easybox,2.0,0,4.8
+101275,2024-07-04,Iasi,20559,24.0,M,Standard,Electrocasnice,1,1292.61,10,1163.35,Rate online,Easybox,3.0,0,4.8
+100942,2024-07-05,Iasi,20284,,F,Standard,Fashion,2,147.36,5,279.99,Rate online,Easybox,3.5,0,4.4
+100643,2024-07-06,Bucuresti,20152,35.0,M,Standard,Electrocasnice,4,1308.59,10,4710.94,Card,Ridicare showroom,1.4,0,5.0
+100878,2024-07-06,Iasi,20221,18.0,F,Standard,Telefoane,1,2727.84,5,2591.45,Ramburs,Easybox,1.5,0,4.7
+100167,2024-07-07,Constanta,20715,58.0,M,Genius,Fashion,2,436.32,10,785.38,Card,Easybox,2.4,0,4.8
+100251,2024-07-07,Iasi,20314,31.0,M,Genius,TV,3,3761.76,15,9592.48,Card,Easybox,1.1,0,5.0
+101385,2024-07-07,Bucuresti,20096,27.0,M,Genius,Casa si gradina,3,812.92,20,1951.0,Card,Curier,1.6,0,5.0
+101405,2024-07-08,Bucuresti,20757,31.0,M,Standard,Telefoane,2,1902.76,0,3805.53,Card,Curier,1.0,0,5.0
+101048,2024-07-08,Constanta,20692,51.0,M,Standard,Fashion,2,152.63,10,274.73,Card,Easybox,2.7,0,4.3
+100694,2024-07-08,Bucuresti,20666,30.0,M,Standard,Telefoane,4,717.74,20,2296.77,Transfer,Easybox,1.5,0,5.0
+100411,2024-07-08,Timisoara,20743,18.0,M,Standard,TV,4,1244.07,10,4478.64,Ramburs,Curier,2.2,0,4.4
+101193,2024-07-09,Brasov,20367,44.0,M,Standard,Fashion,3,447.81,10,1209.09,Rate online,Easybox,3.0,0,4.3
+100314,2024-07-09,Bucuresti,20250,34.0,F,Genius,Laptopuri,1,3032.72,10,2729.45,Ramburs,Easybox,1.7,0,4.4
+100948,2024-07-09,Sibiu,20399,35.0,F,Standard,Fashion,2,249.8,10,449.63,Rate online,Curier,2.0,0,4.3
+100184,2024-07-10,Brasov,20194,24.0,M,Business,Telefoane,4,1565.06,0,6260.25,Transfer,Easybox,2.7,0,4.7
+101280,2024-07-10,Timisoara,20467,30.0,M,Genius,Gaming,3,567.77,0,1703.31,Rate online,Curier,2.7,0,4.5
+101336,2024-07-10,Sibiu,20322,31.0,F,Standard,Fashion,1,350.13,10,315.12,Ramburs,Easybox,1.6,0,4.3
+101171,2024-07-11,Timisoara,20272,35.0,M,Standard,Laptopuri,4,4994.27,10,17979.36,Card,Curier,1.0,0,
+101364,2024-07-11,Cluj-Napoca,20271,44.0,M,Genius,Electrocasnice,1,480.31,20,384.25,Transfer,Curier,3.7,1,
+101252,2024-07-12,Oradea,20636,37.0,F,Standard,Electrocasnice,3,1255.02,15,3200.29,Transfer,Easybox,2.4,0,5.0
+101057,2024-07-12,Constanta,20518,30.0,M,Genius,Casa si gradina,2,132.55,10,238.59,Card,Easybox,1.5,0,
+100855,2024-07-12,Craiova,20593,,F,Standard,Telefoane,4,2077.1,15,7062.15,Rate online,Curier,3.4,1,4.2
+100200,2024-07-12,Ploiesti,20049,54.0,F,Business,Telefoane,1,3170.79,5,3012.25,Rate online,Easybox,1.7,0,4.8
+100020,2024-07-12,Bucuresti,20065,50.0,F,Business,TV,4,1990.67,10,7166.4,Transfer,Curier,1.4,1,4.8
+101374,2024-07-13,Iasi,20699,47.0,F,Standard,Fashion,2,184.81,10,332.66,Rate online,Curier,1.1,0,5.0
+101214,2024-07-13,Constanta,20214,32.0,F,Business,Laptopuri,1,2525.39,5,2399.12,Rate online,Curier,1.4,0,4.3
+100103,2024-07-14,Constanta,20770,31.0,F,Standard,Telefoane,2,3007.52,5,5714.29,Card,Curier,1.6,0,5.0
+100873,2024-07-14,Constanta,20430,20.0,M,Genius,Casa si gradina,4,497.12,10,1789.65,Rate online,Easybox,2.7,0,4.4
+100180,2024-07-14,Bucuresti,20128,35.0,F,Standard,Fashion,4,301.53,20,964.9,Rate online,Curier,1.6,0,4.2
+101423,2024-07-15,Iasi,20794,24.0,F,Standard,Laptopuri,1,2637.44,20,2109.95,Card,Ridicare showroom,2.5,0,4.3
+100099,2024-07-15,Bucuresti,20472,38.0,F,Business,Electrocasnice,4,1364.99,5,5186.94,Transfer,Easybox,2.7,0,4.5
+100987,2024-07-16,Timisoara,20773,27.0,F,Genius,Laptopuri,3,5817.03,15,14833.43,Ramburs,Easybox,2.2,0,4.7
+100658,2024-07-16,Constanta,20331,33.0,F,Standard,Telefoane,3,1520.92,5,4334.62,Card,Curier,1.8,0,4.6
+100175,2024-07-16,Craiova,20782,26.0,F,Genius,Telefoane,2,3389.1,5,6439.29,Rate online,Easybox,2.8,0,4.6
+100080,2024-07-16,Timisoara,20498,19.0,F,Business,Fashion,3,446.62,10,1205.88,Ramburs,Curier,1.4,1,5.0
+100407,2024-07-16,Bucuresti,20333,36.0,F,Standard,Telefoane,3,2138.55,20,5132.52,Card,Curier,1.2,0,4.6
+101304,2024-07-17,Sibiu,20331,25.0,M,Genius,Telefoane,1,2704.67,0,2704.67,Ramburs,Curier,2.4,0,3.9
+101125,2024-07-17,Constanta,20618,41.0,F,Standard,Laptopuri,1,4770.31,10,4293.28,Card,Easybox,2.1,1,4.4
+101114,2024-07-18,Cluj-Napoca,20561,45.0,F,Genius,Casa si gradina,2,1104.76,15,1878.1,Card,Ridicare showroom,2.0,0,4.8
+100875,2024-07-20,Oradea,20786,33.0,M,Standard,TV,2,2660.19,0,5320.38,Card,Curier,2.7,0,4.5
+101411,2024-07-20,Iasi,20193,23.0,M,Standard,Fashion,1,375.85,25,281.89,Rate online,Easybox,2.2,0,5.0
+101450,2024-07-20,Bucuresti,20494,40.0,M,Standard,Telefoane,4,3738.59,10,13458.92,Rate online,Curier,2.6,0,4.6
+100158,2024-07-20,Constanta,20134,37.0,M,Standard,TV,3,4586.68,20,11008.04,Ramburs,Curier,3.4,0,5.0
+100763,2024-07-21,Ploiesti,20652,32.0,F,Genius,Electrocasnice,1,922.97,20,738.38,Rate online,Easybox,2.1,0,4.7
+100072,2024-07-21,Bucuresti,20325,28.0,F,Standard,Laptopuri,3,4754.47,10,12837.07,Ramburs,Easybox,1.0,0,4.4
+101386,2024-07-22,Craiova,20448,38.0,M,Standard,Electrocasnice,1,627.28,10,564.55,Card,Curier,1.9,0,4.4
+101207,2024-07-23,Cluj-Napoca,20187,18.0,M,Genius,Gaming,4,2347.34,20,7511.48,Card,Curier,2.7,0,4.8
+100452,2024-07-24,Bucuresti,20341,26.0,M,Business,Casa si gradina,4,115.67,15,393.27,Card,Easybox,3.5,0,4.6
+100396,2024-07-24,Cluj-Napoca,20474,26.0,F,Standard,Laptopuri,1,2720.41,5,2584.39,Transfer,Easybox,4.0,0,4.9
+101446,2024-07-24,Oradea,20155,49.0,F,Standard,Gaming,4,1232.95,25,3698.86,Card,Easybox,1.9,0,4.8
+101001,2024-07-25,Bucuresti,20410,39.0,F,Genius,Electrocasnice,4,392.35,5,1490.92,Card,Easybox,1.6,1,4.5
+100668,2024-07-25,Sibiu,20615,24.0,M,Standard,Casa si gradina,1,653.76,0,653.76,Rate online,Easybox,1.9,0,4.7
+100124,2024-07-26,Constanta,20500,,M,Standard,Laptopuri,2,2263.02,0,4526.04,Card,Curier,2.8,0,4.8
+101305,2024-07-26,Bucuresti,20576,36.0,M,Genius,Fashion,4,129.99,15,441.97,Card,Curier,1.1,1,4.9
+100616,2024-07-27,Brasov,20799,,F,Standard,TV,1,4910.67,0,4910.67,Card,Curier,1.9,1,4.5
+100595,2024-07-27,Cluj-Napoca,20758,42.0,M,Genius,Electrocasnice,4,1475.11,15,5015.39,Rate online,Curier,1.6,0,4.7
+100110,2024-07-27,Craiova,20444,25.0,F,Standard,Casa si gradina,3,662.27,0,1986.81,Card,Easybox,2.1,0,4.8
+101215,2024-07-28,Oradea,20498,26.0,M,Standard,Telefoane,1,3684.09,5,3499.88,Ramburs,Ridicare showroom,2.5,0,5.0
+101237,2024-07-29,Timisoara,20487,34.0,M,Standard,Telefoane,4,1171.64,10,4217.89,Card,Curier,2.5,0,4.1
+100631,2024-07-30,Oradea,20355,32.0,F,Business,Casa si gradina,2,362.75,10,652.95,Card,Easybox,3.4,0,4.7
+100112,2024-07-30,Craiova,20745,27.0,F,Standard,Telefoane,2,3370.43,0,6740.85,Rate online,Easybox,2.5,0,5.0
+100465,2024-07-31,Ploiesti,20103,36.0,M,Genius,Gaming,1,1988.46,10,1789.61,Card,Easybox,3.2,0,4.3
+101415,2024-07-31,Iasi,20736,40.0,F,Standard,Electrocasnice,1,920.31,15,782.26,Card,Easybox,2.6,0,5.0
+100221,2024-08-02,Iasi,20736,48.0,F,Standard,Telefoane,2,590.47,25,885.7,Card,Easybox,2.8,0,5.0
+100847,2024-08-03,Cluj-Napoca,20078,33.0,M,Genius,Laptopuri,1,6285.25,10,5656.72,Card,Curier,3.3,0,4.8
+101178,2024-08-03,Bucuresti,20622,44.0,M,Standard,Laptopuri,4,6052.74,10,21789.88,Card,Easybox,2.1,0,5.0
+100853,2024-08-04,Cluj-Napoca,20707,20.0,M,Standard,Fashion,3,178.58,25,401.79,Card,Ridicare showroom,2.1,0,4.8
+100918,2024-08-04,Bucuresti,20478,42.0,M,Standard,Electrocasnice,1,1009.55,5,959.07,Card,Curier,2.3,0,4.7
+100953,2024-08-04,Cluj-Napoca,20490,20.0,F,Standard,Telefoane,4,2873.72,5,10920.15,Card,Easybox,2.7,0,4.8
+101319,2024-08-05,Bucuresti,20783,51.0,F,Standard,Fashion,3,262.53,5,748.22,Card,Ridicare showroom,3.4,0,4.8
+101382,2024-08-05,Constanta,20291,28.0,F,Standard,Electrocasnice,1,466.96,0,466.96,Card,Ridicare showroom,2.1,0,4.3
+100969,2024-08-06,Constanta,20237,44.0,F,Standard,Gaming,3,1639.7,10,4427.2,Ramburs,Easybox,1.9,0,5.0
+100389,2024-08-06,Bucuresti,20575,30.0,M,Standard,Electrocasnice,1,1413.15,15,1201.18,Ramburs,Curier,1.9,0,4.6
+101118,2024-08-06,Ploiesti,20293,50.0,M,Business,Fashion,3,441.57,5,1258.48,Ramburs,Curier,3.4,0,4.4
+101279,2024-08-06,Oradea,20543,42.0,M,Business,Fashion,3,189.09,10,510.55,Rate online,Curier,3.1,0,4.5
+100981,2024-08-06,Bucuresti,20033,58.0,F,Standard,Casa si gradina,2,756.7,5,1437.73,Ramburs,Easybox,1.0,0,5.0
+100776,2024-08-06,Sibiu,20305,32.0,M,Standard,Fashion,4,95.3,10,343.08,Card,Easybox,3.6,0,4.4
+100564,2024-08-06,Constanta,20556,52.0,M,Business,TV,1,1562.81,15,1328.39,Card,Ridicare showroom,2.9,0,4.2
+100349,2024-08-07,Ploiesti,20205,23.0,F,Standard,Gaming,2,1218.81,15,2071.97,Card,Easybox,3.0,1,4.0
+100198,2024-08-07,Timisoara,20618,34.0,M,Standard,Fashion,2,414.0,0,828.0,Card,Curier,2.5,0,4.1
+101012,2024-08-07,Cluj-Napoca,20396,33.0,F,Standard,Gaming,3,1236.45,10,3338.41,Card,Ridicare showroom,1.3,0,4.7
+100371,2024-08-07,Brasov,20541,40.0,F,Business,Fashion,4,207.34,25,622.03,Transfer,Curier,1.8,1,4.8
+101393,2024-08-08,Constanta,20467,36.0,F,Genius,Electrocasnice,2,1122.08,5,2131.94,Card,Curier,2.7,0,4.4
+101162,2024-08-08,Bucuresti,20349,35.0,F,Genius,TV,4,2786.21,10,10030.36,Ramburs,Easybox,2.4,0,4.8
+100828,2024-08-08,Bucuresti,20561,32.0,M,Standard,Telefoane,1,1233.04,0,1233.04,Ramburs,Curier,2.0,0,4.9
+101163,2024-08-08,Bucuresti,20650,25.0,M,Standard,Fashion,3,245.52,10,662.89,Card,Easybox,1.0,0,5.0
+101022,2024-08-08,Constanta,20018,18.0,F,Standard,Fashion,4,316.59,10,1139.73,Transfer,Curier,1.0,0,4.9
+100622,2024-08-09,Ploiesti,20449,27.0,M,Genius,Gaming,4,327.1,0,1308.41,Rate online,Curier,3.5,0,4.6
+100408,2024-08-10,Oradea,20072,38.0,F,Business,Fashion,3,110.15,0,330.46,Card,Curier,1.2,0,4.5
+100303,2024-08-10,Bucuresti,20622,57.0,F,Business,Gaming,1,567.44,10,510.69,Card,Easybox,1.0,0,5.0
+100051,2024-08-10,Bucuresti,20227,48.0,M,Standard,Telefoane,2,984.29,0,1968.59,Card,Curier,1.8,0,5.0
+100567,2024-08-11,Ploiesti,20453,48.0,F,Standard,Fashion,1,291.01,20,232.81,Ramburs,Ridicare showroom,2.6,0,4.3
+101290,2024-08-12,Craiova,20188,48.0,M,Genius,Gaming,1,1155.72,15,982.36,Card,Easybox,3.0,0,4.5
+100685,2024-08-13,Timisoara,20679,39.0,M,Standard,TV,2,3305.84,10,5950.51,Transfer,Easybox,2.3,0,4.9
+100293,2024-08-14,Bucuresti,20628,22.0,M,Standard,Casa si gradina,1,381.61,0,381.61,Rate online,Curier,2.2,0,5.0
+100844,2024-08-14,Iasi,20584,38.0,F,Standard,Laptopuri,2,3297.91,5,6266.03,Rate online,Curier,1.5,0,5.0
+100848,2024-08-15,Brasov,20312,47.0,F,Standard,TV,2,4542.12,5,8630.03,Card,Curier,3.7,0,4.4
+100107,2024-08-15,Brasov,20749,54.0,F,Business,Laptopuri,1,6815.5,15,5793.17,Card,Curier,2.8,0,4.6
+100770,2024-08-16,Ploiesti,20000,40.0,M,Standard,TV,1,4677.45,5,4443.57,Card,Easybox,2.4,0,4.8
+101021,2024-08-16,Timisoara,20432,27.0,F,Standard,Casa si gradina,3,312.17,15,796.03,Card,Easybox,1.3,0,5.0
+100104,2024-08-16,Sibiu,20486,43.0,M,Genius,Casa si gradina,1,1158.82,10,1042.93,Rate online,Curier,2.4,0,4.4
+101109,2024-08-16,Oradea,20408,32.0,F,Genius,Casa si gradina,2,965.87,0,1931.74,Ramburs,Easybox,2.0,0,4.9
+100046,2024-08-17,Oradea,20365,30.0,M,Genius,Fashion,2,244.67,15,415.93,Ramburs,Curier,3.2,0,4.8
+101389,2024-08-19,Iasi,20601,19.0,F,Standard,Casa si gradina,1,240.8,5,228.76,Transfer,Curier,2.1,0,4.8
+100052,2024-08-20,Iasi,20754,18.0,F,Standard,Electrocasnice,1,898.53,5,853.6,Transfer,Curier,2.2,0,5.0
+100755,2024-08-20,Ploiesti,20213,30.0,F,Standard,TV,3,5064.81,0,15194.43,Transfer,Easybox,3.4,0,5.0
+100906,2024-08-20,Timisoara,20084,48.0,M,Standard,TV,1,2189.07,20,1751.25,Ramburs,Easybox,1.5,1,4.4
+100954,2024-08-21,Craiova,20300,26.0,M,Business,Telefoane,4,3423.9,5,13010.82,Card,Curier,1.8,0,4.8
+101195,2024-08-22,Timisoara,20148,31.0,F,Standard,Fashion,3,447.44,10,1208.08,Card,Easybox,1.9,1,4.7
+100060,2024-08-23,Cluj-Napoca,20005,40.0,M,Genius,Electrocasnice,2,1433.97,15,2437.74,Card,Curier,1.6,0,4.7
+100920,2024-08-23,Bucuresti,20768,43.0,F,Genius,Gaming,4,2438.94,5,9267.96,Card,Curier,1.6,0,4.2
+100229,2024-08-23,Bucuresti,20022,43.0,F,Standard,TV,1,1323.57,10,1191.21,Transfer,Curier,1.3,1,4.9
+100162,2024-08-24,Timisoara,20258,43.0,F,Genius,Casa si gradina,1,931.03,10,837.92,Card,Curier,1.8,0,4.7
+101101,2024-08-24,Constanta,20545,43.0,F,Standard,Electrocasnice,2,864.0,5,1641.61,Card,Curier,1.3,0,5.0
+101480,2024-08-24,Iasi,20008,33.0,F,Business,Gaming,2,2306.48,5,4382.32,Card,Easybox,2.9,0,4.8
+100160,2024-08-24,Timisoara,20409,25.0,M,Standard,Fashion,2,94.75,15,161.07,Ramburs,Easybox,2.5,0,4.4
+101384,2024-08-26,Iasi,20075,27.0,M,Standard,Casa si gradina,3,527.8,10,1425.05,Rate online,Easybox,3.0,0,5.0
+101164,2024-08-26,Sibiu,20590,29.0,F,Genius,Telefoane,4,1410.13,25,4230.39,Card,Ridicare showroom,1.8,0,4.9
+100313,2024-08-27,Cluj-Napoca,20320,39.0,F,Business,Telefoane,1,3248.75,0,3248.75,Ramburs,Easybox,,0,4.3
+101313,2024-08-27,Constanta,20579,48.0,F,Standard,Gaming,3,1879.74,5,5357.25,Ramburs,Curier,3.6,0,4.2
+101160,2024-08-29,Brasov,20261,46.0,M,Genius,Fashion,1,174.83,5,166.08,Rate online,Easybox,,0,4.7
+101055,2024-08-29,Timisoara,20163,42.0,M,Standard,Telefoane,4,1555.32,15,5288.08,Ramburs,Curier,2.5,1,4.3
+101428,2024-08-30,Sibiu,20462,27.0,M,Business,Electrocasnice,4,1085.18,0,4340.73,Card,Easybox,2.9,0,5.0
+100922,2024-08-31,Ploiesti,20605,42.0,M,Standard,Fashion,2,163.15,5,309.99,Card,Curier,2.5,0,5.0
+100257,2024-08-31,Cluj-Napoca,20072,,F,Business,Fashion,3,139.23,10,375.92,Ramburs,Easybox,3.1,0,4.6
+100769,2024-08-31,Cluj-Napoca,20265,32.0,M,Genius,Electrocasnice,3,1254.29,15,3198.44,Ramburs,Curier,4.0,0,4.3
+101449,2024-09-01,Sibiu,20050,33.0,M,Business,TV,3,5030.77,15,12828.47,Ramburs,Easybox,2.0,0,4.3
+100697,2024-09-01,Craiova,20288,32.0,M,Business,Fashion,4,108.36,10,390.1,Card,Curier,3.2,0,4.6
+100871,2024-09-01,Craiova,20598,50.0,M,Standard,Fashion,1,274.14,5,260.43,Card,Curier,2.1,0,4.4
+100845,2024-09-01,Bucuresti,20012,36.0,F,Standard,Electrocasnice,2,1254.68,5,2383.9,Card,Easybox,1.0,0,5.0
+100503,2024-09-03,Sibiu,20231,53.0,M,Business,Casa si gradina,3,1338.87,5,3815.77,Rate online,Easybox,2.5,0,5.0
+100814,2024-09-04,Ploiesti,20764,18.0,F,Business,Gaming,3,674.66,15,1720.38,Rate online,Curier,1.0,0,5.0
+100999,2024-09-05,Constanta,20219,19.0,F,Standard,Casa si gradina,2,1165.29,20,1864.46,Card,Curier,2.0,0,4.7
+101320,2024-09-05,Sibiu,20665,50.0,M,Genius,Fashion,1,467.79,10,421.01,Ramburs,Easybox,1.6,0,5.0
+100881,2024-09-05,Cluj-Napoca,20586,20.0,M,Business,Laptopuri,2,6207.87,5,11794.94,Ramburs,Ridicare showroom,2.4,0,5.0
+100502,2024-09-06,Bucuresti,20253,41.0,F,Standard,Casa si gradina,4,680.31,0,2721.23,Card,Easybox,2.2,0,5.0
+101138,2024-09-07,Bucuresti,20391,35.0,F,Standard,Laptopuri,4,2888.24,15,9820.02,Card,Ridicare showroom,1.0,0,5.0
+101484,2024-09-08,Cluj-Napoca,20781,18.0,M,Genius,Telefoane,1,2743.13,10,2468.81,Ramburs,Curier,3.5,0,4.5
+101065,2024-09-08,Constanta,20680,43.0,F,Genius,Telefoane,1,2734.6,10,2461.14,Card,Ridicare showroom,1.8,1,4.8
+100799,2024-09-09,Constanta,20330,24.0,M,Genius,TV,2,1219.43,15,2073.03,Card,Easybox,2.9,1,4.4
+100552,2024-09-09,Timisoara,20382,36.0,F,Genius,Electrocasnice,4,370.29,15,1258.98,Rate online,Easybox,2.8,0,4.2
+100385,2024-09-10,Bucuresti,20251,34.0,M,Business,Laptopuri,1,3534.46,10,3181.01,Rate online,Ridicare showroom,1.6,0,5.0
+101260,2024-09-10,Constanta,20755,49.0,M,Standard,Casa si gradina,1,782.62,10,704.36,Card,Curier,2.1,0,4.4
+100473,2024-09-10,Sibiu,20000,31.0,M,Standard,Electrocasnice,2,1266.41,5,2406.17,Card,Ridicare showroom,1.6,0,4.7
+100159,2024-09-10,Brasov,20789,38.0,M,Standard,TV,4,2796.78,10,10068.41,Card,Easybox,2.2,0,5.0
+101152,2024-09-11,Iasi,20457,44.0,F,Genius,Fashion,2,256.47,5,487.29,Card,Easybox,2.3,0,4.1
+100166,2024-09-11,Bucuresti,20252,37.0,F,Business,Laptopuri,3,6225.19,5,17741.78,Ramburs,Easybox,2.0,1,5.0
+100509,2024-09-11,Timisoara,20151,18.0,F,Standard,Gaming,3,608.82,25,1369.85,Ramburs,Ridicare showroom,,0,4.6
+101049,2024-09-11,Bucuresti,20090,36.0,M,Standard,Fashion,4,214.26,20,685.63,Rate online,Ridicare showroom,2.7,0,4.7
+100416,2024-09-12,Craiova,20412,40.0,F,Standard,Telefoane,1,1250.32,5,1187.81,Ramburs,Easybox,2.1,0,5.0
+101241,2024-09-12,Iasi,20598,24.0,F,Standard,Fashion,3,119.11,0,357.32,Card,Curier,2.5,0,4.8
+100346,2024-09-12,Brasov,20475,39.0,M,Standard,Fashion,3,343.19,5,978.09,Card,Curier,3.5,1,4.4
+100086,2024-09-12,Constanta,20366,29.0,F,Standard,Electrocasnice,4,1523.51,10,5484.62,Ramburs,Curier,1.1,0,4.8
+101248,2024-09-12,Iasi,20736,27.0,M,Standard,Telefoane,4,1190.65,10,4286.34,Ramburs,Easybox,1.9,0,4.4
+100710,2024-09-13,Brasov,20164,43.0,M,Standard,Gaming,2,494.76,20,791.61,Card,Ridicare showroom,3.7,0,4.2
+100468,2024-09-13,Bucuresti,20090,39.0,M,Standard,Casa si gradina,1,1203.67,0,1203.67,Ramburs,Ridicare showroom,2.0,0,5.0
+100350,2024-09-13,Brasov,20788,25.0,F,Business,Electrocasnice,3,1299.55,20,3118.93,Ramburs,Curier,3.0,0,5.0
+100161,2024-09-14,Cluj-Napoca,20579,26.0,F,Genius,Electrocasnice,1,552.43,10,497.18,Card,Curier,2.9,0,4.4
+100642,2024-09-15,Cluj-Napoca,20259,33.0,F,Business,Fashion,1,262.43,15,223.06,Rate online,Curier,3.6,0,4.3
+100223,2024-09-16,Bucuresti,20173,34.0,F,Standard,TV,3,4047.67,10,10928.71,Card,Curier,3.4,0,4.4
+100282,2024-09-16,Oradea,20353,23.0,F,Standard,Telefoane,2,3447.32,5,6549.9,Transfer,Curier,2.0,0,
+100738,2024-09-16,Bucuresti,20654,28.0,M,Standard,Telefoane,1,1684.6,0,1684.6,Card,Easybox,2.9,0,5.0
+100674,2024-09-16,Constanta,20165,29.0,M,Genius,TV,3,1807.21,5,5150.54,Card,Curier,2.4,0,4.5
+101311,2024-09-17,Bucuresti,20399,45.0,M,Standard,Laptopuri,4,2033.81,0,8135.26,Rate online,Curier,1.6,0,5.0
+100460,2024-09-17,Bucuresti,20645,28.0,M,Genius,TV,2,3655.31,5,6945.09,Ramburs,Easybox,1.0,1,4.9
+100589,2024-09-18,Bucuresti,20058,32.0,F,Genius,Telefoane,1,3151.98,10,2836.78,Rate online,Easybox,3.6,0,4.1
+101419,2024-09-19,Bucuresti,20229,34.0,M,Genius,Casa si gradina,4,144.81,0,579.25,Card,Curier,1.4,0,4.9
+100723,2024-09-20,Cluj-Napoca,20056,34.0,F,Standard,Electrocasnice,1,870.2,15,739.67,Transfer,Curier,2.3,0,4.2
+101092,2024-09-20,Bucuresti,20727,43.0,M,Standard,TV,2,4772.52,10,8590.54,Card,Curier,1.3,0,
+100036,2024-09-21,Constanta,20037,50.0,F,Standard,Telefoane,1,2280.16,20,1824.12,Ramburs,Easybox,2.2,0,4.6
+100808,2024-09-21,Constanta,20715,18.0,M,Genius,Telefoane,4,2095.26,15,7123.88,Card,Curier,2.9,0,5.0
+100496,2024-09-22,Cluj-Napoca,20148,41.0,M,Standard,Gaming,4,2021.36,5,7681.17,Card,Easybox,1.7,0,4.6
+100151,2024-09-22,Brasov,20104,29.0,F,Standard,Fashion,1,191.73,0,191.73,Card,Easybox,2.6,0,5.0
+101351,2024-09-25,Bucuresti,20558,18.0,M,Standard,Fashion,4,239.7,10,862.92,Card,Easybox,1.1,0,4.9
+100340,2024-09-25,Brasov,20347,42.0,F,Genius,Casa si gradina,3,1053.51,0,3160.52,Card,Curier,3.1,0,4.3
+101310,2024-09-26,Bucuresti,20489,43.0,M,Standard,Casa si gradina,2,315.48,0,630.96,Card,Curier,1.0,0,4.6
+101308,2024-09-26,Brasov,20432,37.0,F,Genius,TV,1,4124.12,10,3711.71,Card,Easybox,2.9,0,4.2
+101035,2024-09-26,Oradea,20258,28.0,F,Standard,Laptopuri,4,6782.08,25,20346.24,Card,Easybox,2.5,1,4.3
+100226,2024-09-27,Oradea,20070,44.0,M,Genius,Casa si gradina,3,171.77,5,489.55,Card,Easybox,2.3,0,4.7
+101192,2024-09-27,Sibiu,20699,25.0,M,Standard,Laptopuri,4,3782.8,0,15131.2,Card,Curier,1.6,0,5.0
+101448,2024-09-28,Cluj-Napoca,20186,29.0,M,Business,Gaming,2,2126.12,5,4039.64,Card,Easybox,1.9,0,4.6
+101431,2024-09-30,Brasov,20601,32.0,F,Genius,Casa si gradina,4,872.58,15,2966.78,Card,Easybox,2.3,0,4.7
+100523,2024-10-01,Iasi,20550,,M,Standard,Electrocasnice,1,367.22,15,312.14,Ramburs,Easybox,2.4,0,4.9
+100561,2024-10-01,Brasov,20408,48.0,F,Genius,Electrocasnice,3,1531.77,10,4135.78,Card,Curier,1.5,0,4.9
+100676,2024-10-01,Craiova,20046,41.0,F,Genius,Laptopuri,4,4742.11,5,18020.01,Card,Easybox,3.2,0,5.0
+100201,2024-10-02,Brasov,20445,26.0,M,Genius,Fashion,4,465.5,10,1675.8,Rate online,Curier,2.3,0,5.0
+100367,2024-10-02,Constanta,20742,29.0,M,Genius,Fashion,4,471.83,10,1698.6,Card,Easybox,1.3,0,5.0
+101414,2024-10-02,Oradea,20386,18.0,M,Standard,Casa si gradina,2,975.57,10,1756.02,Card,Easybox,3.3,0,4.6
+100761,2024-10-02,Cluj-Napoca,20109,54.0,M,Business,TV,1,3993.27,10,3593.95,Card,Curier,1.5,0,5.0
+101016,2024-10-03,Constanta,20322,54.0,M,Standard,Telefoane,4,3595.57,5,13663.17,Transfer,Easybox,3.1,0,4.9
+100958,2024-10-04,Ploiesti,20266,23.0,F,Business,Gaming,4,487.8,10,1756.1,Card,Easybox,2.8,0,4.8
+100278,2024-10-04,Timisoara,20700,36.0,F,Standard,Gaming,4,1301.37,15,4424.67,Transfer,Curier,3.5,1,3.9
+100486,2024-10-05,Bucuresti,20195,27.0,F,Standard,Laptopuri,4,6618.69,0,26474.75,Rate online,Curier,2.0,0,5.0
+100394,2024-10-07,Constanta,20444,41.0,F,Standard,TV,3,1284.62,10,3468.48,Card,Curier,1.0,0,4.7
+100765,2024-10-07,Sibiu,20514,51.0,M,Standard,Casa si gradina,2,830.61,0,1661.22,Card,Easybox,3.6,0,5.0
+100288,2024-10-08,Bucuresti,20496,48.0,F,Genius,Laptopuri,1,5367.46,20,4293.97,Card,Easybox,1.2,1,4.4
+100611,2024-10-08,Oradea,20138,41.0,F,Business,Gaming,2,1470.04,5,2793.08,Ramburs,Ridicare showroom,2.2,0,4.7
+100731,2024-10-08,Craiova,20249,34.0,M,Business,Telefoane,3,1754.36,10,4736.77,Rate online,Curier,2.6,1,4.1
+100532,2024-10-08,Iasi,20715,34.0,M,Genius,TV,1,3260.53,5,3097.51,Rate online,Curier,1.5,0,5.0
+101128,2024-10-08,Constanta,20670,36.0,F,Genius,TV,1,2570.41,15,2184.85,Rate online,Easybox,1.7,0,5.0
+100037,2024-10-09,Bucuresti,20237,36.0,M,Genius,Electrocasnice,3,1327.76,25,2987.47,Card,Curier,1.0,0,5.0
+101424,2024-10-09,Craiova,20496,34.0,F,Standard,Laptopuri,4,5305.55,0,21222.2,Ramburs,Curier,2.1,0,5.0
+100324,2024-10-11,Constanta,20269,32.0,M,Business,Gaming,4,1664.69,0,6658.77,Transfer,Easybox,2.7,0,5.0
+100714,2024-10-11,Constanta,20386,28.0,F,Genius,Casa si gradina,3,727.09,25,1635.95,Rate online,Ridicare showroom,2.8,0,4.4
+100188,2024-10-11,Craiova,20696,34.0,F,Genius,Electrocasnice,4,981.6,15,3337.43,Ramburs,Curier,2.3,1,4.7
+100476,2024-10-12,Sibiu,20596,40.0,M,Business,Telefoane,2,1312.44,20,2099.91,Ramburs,Easybox,2.8,0,4.3
+101082,2024-10-12,Craiova,20731,44.0,M,Genius,Casa si gradina,4,1187.06,5,4510.83,Card,Curier,3.4,0,4.8
+101145,2024-10-12,Bucuresti,20366,18.0,M,Standard,Laptopuri,1,3313.46,15,2816.44,Rate online,Ridicare showroom,1.2,0,4.3
+100272,2024-10-12,Sibiu,20503,18.0,M,Standard,Telefoane,4,3365.34,5,12788.31,Transfer,Curier,2.0,0,5.0
+101247,2024-10-13,Ploiesti,20656,35.0,F,Business,Gaming,1,734.74,0,734.74,Ramburs,Ridicare showroom,2.2,0,5.0
+101105,2024-10-13,Cluj-Napoca,20783,43.0,M,Genius,Electrocasnice,2,389.48,0,778.95,Card,Curier,2.6,0,4.5
+100700,2024-10-13,Brasov,20181,44.0,M,Standard,Telefoane,2,2952.82,0,5905.64,Card,Curier,3.5,1,4.2
+101435,2024-10-14,Bucuresti,20775,18.0,M,Standard,Telefoane,2,2967.28,0,5934.57,Transfer,Easybox,2.0,0,4.9
+100256,2024-10-15,Bucuresti,20666,27.0,F,Genius,Fashion,1,323.02,5,306.87,Card,Easybox,1.5,0,4.4
+100230,2024-10-15,Timisoara,20189,18.0,M,Standard,Electrocasnice,2,845.55,15,1437.43,Rate online,Easybox,2.8,0,5.0
+101256,2024-10-15,Craiova,20157,41.0,M,Standard,Fashion,3,414.96,10,1120.38,Card,Curier,2.7,0,4.4
+100189,2024-10-15,Cluj-Napoca,20211,45.0,M,Genius,Fashion,1,324.71,10,292.24,Card,Ridicare showroom,3.0,0,4.2
+100038,2024-10-16,Oradea,20491,25.0,M,Genius,Gaming,2,2007.78,0,4015.55,Ramburs,Ridicare showroom,1.6,0,5.0
+101122,2024-10-17,Bucuresti,20603,52.0,F,Business,Electrocasnice,3,1549.5,5,4416.06,Rate online,Easybox,2.8,0,4.0
+100325,2024-10-17,Iasi,20558,25.0,M,Genius,Fashion,4,389.76,0,1559.03,Card,Easybox,2.6,0,4.8
+100592,2024-10-17,Bucuresti,20518,44.0,M,Standard,Laptopuri,4,6233.64,0,24934.55,Card,Ridicare showroom,1.4,0,4.5
+100149,2024-10-17,Iasi,20167,18.0,M,Business,Laptopuri,1,6519.55,0,6519.55,Ramburs,Easybox,2.5,0,5.0
+101301,2024-10-17,Bucuresti,20644,23.0,M,Business,Telefoane,4,4193.45,5,15935.09,Card,Easybox,3.9,1,4.1
+101172,2024-10-18,Ploiesti,20576,44.0,M,Genius,TV,4,2989.1,0,11956.41,Ramburs,Easybox,2.4,0,4.6
+100306,2024-10-19,Bucuresti,20336,23.0,M,Genius,Gaming,2,1854.08,20,2966.53,Card,Curier,2.7,0,4.2
+100375,2024-10-19,Timisoara,20230,18.0,F,Genius,Electrocasnice,1,1482.63,25,1111.98,Card,Easybox,2.7,0,5.0
+101274,2024-10-20,Oradea,20189,45.0,M,Business,Gaming,4,364.86,10,1313.49,Card,Curier,3.4,0,4.6
+101399,2024-10-20,Sibiu,20637,45.0,F,Standard,Gaming,1,1714.22,20,1371.37,Ramburs,Curier,1.1,0,5.0
+100404,2024-10-20,Brasov,20487,27.0,F,Standard,Electrocasnice,4,544.25,10,1959.29,Ramburs,Easybox,3.0,0,4.6
+101005,2024-10-21,Bucuresti,20122,36.0,M,Business,TV,2,2308.79,20,3694.07,Ramburs,Easybox,3.0,0,4.6
+100035,2024-10-21,Timisoara,20770,19.0,F,Genius,Gaming,1,414.34,10,372.91,Card,Easybox,1.7,0,4.3
+101020,2024-10-21,Cluj-Napoca,20686,29.0,M,Genius,Laptopuri,2,2918.68,15,4961.76,Ramburs,Ridicare showroom,1.7,0,4.5
+100347,2024-10-22,Craiova,20185,30.0,F,Genius,Casa si gradina,3,524.11,10,1415.1,Card,Easybox,3.6,1,4.2
+100576,2024-10-22,Ploiesti,20136,40.0,M,Genius,Gaming,2,1497.2,10,2694.96,Card,Easybox,2.5,0,5.0
+101176,2024-10-22,Bucuresti,20720,32.0,F,Genius,Fashion,2,290.41,5,551.78,Card,Easybox,1.6,0,4.7
+100202,2024-10-24,Iasi,20371,39.0,F,Genius,Casa si gradina,4,1379.44,25,4138.32,Card,Curier,2.2,0,4.6
+100792,2024-10-24,Oradea,20541,39.0,F,Genius,Laptopuri,4,5482.56,0,21930.24,Rate online,Curier,2.0,0,5.0
+100449,2024-10-24,Iasi,20741,33.0,M,Genius,Electrocasnice,1,372.33,0,372.33,Transfer,Curier,3.6,0,4.8
+100085,2024-10-25,Bucuresti,20797,41.0,M,Genius,Electrocasnice,3,1107.87,5,3157.44,Card,Curier,2.0,0,5.0
+101013,2024-10-25,Sibiu,20362,48.0,F,Genius,Gaming,3,530.7,20,1273.69,Card,Easybox,2.5,0,4.0
+100597,2024-10-25,Bucuresti,20073,65.0,F,Standard,TV,4,1355.92,15,4610.12,Card,Curier,1.7,0,4.9
+100686,2024-10-26,Sibiu,20356,40.0,F,Standard,Laptopuri,1,2683.89,10,2415.5,Ramburs,Easybox,2.8,0,4.0
+100283,2024-10-27,Bucuresti,20619,39.0,M,Business,Telefoane,3,1464.6,15,3734.74,Rate online,Easybox,1.8,1,4.6
+100492,2024-10-27,Bucuresti,20215,34.0,F,Business,TV,3,3896.78,20,9352.27,Card,Easybox,1.2,0,5.0
+101440,2024-10-27,Bucuresti,20251,46.0,F,Standard,Casa si gradina,2,114.54,10,206.18,Card,Curier,3.1,0,4.0
+100696,2024-10-28,Oradea,20779,35.0,M,Genius,Gaming,3,2167.37,10,5851.89,Transfer,Easybox,3.6,0,4.8
+101188,2024-10-29,Oradea,20431,52.0,M,Genius,Casa si gradina,1,972.82,15,826.9,Rate online,Curier,1.0,0,4.8
+100600,2024-10-30,Ploiesti,20329,18.0,F,Genius,TV,1,2153.87,20,1723.09,Ramburs,Curier,2.9,0,4.7
+101185,2024-10-30,Iasi,20170,46.0,M,Genius,Telefoane,1,1555.65,10,1400.09,Rate online,Curier,1.4,0,4.6
+100508,2024-10-30,Timisoara,20361,34.0,F,Standard,Fashion,2,139.49,10,251.08,Transfer,Curier,2.4,0,4.8
+101324,2024-10-31,Brasov,20504,42.0,M,Genius,Fashion,4,481.46,10,1733.26,Transfer,Curier,2.8,0,4.7
+100941,2024-10-31,Brasov,20423,41.0,F,Standard,Telefoane,4,4191.37,10,15088.93,Card,Curier,1.3,0,4.4
+100951,2024-11-01,Timisoara,20552,25.0,M,Standard,Gaming,3,1794.73,25,4038.15,Card,Easybox,3.1,0,5.0
+101004,2024-11-02,Cluj-Napoca,20307,33.0,M,Genius,Electrocasnice,3,1386.44,10,3743.38,Ramburs,Curier,2.4,0,5.0
+100499,2024-11-02,Constanta,20111,46.0,M,Standard,Laptopuri,2,6197.64,5,11775.51,Card,Curier,2.3,1,4.3
+100698,2024-11-03,Bucuresti,20503,18.0,M,Genius,Gaming,4,1453.77,10,5233.58,Card,Curier,2.1,0,4.9
+101420,2024-11-04,Bucuresti,20492,34.0,F,Business,Casa si gradina,3,1021.52,5,2911.33,Card,Curier,1.0,0,5.0
+100277,2024-11-05,Cluj-Napoca,20618,34.0,M,Standard,Telefoane,1,3137.17,15,2666.6,Rate online,Easybox,2.5,0,4.1
+101135,2024-11-05,Cluj-Napoca,20775,39.0,F,Standard,Casa si gradina,1,777.27,20,621.81,Rate online,Curier,2.7,1,4.7
+101492,2024-11-05,Sibiu,20458,45.0,M,Standard,Fashion,3,425.19,5,1211.79,Transfer,Curier,2.4,0,4.5
+100270,2024-11-05,Craiova,20478,38.0,M,Business,Electrocasnice,3,1384.07,15,3529.37,Card,Curier,2.4,0,
+101303,2024-11-06,Iasi,20553,31.0,M,Genius,Fashion,4,105.75,10,380.69,Ramburs,Ridicare showroom,1.8,0,4.9
+100296,2024-11-06,Constanta,20229,32.0,F,Standard,Casa si gradina,3,483.52,5,1378.05,Card,Curier,1.8,0,4.4
+101282,2024-11-07,Bucuresti,20328,23.0,F,Genius,Laptopuri,2,2337.28,20,3739.65,Ramburs,Easybox,1.7,0,4.6
+100302,2024-11-07,Cluj-Napoca,20340,44.0,F,Business,Electrocasnice,1,1129.43,15,960.02,Card,Curier,2.8,0,4.4
+100061,2024-11-07,Bucuresti,20142,34.0,M,Standard,TV,2,5195.32,10,9351.57,Rate online,Easybox,1.6,0,5.0
+100023,2024-11-08,Bucuresti,20358,21.0,M,Genius,Casa si gradina,2,1247.67,15,2121.04,Ramburs,Easybox,1.0,0,5.0
+100824,2024-11-08,Ploiesti,20293,,F,Standard,TV,1,1521.11,5,1445.05,Card,Curier,1.5,1,5.0
+100923,2024-11-08,Craiova,20187,32.0,M,Standard,Gaming,2,2048.5,0,4097.01,Card,Curier,1.9,0,5.0
+101211,2024-11-08,Timisoara,20790,20.0,M,Standard,Fashion,4,488.24,0,1952.95,Card,Easybox,2.3,0,4.8
+100450,2024-11-08,Oradea,20033,38.0,M,Standard,Gaming,1,2423.66,0,2423.66,Card,Curier,1.8,0,4.6
+101045,2024-11-09,Ploiesti,20324,,F,Standard,Electrocasnice,4,1009.43,5,3835.84,Card,Curier,2.8,0,4.7
+101459,2024-11-11,Brasov,20329,30.0,M,Business,Casa si gradina,1,422.33,0,422.33,Rate online,Curier,2.1,0,5.0
+101058,2024-11-11,Timisoara,20384,44.0,F,Genius,Telefoane,4,1470.84,10,5295.01,Card,Curier,2.7,0,4.1
+100822,2024-11-12,Brasov,20233,,M,Business,Gaming,3,407.4,20,977.76,Rate online,Easybox,2.8,0,4.6
+101307,2024-11-12,Brasov,20779,49.0,M,Standard,Gaming,3,1022.63,10,2761.11,Ramburs,Easybox,2.0,0,5.0
+101278,2024-11-12,Iasi,20487,32.0,M,Standard,Electrocasnice,4,992.56,5,3771.73,Rate online,Easybox,2.5,0,4.8
+100880,2024-11-13,Timisoara,20794,24.0,M,Genius,Gaming,3,1880.57,5,5359.62,Ramburs,Easybox,3.7,0,4.6
+101150,2024-11-14,Bucuresti,20670,41.0,M,Genius,Casa si gradina,2,1200.25,15,2040.42,Rate online,Easybox,1.4,0,4.6
+100163,2024-11-14,Cluj-Napoca,20259,52.0,M,Business,Telefoane,1,3396.75,20,2717.4,Rate online,Curier,2.6,1,4.9
+100185,2024-11-16,Oradea,20077,24.0,M,Standard,Fashion,1,129.49,10,116.54,Card,Curier,2.7,0,4.6
+100448,2024-11-16,Craiova,20185,45.0,M,Business,Gaming,3,2434.5,20,5842.79,Card,Ridicare showroom,3.2,0,5.0
+101003,2024-11-17,Iasi,20138,32.0,F,Genius,Electrocasnice,4,1538.12,5,5844.86,Card,Curier,2.0,0,4.4
+101483,2024-11-17,Sibiu,20713,28.0,M,Standard,Gaming,2,483.85,10,870.93,Ramburs,Curier,,1,4.8
+100602,2024-11-18,Cluj-Napoca,20359,45.0,M,Business,Fashion,4,134.92,0,539.66,Rate online,Easybox,,0,4.4
+100137,2024-11-18,Constanta,20694,39.0,M,Genius,Casa si gradina,1,624.36,25,468.27,Card,Easybox,2.6,0,4.5
+101481,2024-11-18,Iasi,20250,33.0,M,Genius,Laptopuri,3,4990.75,15,12726.41,Ramburs,Curier,2.9,0,4.6
+100330,2024-11-19,Oradea,20316,18.0,F,Genius,Telefoane,3,2325.97,10,6280.13,Card,Ridicare showroom,2.8,0,5.0
+100591,2024-11-20,Timisoara,20448,29.0,M,Standard,Casa si gradina,1,569.69,0,569.69,Ramburs,Curier,1.4,0,4.8
+100170,2024-11-21,Timisoara,20550,27.0,M,Genius,Casa si gradina,4,1227.65,10,4419.54,Transfer,Curier,2.6,0,4.9
+100079,2024-11-21,Bucuresti,20733,32.0,M,Standard,Gaming,3,2587.84,20,6210.81,Rate online,Easybox,2.2,0,4.7
+101236,2024-11-22,Cluj-Napoca,20338,31.0,M,Genius,Electrocasnice,1,925.05,5,878.79,Card,Easybox,1.7,0,4.9
+100579,2024-11-22,Timisoara,20374,36.0,F,Genius,Fashion,1,206.59,20,165.27,Ramburs,Easybox,2.3,1,3.9
+100459,2024-11-23,Timisoara,20767,36.0,F,Business,Fashion,2,436.91,10,786.44,Ramburs,Curier,3.5,0,4.7
+100683,2024-11-23,Iasi,20706,24.0,M,Standard,Electrocasnice,3,1397.67,20,3354.41,Ramburs,Easybox,2.6,0,5.0
+100179,2024-11-23,Timisoara,20265,52.0,M,Genius,Casa si gradina,4,1239.68,0,4958.73,Rate online,Easybox,3.3,0,4.2
+100322,2024-11-24,Brasov,20301,47.0,F,Standard,Gaming,4,1405.76,15,4779.58,Ramburs,Easybox,2.3,0,4.4
+100885,2024-11-24,Oradea,20116,41.0,M,Genius,Telefoane,1,674.83,15,573.6,Card,Easybox,2.8,0,4.6
+100851,2024-11-24,Bucuresti,20192,28.0,M,Standard,Telefoane,2,708.27,10,1274.88,Transfer,Easybox,1.0,0,4.9
+100950,2024-11-25,Constanta,20086,55.0,F,Genius,Telefoane,3,2665.21,15,6796.28,Ramburs,Curier,2.3,0,4.5
+101050,2024-11-25,Cluj-Napoca,20766,26.0,F,Standard,Telefoane,3,1587.65,15,4048.52,Card,Easybox,2.9,1,4.9
+101136,2024-11-26,Timisoara,20181,31.0,M,Genius,Telefoane,2,2085.79,20,3337.27,Card,Easybox,2.5,1,5.0
+100379,2024-11-26,Cluj-Napoca,20202,25.0,F,Standard,Laptopuri,3,4645.87,15,11846.97,Transfer,Curier,2.6,0,4.6
+100469,2024-11-26,Timisoara,20720,37.0,M,Standard,Electrocasnice,3,940.59,25,2116.32,Rate online,Curier,1.4,0,5.0
+101240,2024-11-27,Ploiesti,20011,51.0,F,Standard,Electrocasnice,4,1069.12,0,4276.47,Card,Ridicare showroom,1.0,0,5.0
+100801,2024-11-27,Cluj-Napoca,20521,43.0,F,Standard,TV,4,4995.5,0,19981.98,Rate online,Curier,3.1,0,4.7
+100066,2024-11-27,Sibiu,20112,37.0,F,Standard,Gaming,2,1333.19,10,2399.74,Card,Ridicare showroom,3.7,1,4.3
+100601,2024-11-27,Iasi,20432,29.0,F,Business,Gaming,1,2005.71,5,1905.43,Transfer,Ridicare showroom,3.3,0,4.5
+100308,2024-11-27,Bucuresti,20364,25.0,F,Standard,TV,1,2987.36,25,2240.52,Card,Easybox,2.3,1,4.1
+100585,2024-11-28,Cluj-Napoca,20377,18.0,M,Business,Casa si gradina,3,977.26,20,2345.42,Card,Curier,2.5,0,3.7
+100271,2024-11-28,Brasov,20404,46.0,M,Standard,Electrocasnice,3,1075.3,5,3064.61,Rate online,Curier,1.9,0,4.6
+100049,2024-11-29,Constanta,20203,32.0,M,Standard,TV,1,2455.39,10,2209.85,Ramburs,Ridicare showroom,1.4,0,4.9
+100753,2024-11-29,Bucuresti,20250,46.0,M,Genius,Telefoane,3,1901.81,10,5134.89,Rate online,Curier,2.1,0,4.6
+100952,2024-11-29,Constanta,20271,55.0,M,Genius,Telefoane,2,3164.8,10,5696.64,Card,Curier,5.1,0,4.3
+100748,2024-11-30,Oradea,20479,21.0,F,Genius,Laptopuri,1,5060.15,10,4554.14,Card,Curier,3.0,0,4.7
+101283,2024-11-30,Oradea,20228,28.0,F,Standard,Laptopuri,3,5116.51,0,15349.52,Transfer,Easybox,4.0,0,4.0
+101358,2024-11-30,Ploiesti,20125,41.0,M,Standard,Gaming,2,1264.45,5,2402.46,Ramburs,Easybox,3.4,0,4.4
+101349,2024-12-01,Constanta,20152,25.0,F,Genius,Laptopuri,4,5791.04,20,18531.32,Card,Easybox,3.4,0,4.6
+100477,2024-12-02,Bucuresti,20300,38.0,F,Genius,Laptopuri,1,4212.4,10,3791.16,Card,Curier,1.0,0,5.0
+100529,2024-12-02,Brasov,20316,32.0,M,Standard,Fashion,4,302.79,5,1150.58,Card,Ridicare showroom,1.5,0,4.6
+100053,2024-12-03,Bucuresti,20686,27.0,M,Standard,Fashion,2,207.25,5,393.77,Rate online,Easybox,2.2,0,4.8
+100648,2024-12-04,Bucuresti,20678,59.0,M,Standard,Gaming,4,2586.53,15,8794.21,Rate online,Ridicare showroom,1.0,0,4.7
+100800,2024-12-05,Ploiesti,20697,33.0,F,Standard,TV,3,4117.98,5,11736.24,Rate online,Easybox,3.4,0,4.6
+100549,2024-12-05,Cluj-Napoca,20674,29.0,M,Standard,Fashion,3,141.63,10,382.41,Card,Ridicare showroom,2.8,0,4.3
+101090,2024-12-06,Cluj-Napoca,20356,34.0,M,Business,Laptopuri,2,3892.33,0,7784.66,Ramburs,Easybox,1.7,0,4.9
+100889,2024-12-07,Bucuresti,20303,24.0,M,Genius,Telefoane,1,3267.86,0,3267.86,Rate online,Easybox,2.1,0,4.8
+100624,2024-12-07,Bucuresti,20265,38.0,F,Genius,Gaming,4,703.41,0,2813.65,Transfer,Easybox,1.8,0,4.4
+101478,2024-12-07,Brasov,20310,41.0,F,Standard,Casa si gradina,4,1023.0,0,4092.0,Card,Curier,2.0,0,4.6
+100370,2024-12-08,Iasi,20689,28.0,M,Business,Casa si gradina,1,1182.69,10,1064.42,Card,Curier,2.9,0,4.5
+101095,2024-12-08,Timisoara,20748,31.0,M,Genius,Gaming,4,944.17,10,3399.01,Transfer,Easybox,2.0,1,4.4
+100634,2024-12-09,Sibiu,20796,58.0,M,Standard,Laptopuri,3,6628.34,10,17896.51,Card,Easybox,1.5,0,5.0
+100599,2024-12-09,Ploiesti,20709,36.0,F,Genius,Casa si gradina,1,261.12,10,235.01,Card,Ridicare showroom,3.0,0,4.7
+101103,2024-12-10,Oradea,20338,33.0,F,Standard,Fashion,3,271.83,15,693.17,Ramburs,Ridicare showroom,4.1,0,4.5
+100681,2024-12-10,Timisoara,20567,33.0,F,Business,Electrocasnice,1,1330.9,5,1264.36,Ramburs,Curier,2.9,0,4.7
+101460,2024-12-11,Bucuresti,20343,42.0,M,Genius,Laptopuri,4,6552.9,0,26211.62,Rate online,Ridicare showroom,2.3,0,4.7
+100342,2024-12-11,Bucuresti,20674,38.0,F,Standard,Casa si gradina,4,840.98,15,2859.32,Rate online,Easybox,1.0,0,4.6
+101199,2024-12-12,Bucuresti,20662,60.0,M,Standard,Telefoane,1,1955.22,15,1661.93,Rate online,Curier,1.0,0,5.0
+100268,2024-12-12,Bucuresti,20434,37.0,M,Genius,Electrocasnice,1,442.57,10,398.31,Transfer,Curier,1.4,0,4.8
+100152,2024-12-12,Brasov,20022,30.0,M,Standard,Casa si gradina,4,456.37,15,1551.67,Rate online,Curier,1.5,0,5.0
+100957,2024-12-13,Sibiu,20323,23.0,M,Genius,Fashion,1,334.6,0,334.6,Card,Curier,1.6,0,4.8
+100911,2024-12-13,Bucuresti,20315,39.0,F,Genius,Fashion,3,366.4,15,934.31,Card,Curier,2.2,0,4.8
+100178,2024-12-13,Oradea,20265,49.0,M,Standard,Casa si gradina,3,673.59,20,1616.61,Card,Ridicare showroom,2.9,0,4.4
+101445,2024-12-14,Bucuresti,20773,47.0,M,Standard,Telefoane,3,1549.32,20,3718.38,Card,Easybox,1.2,0,5.0
+101147,2024-12-15,Brasov,20064,65.0,M,Business,Fashion,4,386.35,5,1468.14,Card,Curier,1.0,0,
+100603,2024-12-16,Oradea,20797,21.0,F,Standard,Casa si gradina,2,1149.03,15,1953.35,Ramburs,Curier,3.4,0,4.3
+100069,2024-12-17,Timisoara,20250,43.0,F,Genius,Electrocasnice,1,946.5,15,804.53,Transfer,Curier,4.1,0,4.3
+101206,2024-12-18,Ploiesti,20178,32.0,M,Genius,Electrocasnice,3,935.51,5,2666.19,Card,Curier,1.6,0,4.6
+100294,2024-12-18,Cluj-Napoca,20074,43.0,M,Standard,Electrocasnice,3,1211.13,20,2906.7,Card,Curier,3.5,0,4.2
+100501,2024-12-18,Brasov,20767,18.0,F,Standard,TV,1,4570.93,5,4342.38,Ramburs,Curier,2.4,0,4.5
+100047,2024-12-18,Brasov,20783,24.0,M,Business,Laptopuri,1,3052.82,15,2594.9,Card,Ridicare showroom,2.8,0,4.9
+100025,2024-12-19,Constanta,20780,33.0,F,Standard,Fashion,2,377.43,15,641.62,Ramburs,Easybox,2.6,0,4.3
+101142,2024-12-19,Bucuresti,20653,33.0,F,Standard,Fashion,4,399.19,5,1516.94,Rate online,Easybox,2.4,0,4.7
+100456,2024-12-21,Timisoara,20590,49.0,M,Business,Telefoane,1,4091.63,15,3477.88,Card,Easybox,2.6,0,4.7
+100956,2024-12-21,Cluj-Napoca,20565,38.0,F,Genius,Casa si gradina,4,798.76,5,3035.29,Ramburs,Easybox,2.1,0,4.4
+101081,2024-12-21,Constanta,20218,26.0,M,Genius,Telefoane,2,596.26,10,1073.28,Transfer,Curier,2.4,0,4.0
+101098,2024-12-23,Bucuresti,20624,34.0,F,Genius,Fashion,1,250.88,15,213.25,Rate online,Easybox,1.8,0,4.8
+100216,2024-12-23,Oradea,20518,35.0,F,Standard,TV,3,4280.77,0,12842.32,Ramburs,Ridicare showroom,2.5,0,4.7
+101371,2024-12-23,Brasov,20311,43.0,M,Standard,Electrocasnice,4,1126.82,10,4056.56,Card,Easybox,2.3,0,4.7
+100091,2024-12-24,Iasi,20015,46.0,M,Standard,Electrocasnice,1,593.98,15,504.88,Card,Curier,3.8,0,4.3
+100915,2024-12-24,Iasi,20450,33.0,M,Business,Casa si gradina,1,733.25,10,659.93,Transfer,Curier,3.6,0,4.9
+100472,2024-12-25,Constanta,20576,37.0,F,Standard,Gaming,1,2528.23,0,2528.23,Ramburs,Curier,2.4,0,4.9
+100440,2024-12-25,Craiova,20273,47.0,M,Standard,TV,2,1370.21,10,2466.37,Transfer,Curier,1.9,1,5.0
+100712,2024-12-26,Ploiesti,20700,34.0,F,Business,TV,2,3021.41,10,5438.54,Transfer,Ridicare showroom,2.2,0,4.7
+100517,2024-12-26,Iasi,20483,51.0,M,Genius,Telefoane,2,1534.65,10,2762.38,Ramburs,Easybox,2.0,0,4.9
+100397,2024-12-28,Timisoara,20324,42.0,M,Standard,Fashion,3,355.47,0,1066.4,Card,Curier,2.8,0,4.6
+101064,2024-12-28,Brasov,20200,32.0,M,Standard,TV,1,3266.3,25,2449.72,Transfer,Curier,3.4,1,4.4
+101413,2024-12-29,Constanta,20164,31.0,M,Genius,Fashion,3,304.02,0,912.07,Rate online,Curier,2.4,0,5.0
+100909,2024-12-30,Iasi,20743,28.0,F,Business,Telefoane,1,1720.21,10,1548.19,Rate online,Ridicare showroom,3.3,0,4.8
+101158,2024-12-30,Bucuresti,20124,37.0,F,Genius,Electrocasnice,3,1056.83,0,3170.5,Card,Curier,2.3,0,4.6
+100299,2024-12-30,Brasov,20685,28.0,F,Genius,Fashion,2,312.8,5,594.32,Rate online,Ridicare showroom,2.8,0,4.5
+100242,2024-12-31,Brasov,20536,34.0,M,Standard,Fashion,1,176.91,10,159.22,Card,Curier,2.3,0,5.0
+101210,2024-12-31,Brasov,20416,38.0,M,Standard,Laptopuri,4,5142.58,15,17484.77,Ramburs,Easybox,2.4,1,4.8
+100678,2024-12-31,Iasi,20633,31.0,M,Standard,Gaming,2,2186.19,0,4372.39,Card,Ridicare showroom,1.2,0,5.0
+100640,2024-12-31,Iasi,20318,29.0,M,Genius,Fashion,2,434.59,10,782.27,Ramburs,Curier,1.7,0,4.9
+100791,2025-01-01,Bucuresti,20249,35.0,M,Standard,Telefoane,4,4096.66,0,16386.64,Rate online,Curier,1.7,0,4.6
+101153,2025-01-01,Cluj-Napoca,20650,18.0,F,Standard,Electrocasnice,1,1367.39,0,1367.39,Transfer,Curier,3.4,0,4.3
+100497,2025-01-02,Craiova,20009,18.0,F,Business,Laptopuri,3,3282.64,20,7878.33,Card,Curier,2.5,0,4.2
+100125,2025-01-02,Craiova,20034,48.0,M,Standard,Electrocasnice,1,844.04,25,633.03,Card,Easybox,1.4,0,
+101341,2025-01-03,Timisoara,20480,35.0,F,Standard,Electrocasnice,4,1333.68,10,4801.24,Ramburs,Curier,1.7,0,4.9
+100547,2025-01-03,Ploiesti,20159,31.0,F,Standard,Laptopuri,3,4113.68,10,11106.93,Card,Easybox,1.9,0,4.3
+100120,2025-01-03,Ploiesti,20463,,F,Standard,TV,2,1354.58,10,2438.24,Rate online,Curier,2.7,0,5.0
+100515,2025-01-04,Iasi,20147,18.0,M,Genius,Telefoane,4,2033.11,15,6912.57,Rate online,Ridicare showroom,4.2,0,5.0
+100369,2025-01-05,Sibiu,20481,38.0,M,Standard,Telefoane,1,2455.6,5,2332.82,Ramburs,Easybox,3.0,0,4.9
+100108,2025-01-06,Cluj-Napoca,20488,28.0,M,Standard,Telefoane,4,1479.01,10,5324.44,Ramburs,Easybox,1.7,0,4.4
+100783,2025-01-06,Bucuresti,20033,48.0,F,Standard,Laptopuri,2,3562.92,15,6056.97,Card,Easybox,1.4,0,5.0
+100946,2025-01-07,Iasi,20463,42.0,M,Standard,Telefoane,3,2614.81,15,6667.76,Card,Easybox,3.4,0,4.6
+100818,2025-01-08,Iasi,20332,46.0,F,Standard,Gaming,3,2045.58,0,6136.74,Card,Easybox,2.8,0,4.1
+101314,2025-01-08,Constanta,20061,40.0,M,Genius,Electrocasnice,1,399.93,0,399.93,Transfer,Easybox,1.2,1,4.9
+101030,2025-01-08,Bucuresti,20225,18.0,F,Genius,Laptopuri,4,5082.69,15,17281.14,Transfer,Curier,2.1,0,4.3
+100584,2025-01-08,Cluj-Napoca,20312,43.0,M,Standard,Laptopuri,3,2742.87,10,7405.75,Ramburs,Curier,2.6,0,4.4
+100131,2025-01-09,Cluj-Napoca,20460,22.0,M,Genius,Telefoane,1,2273.84,15,1932.77,Card,Curier,2.9,0,4.8
+100339,2025-01-10,Cluj-Napoca,20199,39.0,M,Genius,Electrocasnice,4,1311.55,0,5246.21,Transfer,Easybox,2.6,0,4.5
+100884,2025-01-10,Oradea,20344,18.0,M,Genius,Gaming,1,270.25,5,256.74,Card,Curier,,0,5.0
+100176,2025-01-10,Cluj-Napoca,20152,44.0,M,Standard,Electrocasnice,2,1523.14,10,2741.65,Card,Easybox,2.8,0,4.5
+100147,2025-01-10,Timisoara,20088,40.0,M,Standard,Telefoane,3,1570.89,5,4477.04,Ramburs,Curier,2.7,0,4.8
+100554,2025-01-11,Bucuresti,20281,29.0,F,Standard,Casa si gradina,2,1195.45,5,2271.36,Rate online,Easybox,1.6,0,5.0
+100182,2025-01-12,Bucuresti,20277,48.0,M,Standard,Casa si gradina,4,1166.66,10,4199.97,Ramburs,Easybox,1.5,0,4.8
+100726,2025-01-12,Cluj-Napoca,20640,40.0,F,Standard,Electrocasnice,3,666.63,15,1699.92,Transfer,Curier,2.7,0,4.5
+101466,2025-01-13,Bucuresti,20342,42.0,M,Business,TV,3,3371.77,10,9103.77,Rate online,Easybox,1.7,0,4.8
+101243,2025-01-14,Bucuresti,20687,,M,Business,Laptopuri,1,2709.88,15,2303.4,Card,Curier,1.5,0,
+100321,2025-01-15,Iasi,20084,34.0,M,Genius,Casa si gradina,4,1306.36,10,4702.9,Ramburs,Curier,3.1,0,5.0
+101271,2025-01-15,Bucuresti,20473,21.0,M,Genius,Casa si gradina,2,310.32,20,496.51,Card,Easybox,2.4,0,5.0
+101281,2025-01-16,Bucuresti,20079,32.0,F,Standard,Laptopuri,3,2408.13,0,7224.38,Rate online,Curier,1.3,0,5.0
+101456,2025-01-16,Bucuresti,20051,36.0,F,Standard,Electrocasnice,1,770.48,0,770.48,Rate online,Easybox,2.7,0,4.6
+101264,2025-01-17,Ploiesti,20508,33.0,M,Standard,Casa si gradina,4,510.49,15,1735.68,Card,Ridicare showroom,2.0,0,4.8
+100870,2025-01-17,Iasi,20662,36.0,F,Business,Telefoane,1,2429.34,10,2186.41,Card,Easybox,3.2,1,4.2
+100621,2025-01-18,Bucuresti,20237,19.0,M,Standard,Fashion,1,195.04,5,185.29,Transfer,Easybox,1.3,0,5.0
+101015,2025-01-18,Bucuresti,20089,38.0,F,Genius,Laptopuri,2,3010.21,10,5418.37,Card,Easybox,2.2,0,4.9
+100475,2025-01-18,Ploiesti,20405,47.0,M,Genius,Telefoane,1,1146.79,5,1089.45,Card,Easybox,1.5,0,5.0
+101134,2025-01-19,Brasov,20445,,M,Standard,TV,4,3720.61,5,14138.31,Card,Easybox,2.1,0,4.5
+101071,2025-01-21,Bucuresti,20755,40.0,M,Standard,Fashion,2,86.64,15,147.28,Transfer,Easybox,1.1,0,5.0
+100691,2025-01-21,Cluj-Napoca,20772,31.0,F,Standard,Telefoane,2,926.19,0,1852.38,Ramburs,Easybox,3.7,0,4.1
+101400,2025-01-22,Timisoara,20213,43.0,F,Standard,Laptopuri,2,3984.43,5,7570.43,Ramburs,Easybox,3.0,0,4.6
+100840,2025-01-22,Bucuresti,20417,26.0,M,Standard,Gaming,4,412.48,20,1319.93,Card,Easybox,2.6,0,5.0
+100483,2025-01-23,Constanta,20281,39.0,F,Standard,Gaming,4,2251.55,15,7655.26,Rate online,Easybox,3.7,0,4.8
+101223,2025-01-23,Cluj-Napoca,20688,34.0,F,Standard,Casa si gradina,2,561.87,5,1067.55,Card,Curier,2.9,0,4.8
+100813,2025-01-24,Cluj-Napoca,20585,40.0,M,Standard,Casa si gradina,2,600.09,5,1140.17,Rate online,Curier,2.0,1,4.4
+100194,2025-01-25,Bucuresti,20417,41.0,F,Genius,Fashion,1,389.34,10,350.41,Card,Curier,2.2,0,
+101194,2025-01-25,Ploiesti,20581,20.0,M,Standard,Casa si gradina,4,1383.03,25,4149.08,Ramburs,Curier,2.4,0,5.0
+100692,2025-01-25,Bucuresti,20720,38.0,M,Standard,Casa si gradina,3,833.02,5,2374.11,Ramburs,Easybox,3.1,0,4.6
+100247,2025-01-25,Bucuresti,20625,28.0,M,Standard,Gaming,4,1998.39,0,7993.55,Card,Easybox,1.0,0,5.0
+100478,2025-01-26,Bucuresti,20095,33.0,M,Genius,Gaming,2,2465.04,0,4930.07,Ramburs,Easybox,1.0,0,5.0
+100027,2025-01-26,Timisoara,20264,,F,Genius,Gaming,2,1090.55,15,1853.94,Rate online,Easybox,2.0,0,5.0
+101471,2025-01-27,Sibiu,20471,33.0,M,Standard,Casa si gradina,3,709.87,0,2129.62,Card,Easybox,1.0,0,5.0
+100704,2025-01-27,Bucuresti,20601,23.0,F,Genius,Fashion,1,158.11,15,134.39,Rate online,Curier,1.5,0,4.7
+101126,2025-01-27,Iasi,20622,44.0,M,Standard,Gaming,4,1242.86,10,4474.31,Card,Easybox,2.4,1,5.0
+100635,2025-01-27,Ploiesti,20621,40.0,F,Standard,Electrocasnice,4,980.27,20,3136.88,Card,Easybox,2.9,0,5.0
+100335,2025-01-28,Iasi,20590,32.0,F,Standard,Electrocasnice,1,621.15,10,559.03,Card,Easybox,2.5,0,4.4
+100524,2025-01-28,Cluj-Napoca,20108,38.0,F,Business,Gaming,3,833.49,20,2000.38,Card,Curier,2.4,1,3.9
+101332,2025-01-30,Brasov,20705,30.0,F,Standard,Gaming,2,1310.36,10,2358.64,Ramburs,Easybox,,0,4.1
+100413,2025-01-30,Bucuresti,20289,22.0,F,Genius,Electrocasnice,1,1479.88,20,1183.9,Ramburs,Curier,1.8,0,5.0
+100530,2025-01-30,Cluj-Napoca,20340,18.0,M,Standard,Telefoane,2,2696.01,15,4583.21,Rate online,Easybox,3.0,0,5.0
+101436,2025-01-30,Bucuresti,20367,39.0,M,Business,Casa si gradina,4,713.33,20,2282.65,Ramburs,Curier,1.0,0,4.8
+100043,2025-01-30,Oradea,20077,56.0,M,Standard,TV,2,2643.24,0,5286.48,Card,Easybox,2.8,0,4.6
+100520,2025-02-01,Bucuresti,20489,19.0,M,Standard,Fashion,1,236.96,15,201.42,Card,Curier,1.5,0,4.9
+100286,2025-02-02,Ploiesti,20461,29.0,M,Standard,Laptopuri,4,6178.76,10,22243.55,Ramburs,Curier,2.3,0,4.9
+100191,2025-02-02,Constanta,20463,47.0,F,Standard,Casa si gradina,4,1122.96,0,4491.84,Rate online,Curier,,0,4.6
+101333,2025-02-03,Constanta,20084,43.0,M,Standard,Gaming,2,1337.58,10,2407.64,Card,Easybox,1.5,0,
+101249,2025-02-04,Sibiu,20482,35.0,F,Standard,Casa si gradina,2,746.13,5,1417.65,Card,Easybox,2.0,0,4.9
+100742,2025-02-04,Craiova,20754,39.0,M,Genius,Electrocasnice,4,425.79,20,1362.52,Rate online,Easybox,2.1,0,4.8
+100148,2025-02-07,Constanta,20141,27.0,M,Standard,Gaming,3,2120.74,10,5726.0,Card,Easybox,3.6,0,4.0
+100467,2025-02-07,Timisoara,20695,38.0,M,Genius,TV,2,4119.12,15,7002.51,Rate online,Curier,2.0,1,4.9
+100750,2025-02-07,Cluj-Napoca,20213,29.0,F,Business,Fashion,3,225.06,15,573.91,Card,Ridicare showroom,3.3,1,4.5
+100432,2025-02-07,Cluj-Napoca,20243,28.0,M,Standard,Fashion,3,336.37,0,1009.11,Rate online,Curier,4.4,1,4.4
+100406,2025-02-07,Cluj-Napoca,20770,34.0,M,Business,Fashion,4,266.77,0,1067.08,Transfer,Easybox,2.6,0,4.1
+100785,2025-02-08,Bucuresti,20281,36.0,M,Standard,Casa si gradina,1,365.67,10,329.1,Ramburs,Easybox,1.4,0,5.0
+100105,2025-02-09,Cluj-Napoca,20319,18.0,M,Genius,Fashion,4,178.81,10,643.71,Card,Curier,2.7,0,5.0
+100728,2025-02-09,Bucuresti,20655,26.0,F,Business,Electrocasnice,3,433.94,5,1236.74,Transfer,Curier,1.7,0,4.2
+100128,2025-02-10,Timisoara,20700,42.0,M,Standard,Electrocasnice,4,586.05,25,1758.14,Transfer,Easybox,3.8,0,4.7
+100998,2025-02-10,Iasi,20256,31.0,F,Genius,Electrocasnice,2,614.68,10,1106.42,Card,Curier,1.0,0,5.0
+101485,2025-02-10,Timisoara,20045,23.0,M,Standard,TV,1,1465.41,15,1245.6,Card,Easybox,1.6,0,3.8
+101189,2025-02-11,Craiova,20501,,F,Business,Electrocasnice,2,668.91,10,1204.03,Ramburs,Easybox,3.5,0,4.9
+100701,2025-02-13,Cluj-Napoca,20180,59.0,M,Standard,Telefoane,4,939.11,20,3005.14,Card,Ridicare showroom,3.4,1,4.7
+100789,2025-02-14,Timisoara,20770,37.0,F,Standard,Fashion,1,163.91,0,163.91,Card,Easybox,2.8,1,3.9
+100544,2025-02-15,Sibiu,20624,28.0,M,Business,Casa si gradina,3,1307.91,10,3531.36,Ramburs,Easybox,1.8,0,4.4
+101212,2025-02-15,Craiova,20069,47.0,F,Standard,Fashion,1,183.85,0,183.85,Rate online,Easybox,2.3,0,4.7
+100846,2025-02-16,Sibiu,20602,32.0,M,Standard,Casa si gradina,3,186.32,25,419.21,Card,Easybox,2.3,0,4.7
+100008,2025-02-17,Iasi,20735,29.0,F,Genius,Fashion,3,273.08,5,778.27,Rate online,Easybox,3.5,0,4.3
+100093,2025-02-17,Constanta,20067,40.0,M,Genius,Laptopuri,1,6736.33,15,5725.88,Card,Easybox,2.9,1,4.8
+100402,2025-02-17,Ploiesti,20246,32.0,F,Genius,Casa si gradina,4,128.24,10,461.67,Card,Ridicare showroom,4.0,0,4.0
+100905,2025-02-18,Bucuresti,20730,50.0,M,Genius,Casa si gradina,3,1147.5,10,3098.26,Rate online,Easybox,1.9,1,4.4
+100006,2025-02-18,Brasov,20239,34.0,M,Standard,Casa si gradina,1,757.49,5,719.62,Card,Ridicare showroom,2.3,0,4.4
+101292,2025-02-18,Bucuresti,20566,53.0,M,Standard,TV,4,1500.56,0,6002.23,Card,Curier,1.2,0,4.5
+100864,2025-02-19,Timisoara,20676,18.0,F,Standard,Gaming,3,2332.89,10,6298.79,Ramburs,Easybox,1.4,0,5.0
+101198,2025-02-19,Ploiesti,20091,37.0,M,Standard,TV,4,1328.6,15,4517.23,Rate online,Ridicare showroom,1.1,0,4.8
+100141,2025-02-21,Sibiu,20490,18.0,F,Standard,Gaming,2,2023.25,0,4046.49,Rate online,Easybox,2.1,0,4.8
+101475,2025-02-21,Timisoara,20341,31.0,F,Standard,Gaming,2,1438.45,10,2589.22,Rate online,Curier,3.1,0,4.6
+100065,2025-02-21,Bucuresti,20406,39.0,M,Genius,TV,2,4365.81,10,7858.45,Ramburs,Curier,1.3,0,4.7
+101356,2025-02-22,Timisoara,20425,31.0,F,Standard,Electrocasnice,3,1524.43,10,4115.96,Card,Curier,2.2,0,4.4
+100177,2025-02-22,Bucuresti,20104,46.0,F,Standard,Laptopuri,3,5587.55,10,15086.38,Card,Ridicare showroom,4.0,0,4.3
+100150,2025-02-22,Craiova,20119,35.0,M,Genius,Electrocasnice,4,1353.4,5,5142.92,Ramburs,Ridicare showroom,2.1,0,5.0
+100908,2025-02-23,Constanta,20122,31.0,F,Business,Electrocasnice,1,721.76,0,721.76,Card,Curier,1.5,0,5.0
+101326,2025-02-23,Constanta,20430,31.0,F,Genius,Fashion,4,390.41,5,1483.56,Card,Ridicare showroom,2.1,0,4.6
+101025,2025-02-26,Constanta,20242,26.0,F,Standard,TV,1,4848.82,0,4848.82,Card,Curier,2.7,0,4.2
+100298,2025-02-26,Craiova,20692,41.0,F,Standard,Fashion,4,201.73,5,766.58,Card,Ridicare showroom,1.5,0,5.0
+101327,2025-02-26,Brasov,20543,37.0,M,Standard,Laptopuri,1,4219.1,10,3797.19,Ramburs,Ridicare showroom,2.2,0,5.0
+100722,2025-02-28,Brasov,20557,40.0,M,Standard,Laptopuri,2,4152.74,5,7890.21,Card,Curier,1.4,0,5.0
+100867,2025-02-28,Constanta,20088,31.0,M,Standard,Fashion,2,190.59,0,381.19,Rate online,Curier,2.3,0,5.0
+100736,2025-03-01,Bucuresti,20136,24.0,F,Standard,TV,3,4705.07,5,13409.45,Card,Curier,1.7,0,4.4
+100220,2025-03-02,Oradea,20513,22.0,M,Standard,Laptopuri,4,6113.9,0,24455.58,Rate online,Curier,2.8,0,4.8
+101204,2025-03-02,Oradea,20039,48.0,F,Business,TV,1,4449.19,25,3336.89,Card,Ridicare showroom,2.9,0,4.6
+100082,2025-03-03,Cluj-Napoca,20608,30.0,F,Genius,Laptopuri,2,3434.61,10,6182.3,Card,Curier,2.3,0,4.6
+100300,2025-03-03,Cluj-Napoca,20751,27.0,M,Standard,TV,1,3687.45,15,3134.33,Ramburs,Easybox,2.1,0,4.4
+101155,2025-03-06,Constanta,20126,60.0,M,Standard,Gaming,2,1314.24,15,2234.22,Ramburs,Ridicare showroom,,0,4.6
+101469,2025-03-07,Brasov,20578,29.0,M,Standard,TV,4,3495.38,5,13282.45,Ramburs,Easybox,1.4,0,5.0
+100869,2025-03-07,Bucuresti,20409,19.0,F,Standard,Electrocasnice,3,808.23,10,2182.21,Rate online,Easybox,3.3,0,4.5
+100078,2025-03-07,Cluj-Napoca,20635,,F,Standard,TV,1,4591.35,5,4361.78,Card,Easybox,2.3,0,4.3
+101321,2025-03-07,Constanta,20188,34.0,F,Genius,Gaming,1,926.35,5,880.03,Card,Easybox,2.2,0,4.7
+100519,2025-03-07,Cluj-Napoca,20284,18.0,M,Genius,Electrocasnice,1,1117.98,15,950.29,Card,Easybox,2.5,0,4.6
+100938,2025-03-07,Bucuresti,20315,50.0,M,Genius,Electrocasnice,2,1180.43,10,2124.78,Transfer,Ridicare showroom,2.7,0,4.6
+101099,2025-03-08,Iasi,20479,31.0,M,Standard,Fashion,1,475.85,0,475.85,Transfer,Ridicare showroom,1.0,0,
+100412,2025-03-08,Bucuresti,20554,40.0,F,Genius,TV,2,1914.42,5,3637.39,Card,Easybox,1.0,0,4.8
+100557,2025-03-09,Oradea,20009,25.0,F,Business,Telefoane,1,4118.77,10,3706.89,Transfer,Easybox,2.4,0,4.8
+101238,2025-03-09,Cluj-Napoca,20778,29.0,M,Genius,Laptopuri,2,4554.05,5,8652.7,Card,Curier,2.0,0,4.5
+100656,2025-03-11,Cluj-Napoca,20610,22.0,M,Standard,Laptopuri,4,6255.67,10,22520.43,Card,Curier,2.4,0,4.9
+100913,2025-03-11,Iasi,20456,42.0,F,Standard,Casa si gradina,2,641.99,10,1155.58,Ramburs,Curier,1.0,0,5.0
+100121,2025-03-11,Cluj-Napoca,20419,45.0,M,Business,Gaming,1,738.8,5,701.86,Ramburs,Ridicare showroom,1.5,0,4.8
+100233,2025-03-12,Constanta,20532,33.0,F,Standard,Casa si gradina,1,1074.62,10,967.16,Card,Curier,1.8,0,4.3
+101346,2025-03-12,Bucuresti,20342,36.0,F,Genius,Gaming,2,1631.38,10,2936.49,Transfer,Ridicare showroom,1.0,0,5.0
+100146,2025-03-12,Timisoara,20051,28.0,M,Standard,Telefoane,4,2216.16,10,7978.19,Card,Ridicare showroom,1.6,0,4.9
+100333,2025-03-13,Ploiesti,20653,43.0,M,Standard,TV,1,3002.31,15,2551.96,Card,Easybox,3.8,0,4.0
+101499,2025-03-14,Brasov,20419,33.0,M,Business,Laptopuri,3,6892.06,0,20676.19,Ramburs,Curier,2.1,0,4.8
+101127,2025-03-14,Craiova,20182,28.0,F,Standard,Gaming,4,1566.88,5,5954.14,Ramburs,Easybox,2.6,1,4.7
+100829,2025-03-14,Iasi,20066,35.0,F,Genius,Fashion,2,320.93,10,577.67,Card,Curier,1.5,0,4.6
+100903,2025-03-15,Bucuresti,20192,18.0,F,Genius,Electrocasnice,4,1291.34,0,5165.37,Rate online,Easybox,2.9,0,4.2
+101339,2025-03-15,Bucuresti,20679,22.0,M,Genius,Fashion,1,236.12,20,188.89,Rate online,Easybox,2.4,0,4.6
+101403,2025-03-16,Iasi,20642,18.0,F,Genius,Casa si gradina,1,294.0,10,264.6,Card,Ridicare showroom,3.3,0,4.3
+100395,2025-03-17,Timisoara,20554,40.0,F,Genius,Electrocasnice,3,745.45,10,2012.72,Card,Curier,2.6,0,4.3
+100055,2025-03-17,Oradea,20366,33.0,F,Genius,TV,4,2143.99,0,8575.96,Transfer,Curier,2.7,0,4.4
+100310,2025-03-18,Bucuresti,20415,28.0,F,Genius,Electrocasnice,1,458.39,15,389.63,Card,Ridicare showroom,2.4,0,4.6
+101344,2025-03-18,Cluj-Napoca,20509,41.0,M,Business,Gaming,3,826.59,5,2355.77,Ramburs,Curier,2.6,1,3.9
+101102,2025-03-19,Bucuresti,20681,27.0,F,Genius,Telefoane,4,2969.37,15,10095.85,Rate online,Curier,3.1,0,4.1
+101059,2025-03-19,Cluj-Napoca,20366,19.0,F,Standard,Gaming,4,1339.74,10,4823.07,Ramburs,Easybox,2.8,0,4.5
+101007,2025-03-19,Cluj-Napoca,20678,,M,Standard,Casa si gradina,3,1322.46,10,3570.63,Ramburs,Ridicare showroom,1.8,0,5.0
+101257,2025-03-19,Sibiu,20375,22.0,F,Genius,Fashion,4,445.27,15,1513.91,Rate online,Curier,2.1,0,4.8
+100254,2025-03-20,Cluj-Napoca,20606,46.0,F,Genius,Telefoane,3,3503.48,5,9984.93,Card,Curier,1.3,0,4.7
+100172,2025-03-20,Bucuresti,20088,40.0,F,Genius,Gaming,2,1704.45,20,2727.13,Card,Curier,1.0,0,4.7
+100332,2025-03-20,Iasi,20484,40.0,M,Business,Telefoane,3,4060.14,5,11571.4,Rate online,Easybox,2.5,0,4.8
+100725,2025-03-21,Bucuresti,20190,45.0,M,Genius,Electrocasnice,2,1472.97,10,2651.34,Ramburs,Curier,2.4,0,4.8
+101328,2025-03-21,Bucuresti,20731,34.0,F,Standard,Gaming,3,766.98,0,2300.95,Rate online,Curier,2.4,0,5.0
+101084,2025-03-21,Sibiu,20518,28.0,F,Genius,Fashion,3,161.74,15,412.45,Transfer,Ridicare showroom,3.2,0,4.2
+100839,2025-03-21,Bucuresti,20222,46.0,M,Standard,Laptopuri,1,4752.28,15,4039.44,Card,Curier,3.1,0,4.6
+100721,2025-03-21,Ploiesti,20389,48.0,M,Standard,Gaming,4,1084.64,20,3470.84,Ramburs,Easybox,2.3,1,4.9
+100382,2025-03-22,Oradea,20313,36.0,F,Standard,Casa si gradina,1,927.67,10,834.9,Card,Curier,4.0,0,4.6
+100145,2025-03-22,Brasov,20662,45.0,M,Standard,Gaming,1,685.63,20,548.51,Transfer,Ridicare showroom,1.5,0,4.5
+100724,2025-03-23,Bucuresti,20181,44.0,F,Genius,Casa si gradina,2,347.06,0,694.12,Rate online,Curier,1.0,0,5.0
+100305,2025-03-23,Cluj-Napoca,20043,37.0,M,Standard,Fashion,2,363.4,20,581.43,Card,Easybox,2.0,0,4.8
+100210,2025-03-24,Iasi,20480,42.0,M,Standard,Gaming,3,917.52,10,2477.31,Card,Easybox,2.8,0,3.9
+100925,2025-03-24,Bucuresti,20447,30.0,F,Genius,Telefoane,2,3831.03,15,6512.75,Card,Easybox,2.1,0,
+100016,2025-03-24,Cluj-Napoca,20697,29.0,M,Standard,Telefoane,1,1508.57,15,1282.28,Rate online,Easybox,3.0,0,4.7
+100663,2025-03-24,Bucuresti,20477,48.0,F,Genius,Telefoane,2,1953.12,15,3320.3,Ramburs,Curier,1.5,0,4.7
+100984,2025-03-25,Brasov,20739,31.0,F,Standard,Gaming,1,1045.02,5,992.77,Card,Curier,1.9,0,4.9
+101488,2025-03-27,Timisoara,20004,51.0,M,Standard,Gaming,3,1539.89,0,4619.66,Card,Ridicare showroom,1.2,0,4.7
+101289,2025-03-28,Bucuresti,20045,24.0,F,Business,Laptopuri,2,6661.78,20,10658.85,Card,Easybox,2.5,0,4.9
+101276,2025-03-28,Timisoara,20263,34.0,F,Business,Telefoane,1,1812.48,10,1631.24,Rate online,Ridicare showroom,2.2,0,5.0
+100540,2025-03-29,Sibiu,20137,37.0,F,Standard,Fashion,1,400.81,10,360.73,Transfer,Curier,2.6,0,5.0
+100836,2025-03-29,Brasov,20446,50.0,F,Genius,Gaming,4,1870.94,15,6361.2,Card,Easybox,1.3,0,4.6
+100896,2025-03-29,Iasi,20317,33.0,M,Standard,Casa si gradina,4,1388.62,25,4165.85,Ramburs,Curier,1.0,0,5.0
+100362,2025-03-30,Oradea,20188,24.0,F,Genius,Electrocasnice,4,1591.9,20,5094.09,Card,Ridicare showroom,1.9,0,5.0
+101486,2025-03-30,Constanta,20689,33.0,F,Standard,Electrocasnice,4,651.62,10,2345.82,Card,Ridicare showroom,1.5,0,5.0
+100933,2025-03-31,Constanta,20027,45.0,F,Standard,Laptopuri,1,4848.12,15,4120.9,Rate online,Easybox,2.7,0,4.3
+100830,2025-03-31,Bucuresti,20199,25.0,F,Business,Telefoane,2,2342.59,0,4685.19,Card,Easybox,2.4,0,4.8
+100454,2025-04-01,Constanta,20672,38.0,M,Genius,Telefoane,3,4089.75,10,11042.31,Rate online,Curier,3.9,0,4.3
+100380,2025-04-01,Bucuresti,20038,,M,Genius,TV,2,3443.11,20,5508.98,Card,Easybox,1.0,0,5.0
+100076,2025-04-01,Timisoara,20184,25.0,M,Standard,Telefoane,1,1333.16,10,1199.84,Card,Easybox,1.8,0,4.7
+100426,2025-04-02,Bucuresti,20645,40.0,M,Standard,Fashion,4,99.3,10,357.5,Card,Easybox,1.1,0,5.0
+100767,2025-04-02,Bucuresti,20084,46.0,M,Genius,Telefoane,3,3280.62,10,8857.68,Card,Curier,1.5,0,4.5
+100809,2025-04-03,Ploiesti,20254,22.0,F,Standard,Gaming,1,1655.69,0,1655.69,Card,Curier,3.7,0,4.4
+100264,2025-04-03,Iasi,20756,50.0,M,Standard,Electrocasnice,4,462.5,0,1850.01,Card,Curier,2.5,1,4.5
+100526,2025-04-04,Bucuresti,20728,42.0,F,Genius,Laptopuri,1,3849.17,0,3849.17,Ramburs,Curier,2.8,0,4.9
+100101,2025-04-04,Sibiu,20252,31.0,F,Genius,Casa si gradina,1,1287.27,10,1158.54,Ramburs,Curier,2.5,0,5.0
+100618,2025-04-04,Constanta,20502,39.0,F,Standard,Laptopuri,3,2005.71,10,5415.43,Transfer,Curier,2.5,1,4.5
+100979,2025-04-05,Brasov,20231,36.0,F,Standard,Gaming,3,1127.45,10,3044.12,Card,Easybox,1.9,1,5.0
+101190,2025-04-06,Bucuresti,20732,33.0,M,Standard,TV,1,3244.58,5,3082.35,Card,Ridicare showroom,1.9,0,4.6
+101051,2025-04-06,Timisoara,20186,34.0,F,Business,TV,4,3373.24,10,12143.65,Card,Curier,2.1,0,5.0
+100820,2025-04-07,Craiova,20302,42.0,F,Genius,Telefoane,1,3901.21,10,3511.09,Card,Easybox,2.3,0,4.6
+100140,2025-04-08,Brasov,20392,19.0,M,Business,Electrocasnice,2,1262.27,5,2398.31,Transfer,Easybox,2.2,0,4.6
+101026,2025-04-08,Constanta,20218,,M,Genius,Telefoane,4,1058.67,0,4234.7,Card,Curier,1.0,0,4.8
+100126,2025-04-08,Craiova,20568,51.0,M,Genius,Gaming,1,2005.63,10,1805.07,Card,Curier,1.9,0,4.7
+101277,2025-04-09,Bucuresti,20252,,M,Standard,Telefoane,2,2899.81,10,5219.65,Card,Curier,1.6,0,
+100323,2025-04-10,Bucuresti,20698,36.0,M,Business,Telefoane,1,2456.03,10,2210.43,Ramburs,Curier,2.6,0,4.9
+100740,2025-04-10,Oradea,20208,31.0,M,Standard,Laptopuri,2,4593.3,10,8267.94,Card,Easybox,1.1,0,4.9
+100542,2025-04-11,Timisoara,20217,28.0,F,Standard,Gaming,4,2100.76,0,8403.02,Rate online,Ridicare showroom,2.9,0,4.7
+101454,2025-04-12,Bucuresti,20027,18.0,M,Genius,Casa si gradina,4,1287.4,10,4634.62,Rate online,Curier,1.4,0,4.6
+101115,2025-04-12,Oradea,20719,34.0,F,Business,Casa si gradina,3,452.48,15,1153.82,Rate online,Ridicare showroom,2.4,0,4.4
+101409,2025-04-13,Cluj-Napoca,20558,48.0,F,Standard,Fashion,3,467.6,10,1262.53,Ramburs,Ridicare showroom,,0,4.3
+101377,2025-04-13,Constanta,20051,42.0,M,Genius,TV,3,2298.28,10,6205.36,Transfer,Easybox,2.5,0,4.5
+100659,2025-04-14,Oradea,20385,52.0,M,Genius,Gaming,3,1223.32,20,2935.96,Ramburs,Curier,3.1,0,5.0
+101472,2025-04-14,Bucuresti,20346,24.0,M,Standard,Telefoane,4,2908.01,10,10468.82,Ramburs,Easybox,1.0,0,5.0
+101077,2025-04-14,Cluj-Napoca,20685,32.0,M,Standard,Gaming,4,1887.3,0,7549.21,Ramburs,Curier,2.6,0,4.4
+100565,2025-04-14,Timisoara,20721,30.0,M,Genius,TV,1,2894.62,0,2894.62,Transfer,Easybox,2.1,0,5.0
+100777,2025-04-15,Bucuresti,20586,35.0,M,Standard,Gaming,3,1557.05,15,3970.47,Card,Curier,1.0,0,4.9
+100365,2025-04-16,Constanta,20238,18.0,F,Standard,TV,4,3756.11,15,12770.77,Card,Curier,2.0,0,4.3
+101242,2025-04-18,Timisoara,20260,25.0,M,Genius,Telefoane,3,3624.31,20,8698.35,Card,Curier,1.7,0,4.9
+100647,2025-04-19,Brasov,20474,45.0,M,Genius,Electrocasnice,1,467.93,5,444.53,Card,Ridicare showroom,1.2,0,4.4
+100044,2025-04-20,Ploiesti,20714,41.0,F,Standard,Telefoane,3,1152.52,0,3457.55,Rate online,Easybox,3.6,1,
+101228,2025-04-20,Iasi,20342,50.0,M,Business,Gaming,4,571.16,5,2170.4,Card,Ridicare showroom,2.0,0,4.5
+101037,2025-04-20,Bucuresti,20394,29.0,M,Standard,Laptopuri,1,5863.62,5,5570.44,Transfer,Easybox,1.4,0,5.0
+101027,2025-04-21,Cluj-Napoca,20719,32.0,M,Standard,Casa si gradina,1,1287.46,10,1158.72,Ramburs,Easybox,1.9,0,4.7
+100355,2025-04-22,Timisoara,20211,29.0,M,Standard,Gaming,3,2246.87,20,5392.48,Card,Curier,3.3,0,4.3
+100754,2025-04-22,Bucuresti,20561,45.0,F,Standard,Gaming,1,1630.67,10,1467.6,Rate online,Curier,3.0,0,4.7
+100858,2025-04-22,Bucuresti,20549,,F,Standard,Fashion,4,290.28,5,1103.05,Rate online,Curier,2.5,0,4.6
+100831,2025-04-23,Sibiu,20174,42.0,M,Standard,Gaming,3,1614.03,15,4115.78,Ramburs,Curier,2.4,0,5.0
+101498,2025-04-23,Bucuresti,20620,27.0,M,Genius,TV,2,2040.35,5,3876.66,Rate online,Curier,1.8,0,4.7
+100872,2025-04-23,Cluj-Napoca,20578,36.0,F,Business,Electrocasnice,3,758.62,20,1820.7,Card,Curier,2.2,0,5.0
+100548,2025-04-23,Bucuresti,20555,31.0,F,Standard,Electrocasnice,3,1033.73,10,2791.08,Rate online,Easybox,1.0,0,4.8
+100732,2025-04-23,Craiova,20019,45.0,F,Genius,Electrocasnice,2,1169.32,10,2104.78,Card,Curier,3.0,0,4.4
+100727,2025-04-23,Iasi,20658,19.0,M,Genius,Telefoane,4,3109.51,10,11194.23,Ramburs,Curier,2.2,0,4.9
+101291,2025-04-23,Sibiu,20788,,M,Standard,Gaming,3,2214.28,5,6310.69,Rate online,Easybox,2.6,0,4.2
+100217,2025-04-24,Bucuresti,20215,18.0,F,Standard,Electrocasnice,2,771.07,10,1387.93,Rate online,Ridicare showroom,,0,5.0
+100888,2025-04-24,Ploiesti,20242,25.0,M,Standard,Electrocasnice,2,406.1,15,690.37,Card,Curier,2.6,0,5.0
+101470,2025-04-25,Oradea,20241,32.0,F,Genius,Telefoane,1,1178.28,0,1178.28,Ramburs,Curier,2.2,0,4.9
+100897,2025-04-25,Iasi,20146,40.0,F,Genius,Telefoane,2,1453.18,20,2325.1,Card,Ridicare showroom,2.0,0,4.3
+100886,2025-04-25,Brasov,20037,42.0,F,Business,Laptopuri,1,5763.71,0,5763.71,Card,Curier,2.6,0,4.7
+100017,2025-04-26,Cluj-Napoca,20145,45.0,F,Genius,Gaming,2,510.2,10,918.36,Ramburs,Easybox,2.0,0,3.7
+101464,2025-04-26,Timisoara,20273,38.0,M,Standard,Telefoane,4,2691.06,20,8611.4,Card,Curier,1.0,0,4.6
+100713,2025-04-26,Constanta,20299,20.0,F,Standard,Fashion,3,446.46,5,1272.42,Card,Ridicare showroom,2.7,0,5.0
+101056,2025-04-26,Ploiesti,20577,18.0,M,Standard,TV,1,3971.09,15,3375.42,Transfer,Curier,2.3,0,4.8
+100594,2025-04-26,Bucuresti,20407,36.0,M,Genius,Gaming,4,752.5,5,2859.51,Transfer,Easybox,2.3,0,4.6
+101452,2025-04-26,Bucuresti,20061,18.0,F,Genius,Gaming,4,2075.22,0,8300.87,Rate online,Ridicare showroom,1.0,0,5.0
+100936,2025-04-27,Iasi,20369,36.0,M,Standard,Telefoane,2,4040.79,5,7677.51,Rate online,Ridicare showroom,4.3,0,4.2
+100577,2025-04-27,Timisoara,20231,34.0,F,Business,Casa si gradina,1,1369.49,0,1369.49,Transfer,Curier,3.6,0,4.8
+100428,2025-04-28,Bucuresti,20797,32.0,F,Genius,Fashion,3,378.79,25,852.28,Ramburs,Curier,1.4,0,4.5
+100857,2025-04-30,Timisoara,20495,41.0,M,Standard,TV,3,3155.59,20,7573.42,Card,Curier,1.3,0,5.0
+100481,2025-04-30,Iasi,20762,35.0,F,Business,Laptopuri,3,6269.72,25,14106.87,Card,Ridicare showroom,1.0,0,5.0
+101159,2025-04-30,Ploiesti,20201,21.0,F,Standard,Laptopuri,1,2350.9,15,1998.27,Rate online,Curier,1.7,0,4.8
+101298,2025-04-30,Oradea,20760,34.0,F,Business,Telefoane,1,1807.17,20,1445.74,Rate online,Easybox,3.2,0,4.6
+101315,2025-04-30,Cluj-Napoca,20322,36.0,F,Genius,Electrocasnice,4,385.37,20,1233.17,Ramburs,Ridicare showroom,1.6,0,4.7
+100675,2025-05-01,Bucuresti,20011,20.0,M,Standard,Gaming,3,1077.04,10,2908.0,Transfer,Easybox,1.4,0,4.9
+100505,2025-05-01,Iasi,20163,49.0,M,Standard,Gaming,2,522.36,20,835.78,Rate online,Ridicare showroom,2.7,0,4.3
+100815,2025-05-02,Craiova,20570,19.0,M,Business,Electrocasnice,2,790.15,0,1580.3,Rate online,Curier,3.0,0,5.0
+100759,2025-05-02,Brasov,20381,50.0,M,Genius,Electrocasnice,2,423.4,15,719.78,Card,Curier,3.9,0,5.0
+100730,2025-05-03,Bucuresti,20236,42.0,F,Genius,Gaming,2,1786.27,25,2679.4,Card,Curier,1.0,0,5.0
+101416,2025-05-03,Oradea,20763,41.0,M,Standard,Fashion,3,145.09,15,369.99,Card,Curier,1.6,0,5.0
+100240,2025-05-04,Constanta,20367,28.0,F,Standard,Electrocasnice,2,1324.09,25,1986.13,Card,Easybox,,1,4.0
+100762,2025-05-04,Cluj-Napoca,20798,43.0,F,Genius,Electrocasnice,2,1583.39,10,2850.1,Card,Curier,3.2,0,4.4
+100285,2025-05-05,Craiova,20558,47.0,M,Standard,Gaming,2,828.93,0,1657.86,Transfer,Ridicare showroom,1.0,0,5.0
+100752,2025-05-06,Bucuresti,20645,47.0,F,Standard,Telefoane,2,3355.88,10,6040.59,Ramburs,Curier,1.0,0,
+100805,2025-05-06,Oradea,20313,27.0,F,Business,Electrocasnice,2,895.17,5,1700.82,Rate online,Ridicare showroom,4.1,0,4.7
+101024,2025-05-07,Iasi,20546,28.0,F,Standard,Gaming,3,1721.47,10,4647.98,Card,Curier,1.7,0,4.7
+100115,2025-05-07,Brasov,20789,27.0,F,Genius,Telefoane,1,3589.97,25,2692.47,Card,Curier,2.4,1,4.8
+100269,2025-05-08,Iasi,20511,40.0,F,Genius,Electrocasnice,2,515.68,0,1031.36,Rate online,Ridicare showroom,2.6,0,
+101165,2025-05-09,Bucuresti,20733,49.0,M,Standard,Electrocasnice,3,964.51,5,2748.86,Card,Ridicare showroom,2.3,0,4.5
+101094,2025-05-09,Constanta,20040,49.0,F,Business,Telefoane,2,960.32,10,1728.57,Card,Ridicare showroom,3.1,0,4.6
+100168,2025-05-09,Iasi,20003,35.0,M,Business,Fashion,4,175.62,10,632.22,Rate online,Ridicare showroom,2.5,0,4.9
+101227,2025-05-09,Sibiu,20290,28.0,F,Business,Gaming,1,2094.07,10,1884.66,Transfer,Curier,1.3,0,5.0
+101216,2025-05-10,Brasov,20259,40.0,F,Standard,Gaming,1,782.03,0,782.03,Card,Curier,1.8,0,4.5
+100153,2025-05-10,Brasov,20278,54.0,M,Genius,Electrocasnice,3,668.41,15,1704.45,Card,Easybox,3.4,1,4.5
+101034,2025-05-10,Bucuresti,20437,37.0,F,Standard,Casa si gradina,3,121.43,10,327.85,Card,Easybox,2.6,0,4.5
+100383,2025-05-11,Sibiu,20506,38.0,M,Business,Fashion,3,251.5,10,679.04,Ramburs,Easybox,1.4,0,4.1
+100653,2025-05-11,Timisoara,20707,28.0,F,Standard,TV,4,4280.75,0,17122.99,Card,Easybox,2.4,0,4.2
+101154,2025-05-12,Sibiu,20255,40.0,F,Standard,Electrocasnice,4,1280.72,20,4098.32,Ramburs,Easybox,5.0,0,3.9
+101434,2025-05-12,Constanta,20269,34.0,M,Genius,Electrocasnice,3,1452.38,15,3703.58,Ramburs,Ridicare showroom,1.3,0,5.0
+100833,2025-05-13,Bucuresti,20713,46.0,F,Genius,Laptopuri,2,6099.16,20,9758.66,Rate online,Easybox,1.6,0,4.7
+100022,2025-05-13,Bucuresti,20794,34.0,M,Genius,Laptopuri,2,4552.84,25,6829.25,Rate online,Easybox,1.0,0,5.0
+100910,2025-05-13,Timisoara,20164,31.0,F,Standard,Telefoane,4,3948.19,0,15792.78,Card,Curier,4.6,1,4.1
+100337,2025-05-14,Bucuresti,20601,33.0,F,Genius,Electrocasnice,3,350.71,10,946.92,Ramburs,Ridicare showroom,1.2,0,5.0
+100573,2025-05-15,Sibiu,20503,18.0,F,Standard,Gaming,1,906.8,10,816.12,Rate online,Ridicare showroom,2.1,0,4.7
+101375,2025-05-16,Oradea,20334,48.0,M,Business,Casa si gradina,2,254.03,10,457.26,Card,Ridicare showroom,2.9,0,4.2
+100050,2025-05-17,Bucuresti,20683,55.0,F,Genius,Electrocasnice,2,691.01,5,1312.91,Card,Curier,1.7,0,5.0
+100947,2025-05-17,Craiova,20457,37.0,F,Genius,TV,2,1396.3,10,2513.33,Ramburs,Easybox,1.5,0,4.6
+100320,2025-05-18,Ploiesti,20529,18.0,M,Genius,Casa si gradina,2,905.64,5,1720.71,Rate online,Easybox,2.2,0,4.5
+100470,2025-05-19,Bucuresti,20478,32.0,M,Genius,Gaming,1,1448.1,15,1230.89,Card,Ridicare showroom,1.1,0,4.8
+101031,2025-05-20,Craiova,20211,,F,Business,Gaming,4,1707.34,5,6487.91,Card,Easybox,2.0,0,4.2
+100609,2025-05-20,Timisoara,20319,18.0,M,Genius,TV,1,2566.15,10,2309.54,Rate online,Ridicare showroom,1.9,0,4.7
+101213,2025-05-21,Ploiesti,20740,34.0,F,Standard,Gaming,3,836.73,10,2259.16,Ramburs,Curier,2.1,1,5.0
+100258,2025-05-21,Iasi,20646,49.0,M,Standard,Electrocasnice,3,1565.43,0,4696.3,Card,Curier,1.4,0,4.0
+100802,2025-05-24,Brasov,20783,40.0,M,Genius,Telefoane,1,3299.06,15,2804.2,Transfer,Curier,3.4,0,4.0
+100625,2025-05-24,Bucuresti,20001,37.0,M,Genius,Casa si gradina,3,592.21,10,1598.96,Ramburs,Curier,1.0,0,5.0
+100358,2025-05-24,Constanta,20562,42.0,M,Genius,Fashion,1,200.49,15,170.42,Ramburs,Easybox,2.8,0,4.0
+100225,2025-05-25,Oradea,20114,37.0,F,Genius,Telefoane,2,2333.74,0,4667.48,Transfer,Curier,3.0,0,4.3
+100583,2025-05-26,Iasi,20645,26.0,F,Standard,Electrocasnice,3,1200.04,0,3600.13,Rate online,Curier,1.3,0,5.0
+100964,2025-05-27,Timisoara,20397,36.0,M,Standard,Electrocasnice,3,1090.34,20,2616.82,Rate online,Ridicare showroom,2.9,0,4.9
+100568,2025-05-27,Craiova,20735,41.0,F,Genius,Electrocasnice,1,1563.92,15,1329.33,Transfer,Easybox,2.9,0,4.5
+100605,2025-05-28,Timisoara,20607,34.0,F,Business,Casa si gradina,2,888.49,20,1421.59,Transfer,Easybox,1.3,0,5.0
+101231,2025-05-28,Iasi,20202,41.0,F,Standard,Telefoane,3,510.02,20,1224.04,Card,Curier,,0,5.0
+100102,2025-05-28,Bucuresti,20386,38.0,M,Standard,TV,4,1760.22,5,6688.84,Ramburs,Easybox,1.0,0,4.9
+100796,2025-05-29,Sibiu,20031,61.0,M,Genius,Laptopuri,1,2005.52,5,1905.25,Card,Easybox,3.0,0,4.4
+100290,2025-05-29,Craiova,20418,40.0,F,Standard,Electrocasnice,4,447.18,20,1430.98,Ramburs,Easybox,2.7,0,4.9
+100827,2025-05-29,Bucuresti,20613,38.0,M,Genius,Gaming,3,741.06,20,1778.53,Rate online,Curier,2.5,0,5.0
+100437,2025-05-30,Bucuresti,20632,21.0,M,Genius,Electrocasnice,4,943.78,0,3775.11,Card,Curier,2.0,0,5.0
+101455,2025-05-30,Iasi,20674,30.0,M,Standard,Laptopuri,3,4492.97,0,13478.91,Rate online,Curier,2.9,0,4.1
+101053,2025-05-30,Bucuresti,20435,23.0,F,Genius,Telefoane,3,2881.84,0,8645.52,Ramburs,Curier,1.9,0,4.4
+101286,2025-05-31,Constanta,20359,24.0,F,Standard,Casa si gradina,4,999.45,5,3797.91,Rate online,Easybox,2.8,0,4.0
+100705,2025-06-01,Timisoara,20748,36.0,M,Standard,Telefoane,4,1696.08,10,6105.9,Card,Easybox,3.0,1,4.0
+100068,2025-06-01,Cluj-Napoca,20104,48.0,F,Genius,Telefoane,1,558.48,5,530.56,Rate online,Curier,3.0,0,4.3
+100227,2025-06-04,Cluj-Napoca,20510,26.0,M,Genius,Electrocasnice,3,785.34,0,2356.03,Card,Curier,1.0,0,4.6
+101406,2025-06-06,Oradea,20297,46.0,F,Standard,Telefoane,3,2900.47,0,8701.4,Rate online,Curier,1.8,0,5.0
+100494,2025-06-08,Bucuresti,20289,59.0,M,Standard,Telefoane,2,763.6,10,1374.49,Card,Curier,1.0,1,4.6
+100351,2025-06-09,Cluj-Napoca,20410,40.0,F,Standard,Gaming,2,792.1,5,1504.98,Card,Easybox,3.5,0,4.6
+100374,2025-06-10,Bucuresti,20510,29.0,M,Standard,Telefoane,3,4144.67,10,11190.62,Card,Easybox,2.2,0,4.6
+100135,2025-06-11,Bucuresti,20241,43.0,M,Business,Gaming,3,2560.02,25,5760.04,Rate online,Easybox,2.2,0,5.0
+100986,2025-06-12,Cluj-Napoca,20423,35.0,M,Standard,Casa si gradina,4,598.35,15,2034.38,Card,Ridicare showroom,2.2,0,4.4
+100444,2025-06-12,Ploiesti,20329,43.0,F,Standard,Telefoane,4,1153.67,20,3691.74,Ramburs,Easybox,2.6,0,4.7
+100749,2025-06-13,Timisoara,20123,45.0,M,Standard,Fashion,2,243.02,20,388.84,Ramburs,Easybox,3.4,0,4.0
+100441,2025-06-13,Cluj-Napoca,20533,22.0,F,Business,Fashion,4,173.91,0,695.63,Card,Easybox,2.7,0,4.7
+100090,2025-06-13,Oradea,20212,26.0,M,Standard,Gaming,3,649.03,5,1849.74,Card,Easybox,1.4,0,4.4
+100708,2025-06-15,Iasi,20743,32.0,M,Business,Fashion,2,265.92,10,478.65,Rate online,Curier,2.1,0,4.7
+100045,2025-06-15,Brasov,20426,33.0,F,Standard,Fashion,3,276.34,10,746.13,Rate online,Curier,2.9,0,4.6
+101067,2025-06-16,Bucuresti,20278,32.0,F,Genius,Laptopuri,1,2014.52,5,1913.79,Card,Easybox,2.8,0,4.7
+100021,2025-06-16,Constanta,20320,26.0,M,Business,Fashion,2,202.36,20,323.77,Rate online,Curier,2.8,0,5.0
+100458,2025-06-16,Constanta,20631,28.0,F,Standard,Laptopuri,3,2206.41,0,6619.24,Rate online,Curier,3.2,0,4.3
+101230,2025-06-16,Timisoara,20254,,F,Standard,Electrocasnice,3,1466.13,20,3518.71,Card,Ridicare showroom,3.7,0,4.4
+100671,2025-06-17,Bucuresti,20450,36.0,F,Standard,Electrocasnice,1,872.18,5,828.57,Card,Easybox,2.1,0,5.0
+100218,2025-06-18,Brasov,20121,33.0,M,Genius,Electrocasnice,1,1107.95,0,1107.95,Ramburs,Curier,1.8,0,5.0
+100665,2025-06-18,Timisoara,20730,34.0,M,Standard,Laptopuri,3,6372.94,5,18162.88,Rate online,Ridicare showroom,3.5,0,4.2
+100775,2025-06-19,Constanta,20799,31.0,F,Standard,Electrocasnice,4,1436.32,15,4883.48,Card,Ridicare showroom,3.6,0,4.5
+100992,2025-06-19,Ploiesti,20725,29.0,F,Standard,Fashion,4,248.9,5,945.81,Card,Easybox,1.9,0,4.4
+100693,2025-06-21,Bucuresti,20416,37.0,M,Standard,Telefoane,4,3167.85,20,10137.12,Ramburs,Curier,1.0,0,5.0
+100746,2025-06-21,Iasi,20727,36.0,M,Standard,Gaming,4,712.85,5,2708.85,Card,Ridicare showroom,1.6,0,5.0
+100527,2025-06-21,Iasi,20161,40.0,F,Standard,Casa si gradina,1,1153.39,10,1038.05,Card,Easybox,2.2,0,5.0
+101340,2025-06-21,Iasi,20550,41.0,M,Genius,Laptopuri,3,2037.44,5,5806.72,Card,Curier,1.8,0,4.7
+100619,2025-06-22,Constanta,20603,43.0,M,Genius,Electrocasnice,2,485.31,0,970.62,Rate online,Ridicare showroom,1.8,0,4.9
+101112,2025-06-22,Craiova,20678,24.0,F,Standard,Laptopuri,4,6060.15,20,19392.48,Rate online,Easybox,3.3,0,4.9
+100994,2025-06-22,Bucuresti,20793,54.0,F,Genius,Telefoane,3,3916.22,5,11161.23,Card,Easybox,1.0,0,5.0
+101222,2025-06-23,Brasov,20529,40.0,M,Genius,Telefoane,3,3487.56,0,10462.67,Transfer,Curier,1.9,0,4.7
+100588,2025-06-23,Bucuresti,20266,19.0,M,Standard,Telefoane,2,1790.78,0,3581.57,Rate online,Curier,1.8,0,4.8
+100988,2025-06-23,Bucuresti,20073,38.0,M,Genius,Electrocasnice,3,1353.38,0,4060.14,Rate online,Ridicare showroom,3.3,0,4.5
+100031,2025-06-23,Bucuresti,20768,39.0,F,Standard,Fashion,4,209.5,0,838.0,Ramburs,Curier,2.8,0,4.5
+100265,2025-06-23,Bucuresti,20021,20.0,M,Business,Casa si gradina,3,256.14,10,691.59,Card,Curier,1.1,0,5.0
+100421,2025-06-24,Brasov,20394,44.0,F,Business,TV,3,3176.25,25,7146.57,Card,Curier,1.0,0,5.0
+100751,2025-06-24,Timisoara,20102,28.0,F,Standard,Telefoane,3,2475.45,0,7426.35,Card,Ridicare showroom,2.3,0,4.7
+101418,2025-06-24,Constanta,20067,30.0,F,Standard,Gaming,2,2257.82,15,3838.3,Ramburs,Easybox,2.2,0,4.4
+100991,2025-06-24,Brasov,20381,23.0,F,Standard,TV,3,5036.38,5,14353.7,Rate online,Easybox,1.9,0,4.9
+100431,2025-06-24,Bucuresti,20542,39.0,M,Standard,Casa si gradina,4,937.21,15,3186.52,Card,Easybox,1.8,0,5.0
+100154,2025-06-26,Ploiesti,20577,19.0,M,Standard,Gaming,2,567.34,10,1021.21,Rate online,Curier,2.5,0,5.0
+101042,2025-06-26,Brasov,20467,33.0,M,Business,TV,3,2947.96,0,8843.87,Rate online,Curier,2.3,0,4.7
+100498,2025-06-28,Bucuresti,20456,29.0,M,Genius,TV,4,2540.19,0,10160.75,Rate online,Ridicare showroom,1.6,0,5.0
+100711,2025-06-29,Oradea,20482,26.0,M,Standard,Casa si gradina,2,1399.69,10,2519.45,Ramburs,Curier,1.8,0,4.8
+101360,2025-06-30,Oradea,20445,33.0,F,Standard,Telefoane,1,2194.22,20,1755.38,Ramburs,Ridicare showroom,2.9,0,4.6
+100205,2025-06-30,Brasov,20431,38.0,M,Standard,Electrocasnice,1,942.42,0,942.42,Rate online,Easybox,3.3,0,5.0
+100267,2025-06-30,Cluj-Napoca,20791,26.0,M,Standard,Telefoane,3,4162.35,5,11862.68,Ramburs,Curier,3.1,0,4.8
+100329,2025-07-01,Cluj-Napoca,20727,40.0,M,Standard,TV,1,4886.74,0,4886.74,Card,Easybox,2.4,0,4.4
+100252,2025-07-01,Cluj-Napoca,20347,31.0,M,Genius,Fashion,1,164.64,5,156.41,Rate online,Ridicare showroom,2.6,1,4.6
+100756,2025-07-01,Brasov,20781,33.0,M,Standard,Telefoane,4,2431.33,10,8752.78,Ramburs,Easybox,2.8,0,4.7
+100507,2025-07-02,Ploiesti,20081,43.0,F,Standard,Telefoane,4,2310.28,0,9241.12,Ramburs,Curier,2.0,0,5.0
+100574,2025-07-02,Sibiu,20383,31.0,F,Genius,Fashion,3,439.3,0,1317.9,Card,Curier,2.4,0,4.2
+101312,2025-07-02,Ploiesti,20162,42.0,F,Genius,Casa si gradina,1,1235.21,0,1235.21,Ramburs,Easybox,1.1,0,4.5
+100453,2025-07-03,Craiova,20644,,F,Business,TV,4,4252.08,0,17008.31,Rate online,Easybox,2.5,0,5.0
+100317,2025-07-03,Brasov,20299,33.0,F,Standard,Laptopuri,4,5754.19,5,21865.93,Card,Curier,1.8,0,4.1
+100907,2025-07-03,Timisoara,20307,38.0,F,Standard,Gaming,1,1556.31,20,1245.05,Card,Ridicare showroom,2.5,0,4.8
+100666,2025-07-04,Constanta,20714,30.0,M,Genius,TV,1,2281.36,15,1939.16,Card,Curier,,0,4.7
+100821,2025-07-06,Cluj-Napoca,20496,25.0,F,Standard,Electrocasnice,4,390.74,5,1484.81,Card,Easybox,2.9,0,4.7
+100489,2025-07-06,Sibiu,20466,30.0,F,Standard,Gaming,1,2570.18,10,2313.17,Card,Curier,2.3,0,5.0
+101244,2025-07-06,Ploiesti,20619,40.0,F,Standard,Electrocasnice,2,1306.02,5,2481.43,Transfer,Curier,2.6,0,4.5
+100304,2025-07-07,Bucuresti,20154,19.0,M,Standard,Gaming,3,1879.82,10,5075.51,Card,Easybox,2.4,0,4.4
+100747,2025-07-07,Constanta,20764,34.0,F,Standard,Telefoane,1,1469.02,10,1322.11,Card,Easybox,1.9,0,4.8
+100661,2025-07-09,Brasov,20390,25.0,M,Standard,Telefoane,1,2158.4,5,2050.48,Card,Curier,2.4,1,4.6
+100545,2025-07-09,Timisoara,20072,38.0,F,Standard,Electrocasnice,1,1576.26,15,1339.82,Ramburs,Ridicare showroom,3.1,0,4.4
+100975,2025-07-09,Bucuresti,20443,27.0,M,Genius,Telefoane,2,1862.46,0,3724.92,Rate online,Ridicare showroom,2.5,0,4.9
+100924,2025-07-09,Iasi,20516,27.0,M,Genius,Gaming,4,477.8,5,1815.63,Card,Ridicare showroom,1.9,0,4.4
+100788,2025-07-10,Craiova,20461,39.0,F,Genius,Telefoane,1,3327.58,20,2662.06,Rate online,Curier,3.7,1,3.9
+100067,2025-07-10,Bucuresti,20066,40.0,M,Genius,Gaming,2,440.71,10,793.28,Card,Curier,1.0,0,5.0
+101033,2025-07-10,Craiova,20276,44.0,F,Genius,Gaming,4,1872.66,20,5992.53,Rate online,Curier,2.9,0,4.7
+100474,2025-07-10,Cluj-Napoca,20488,51.0,F,Standard,Electrocasnice,4,811.24,0,3244.94,Ramburs,Easybox,1.8,0,5.0
+100164,2025-07-11,Sibiu,20314,39.0,F,Standard,Electrocasnice,1,613.67,10,552.3,Card,Ridicare showroom,2.6,0,4.2
+100463,2025-07-12,Brasov,20086,24.0,F,Standard,Casa si gradina,1,843.39,10,759.06,Card,Curier,2.3,0,4.6
+100100,2025-07-13,Bucuresti,20763,34.0,F,Genius,Casa si gradina,1,444.13,5,421.92,Rate online,Curier,1.3,0,5.0
+100868,2025-07-14,Sibiu,20441,24.0,M,Genius,Fashion,1,255.8,10,230.22,Card,Curier,1.2,0,4.9
+100919,2025-07-15,Cluj-Napoca,20292,33.0,M,Business,Telefoane,1,749.28,20,599.43,Card,Curier,3.6,0,4.8
+100214,2025-07-15,Timisoara,20308,36.0,M,Standard,Fashion,2,451.08,5,857.06,Card,Easybox,2.4,0,4.5
+100181,2025-07-18,Craiova,20531,31.0,M,Standard,Casa si gradina,2,1068.2,10,1922.76,Card,Curier,1.6,0,4.9
+101309,2025-07-19,Brasov,20223,36.0,M,Genius,Electrocasnice,4,579.76,10,2087.14,Ramburs,Easybox,1.3,0,4.8
+101072,2025-07-19,Bucuresti,20514,27.0,F,Standard,Gaming,4,1560.32,5,5929.22,Ramburs,Easybox,1.5,0,4.8
+100034,2025-07-20,Brasov,20793,33.0,M,Standard,Laptopuri,4,5466.15,5,20771.36,Ramburs,Curier,1.8,0,4.8
+100590,2025-07-21,Craiova,20551,34.0,F,Standard,Electrocasnice,2,933.14,15,1586.33,Card,Curier,,0,4.2
+100914,2025-07-22,Brasov,20305,55.0,F,Business,Casa si gradina,4,798.67,0,3194.68,Card,Curier,,1,4.9
+100932,2025-07-22,Cluj-Napoca,20397,32.0,M,Genius,Laptopuri,4,5535.42,0,22141.69,Card,Easybox,1.8,0,
+101270,2025-07-22,Bucuresti,20053,46.0,F,Standard,Gaming,3,2578.85,10,6962.9,Card,Curier,1.0,0,5.0
+101168,2025-07-23,Brasov,20046,23.0,M,Standard,Gaming,3,414.77,15,1057.66,Ramburs,Ridicare showroom,1.3,1,4.6
+100378,2025-07-23,Constanta,20509,,M,Business,Laptopuri,1,3468.42,10,3121.58,Transfer,Ridicare showroom,3.6,0,4.7
+101497,2025-07-24,Iasi,20484,38.0,F,Standard,Fashion,4,355.15,10,1278.53,Rate online,Curier,2.8,0,5.0
+100261,2025-07-24,Ploiesti,20300,31.0,M,Business,Electrocasnice,1,765.2,5,726.94,Card,Curier,1.0,0,5.0
+100826,2025-07-25,Brasov,20656,18.0,M,Standard,Electrocasnice,3,1582.54,5,4510.23,Ramburs,Easybox,2.9,0,5.0
+100442,2025-07-25,Constanta,20526,33.0,M,Standard,Electrocasnice,2,918.62,15,1561.65,Card,Curier,4.0,1,4.2
+100484,2025-07-25,Brasov,20701,43.0,F,Standard,Telefoane,3,1394.29,15,3555.44,Card,Easybox,3.7,0,5.0
+101302,2025-07-25,Timisoara,20366,46.0,M,Business,Gaming,2,1407.29,10,2533.12,Card,Curier,1.6,0,4.9
+100420,2025-07-25,Bucuresti,20401,51.0,M,Standard,Casa si gradina,1,1339.09,10,1205.18,Ramburs,Curier,1.0,0,5.0
+100095,2025-07-26,Constanta,20623,18.0,M,Standard,Telefoane,2,3586.25,25,5379.37,Card,Curier,2.9,0,4.8
+101462,2025-07-26,Bucuresti,20663,28.0,F,Standard,Gaming,4,2529.02,5,9610.26,Ramburs,Easybox,1.7,0,4.3
+100982,2025-07-26,Ploiesti,20208,47.0,M,Standard,Fashion,3,178.63,20,428.72,Rate online,Easybox,2.0,0,4.6
+100993,2025-07-27,Timisoara,20476,30.0,F,Standard,Fashion,1,101.4,15,86.19,Card,Easybox,1.0,0,5.0
+100092,2025-07-28,Cluj-Napoca,20135,43.0,M,Standard,TV,4,1431.78,15,4868.06,Ramburs,Easybox,1.5,0,4.6
+101348,2025-07-28,Cluj-Napoca,20360,18.0,M,Standard,Laptopuri,2,2133.89,15,3627.61,Card,Easybox,1.4,0,4.9
+100004,2025-07-28,Bucuresti,20316,25.0,F,Standard,TV,3,2900.33,15,7395.83,Transfer,Easybox,3.2,0,5.0
+100292,2025-07-29,Cluj-Napoca,20712,31.0,M,Standard,Electrocasnice,3,734.58,15,1873.18,Card,Curier,,0,4.4
+101390,2025-07-29,Sibiu,20525,23.0,M,Standard,Electrocasnice,4,508.57,20,1627.43,Card,Curier,2.8,0,4.7
+100627,2025-07-30,Cluj-Napoca,20491,45.0,M,Standard,Fashion,4,222.38,15,756.1,Rate online,Ridicare showroom,2.7,0,4.5
+100084,2025-07-31,Bucuresti,20078,38.0,F,Standard,Telefoane,4,1491.91,10,5370.89,Card,Curier,3.3,0,4.7
+101130,2025-07-31,Bucuresti,20212,22.0,F,Standard,Casa si gradina,4,413.71,5,1572.09,Rate online,Easybox,1.2,0,5.0
+100212,2025-08-01,Bucuresti,20783,37.0,F,Standard,Gaming,3,1149.54,0,3448.62,Card,Ridicare showroom,2.3,0,5.0
+101068,2025-08-02,Timisoara,20404,29.0,M,Genius,TV,1,1599.81,10,1439.83,Ramburs,Curier,2.2,0,5.0
+101044,2025-08-02,Cluj-Napoca,20721,47.0,F,Standard,TV,4,2199.3,25,6597.91,Rate online,Curier,1.0,0,4.5
+101467,2025-08-03,Craiova,20094,46.0,M,Standard,Laptopuri,3,3466.37,5,9879.14,Ramburs,Easybox,3.4,1,4.3
+101412,2025-08-03,Cluj-Napoca,20647,,M,Genius,Casa si gradina,1,293.94,20,235.15,Ramburs,Curier,2.3,1,4.3
+101202,2025-08-04,Timisoara,20772,44.0,F,Standard,Gaming,2,1501.94,15,2553.3,Card,Easybox,3.2,1,4.5
+101476,2025-08-04,Bucuresti,20273,40.0,M,Standard,Gaming,3,2175.89,10,5874.9,Rate online,Curier,1.0,0,5.0
+100667,2025-08-04,Bucuresti,20626,45.0,M,Standard,Fashion,1,455.37,10,409.83,Ramburs,Easybox,2.7,0,3.8
+100040,2025-08-07,Bucuresti,20573,18.0,M,Standard,TV,1,2992.96,15,2544.02,Card,Easybox,2.3,0,5.0
+100945,2025-08-07,Timisoara,20307,21.0,F,Standard,Laptopuri,4,4303.15,10,15491.35,Card,Easybox,2.8,0,4.2
+100879,2025-08-07,Iasi,20001,39.0,M,Business,Gaming,3,564.4,5,1608.53,Ramburs,Easybox,1.5,0,5.0
+100399,2025-08-07,Craiova,20180,20.0,M,Standard,Laptopuri,3,2137.72,10,5771.85,Rate online,Curier,2.1,0,5.0
+101129,2025-08-07,Ploiesti,20130,43.0,M,Standard,TV,2,2354.21,10,4237.58,Card,Curier,2.2,0,4.4
+100550,2025-08-07,Timisoara,20156,18.0,M,Standard,Laptopuri,3,3548.69,15,9049.15,Ramburs,Ridicare showroom,2.1,1,4.7
+100504,2025-08-08,Constanta,20406,18.0,F,Standard,Gaming,3,1779.37,10,4804.29,Rate online,Ridicare showroom,2.2,0,4.7
+100887,2025-08-09,Iasi,20633,34.0,M,Genius,Laptopuri,4,6933.37,5,26346.8,Card,Curier,1.0,1,4.7
+100276,2025-08-09,Bucuresti,20442,21.0,M,Standard,Laptopuri,1,4515.05,25,3386.29,Card,Easybox,,0,4.8
+100709,2025-08-09,Timisoara,20475,18.0,M,Genius,Laptopuri,1,2612.71,0,2612.71,Rate online,Easybox,3.3,0,4.8
+100235,2025-08-09,Bucuresti,20079,35.0,M,Business,Casa si gradina,4,1226.59,5,4661.05,Ramburs,Easybox,1.0,0,4.8
+101108,2025-08-10,Brasov,20398,32.0,M,Genius,Laptopuri,3,3009.27,10,8125.03,Rate online,Curier,3.8,1,4.2
+101378,2025-08-10,Timisoara,20706,36.0,M,Standard,Fashion,3,248.55,5,708.36,Transfer,Curier,3.3,0,4.7
+100996,2025-08-10,Timisoara,20690,43.0,M,Standard,Laptopuri,4,4515.14,0,18060.54,Ramburs,Curier,2.5,0,3.7
+100246,2025-08-11,Bucuresti,20724,33.0,M,Standard,Fashion,2,346.94,0,693.87,Card,Easybox,1.8,1,4.2
+100677,2025-08-13,Cluj-Napoca,20340,45.0,F,Business,Casa si gradina,4,637.43,5,2422.24,Transfer,Easybox,2.2,0,5.0
+100695,2025-08-16,Sibiu,20664,21.0,M,Genius,Casa si gradina,1,877.21,0,877.21,Card,Curier,1.1,0,4.6
+100598,2025-08-18,Brasov,20749,36.0,M,Standard,TV,2,3178.4,20,5085.44,Transfer,Easybox,2.0,0,4.8
+101251,2025-08-18,Brasov,20311,41.0,M,Standard,Electrocasnice,2,631.62,5,1200.08,Rate online,Easybox,1.8,1,4.6
+101197,2025-08-18,Bucuresti,20156,29.0,M,Standard,Telefoane,2,3532.74,10,6358.92,Ramburs,Curier,1.0,0,5.0
+100841,2025-08-19,Timisoara,20732,,F,Standard,Electrocasnice,2,562.9,5,1069.51,Card,Curier,1.1,0,4.7
+100197,2025-08-19,Sibiu,20013,26.0,M,Genius,Gaming,3,693.05,5,1975.18,Card,Easybox,2.1,0,4.9
+101306,2025-08-21,Bucuresti,20673,32.0,M,Standard,Casa si gradina,2,418.19,5,794.57,Ramburs,Curier,2.5,0,4.8
+100883,2025-08-22,Sibiu,20630,38.0,F,Genius,Casa si gradina,4,295.78,5,1123.97,Card,Curier,1.0,0,
+100193,2025-08-22,Bucuresti,20480,37.0,F,Genius,Electrocasnice,2,658.41,5,1250.97,Card,Easybox,1.3,0,5.0
+100357,2025-08-22,Oradea,20409,48.0,F,Standard,Fashion,3,174.06,15,443.85,Ramburs,Easybox,1.6,0,5.0
+100241,2025-08-22,Bucuresti,20628,52.0,F,Standard,Fashion,3,183.19,25,412.19,Transfer,Easybox,2.7,1,4.8
+101039,2025-08-23,Constanta,20662,39.0,M,Genius,Laptopuri,4,1864.47,0,7457.86,Rate online,Ridicare showroom,1.6,0,4.9
+101477,2025-08-23,Oradea,20732,36.0,M,Genius,Laptopuri,4,5200.31,0,20801.23,Ramburs,Curier,2.2,0,4.9
+100307,2025-08-24,Constanta,20503,44.0,M,Standard,Laptopuri,4,2185.17,5,8303.63,Rate online,Curier,2.1,0,4.7
+100535,2025-08-24,Bucuresti,20280,36.0,F,Business,Electrocasnice,4,475.36,20,1521.15,Card,Curier,1.9,0,4.5
+100203,2025-08-24,Ploiesti,20760,40.0,F,Standard,Gaming,1,1077.32,25,807.99,Ramburs,Curier,2.0,0,
+100569,2025-08-24,Bucuresti,20444,56.0,M,Standard,Laptopuri,1,3145.95,20,2516.76,Card,Curier,2.3,0,4.7
+101272,2025-08-24,Iasi,20655,24.0,M,Standard,Laptopuri,1,5957.47,20,4765.97,Card,Curier,3.5,0,4.8
+101482,2025-08-25,Brasov,20709,40.0,M,Genius,Electrocasnice,1,697.77,20,558.22,Card,Easybox,3.6,1,4.4
+101073,2025-08-26,Constanta,20030,35.0,M,Standard,Laptopuri,3,5705.25,15,14548.38,Ramburs,Ridicare showroom,3.3,0,4.4
+100566,2025-08-26,Craiova,20122,31.0,F,Genius,TV,2,4920.42,10,8856.76,Transfer,Ridicare showroom,2.6,0,5.0
+100165,2025-08-27,Cluj-Napoca,20102,25.0,F,Genius,Gaming,1,2405.88,10,2165.29,Ramburs,Easybox,1.2,0,4.3
+100070,2025-08-27,Cluj-Napoca,20591,35.0,F,Genius,Laptopuri,4,4370.44,20,13985.39,Ramburs,Ridicare showroom,3.3,1,4.5
+100612,2025-08-27,Constanta,20698,18.0,M,Standard,TV,1,3333.0,10,2999.7,Card,Easybox,2.9,0,4.6
+101149,2025-08-27,Constanta,20599,33.0,M,Standard,Gaming,2,1811.76,20,2898.82,Ramburs,Curier,2.4,0,4.7
+100422,2025-08-27,Brasov,20670,37.0,M,Genius,Electrocasnice,2,725.34,15,1233.08,Card,Easybox,2.4,0,5.0
+100735,2025-08-27,Bucuresti,20708,46.0,M,Genius,Electrocasnice,2,1285.64,20,2057.03,Ramburs,Ridicare showroom,1.0,0,4.8
+100688,2025-08-28,Craiova,20724,42.0,M,Business,Casa si gradina,1,859.41,5,816.44,Rate online,Curier,1.0,0,4.4
+100980,2025-08-28,Iasi,20634,31.0,M,Standard,Telefoane,2,3993.33,10,7188.0,Card,Ridicare showroom,2.1,0,4.1
+101156,2025-08-28,Constanta,20736,40.0,M,Business,Electrocasnice,2,1508.69,10,2715.64,Transfer,Curier,1.9,0,4.5
+100232,2025-08-28,Bucuresti,20545,30.0,M,Genius,Laptopuri,3,2064.58,10,5574.37,Ramburs,Curier,2.0,0,5.0
+100716,2025-08-28,Timisoara,20672,34.0,F,Genius,Telefoane,2,824.71,0,1649.42,Card,Ridicare showroom,3.9,0,4.2
+101439,2025-08-28,Ploiesti,20098,,M,Business,Casa si gradina,3,418.02,20,1003.24,Transfer,Curier,2.3,0,4.6
+100466,2025-08-28,Craiova,20406,43.0,F,Standard,TV,3,1500.07,5,4275.2,Card,Easybox,3.3,0,4.9
+101229,2025-08-29,Bucuresti,20428,32.0,M,Standard,Casa si gradina,4,611.49,15,2079.08,Card,Easybox,3.5,0,3.7
+101288,2025-08-29,Constanta,20591,18.0,M,Genius,Telefoane,1,2494.92,5,2370.18,Ramburs,Curier,2.5,0,4.8
+100174,2025-08-29,Timisoara,20175,26.0,F,Business,Casa si gradina,1,266.78,20,213.42,Ramburs,Easybox,,0,3.8
+101438,2025-08-29,Constanta,20508,47.0,F,Standard,Gaming,4,451.83,10,1626.6,Card,Curier,1.0,0,4.8
+100331,2025-08-30,Cluj-Napoca,20254,47.0,M,Genius,TV,1,3073.28,5,2919.62,Card,Easybox,2.4,0,4.6
+100390,2025-08-30,Iasi,20617,35.0,F,Standard,Fashion,3,267.44,15,681.97,Transfer,Curier,3.4,0,3.8
+100533,2025-08-30,Cluj-Napoca,20521,36.0,F,Standard,Laptopuri,2,3593.12,10,6467.62,Card,Curier,2.3,0,5.0
+100011,2025-08-31,Timisoara,20188,39.0,M,Standard,Laptopuri,2,2482.01,25,3723.01,Card,Easybox,3.0,0,5.0
+100361,2025-09-01,Ploiesti,20461,27.0,M,Standard,Casa si gradina,3,857.18,5,2442.96,Ramburs,Easybox,3.0,0,5.0
+101337,2025-09-01,Craiova,20726,42.0,M,Standard,Telefoane,4,2904.36,15,9874.83,Card,Easybox,2.1,1,4.2
+101330,2025-09-02,Cluj-Napoca,20641,35.0,M,Standard,Telefoane,1,3224.51,15,2740.83,Card,Curier,4.0,0,5.0
+100682,2025-09-02,Cluj-Napoca,20018,28.0,F,Standard,Telefoane,2,4080.09,20,6528.15,Rate online,Curier,1.5,0,5.0
+100315,2025-09-02,Oradea,20234,21.0,F,Standard,Laptopuri,4,6114.7,0,24458.8,Ramburs,Easybox,3.0,0,5.0
+101174,2025-09-02,Bucuresti,20715,50.0,M,Genius,Fashion,2,278.19,20,445.1,Transfer,Curier,1.8,0,5.0
+100518,2025-09-02,Constanta,20099,45.0,F,Genius,Fashion,3,93.46,15,238.32,Card,Curier,2.1,1,4.7
+100363,2025-09-04,Bucuresti,20199,27.0,F,Genius,Electrocasnice,4,1587.85,15,5398.68,Card,Curier,1.0,0,4.7
+101017,2025-09-04,Brasov,20073,34.0,F,Business,TV,3,1783.33,15,4547.49,Card,Curier,2.8,0,5.0
+100359,2025-09-04,Craiova,20609,42.0,F,Genius,Gaming,1,838.52,20,670.81,Ramburs,Ridicare showroom,2.2,0,4.5
+100122,2025-09-04,Constanta,20741,37.0,F,Standard,TV,3,3275.66,5,9335.63,Ramburs,Curier,1.5,0,4.8
+101395,2025-09-05,Brasov,20296,42.0,M,Genius,Fashion,3,494.41,5,1409.08,Rate online,Ridicare showroom,3.0,0,5.0
+100039,2025-09-05,Iasi,20702,27.0,F,Genius,Telefoane,2,3515.77,5,6679.96,Rate online,Curier,,0,
+100284,2025-09-05,Oradea,20134,42.0,M,Standard,Telefoane,1,1068.07,10,961.26,Rate online,Easybox,3.9,0,4.0
+100297,2025-09-05,Ploiesti,20131,34.0,M,Standard,Casa si gradina,1,839.48,5,797.51,Rate online,Easybox,2.2,1,4.7
+100973,2025-09-07,Oradea,20793,34.0,F,Genius,Electrocasnice,1,1254.15,5,1191.44,Card,Ridicare showroom,1.1,0,5.0
+100403,2025-09-07,Brasov,20056,34.0,F,Genius,Fashion,2,436.49,10,785.69,Card,Curier,3.6,0,
+100186,2025-09-08,Oradea,20048,39.0,M,Standard,TV,4,2153.35,5,8182.75,Card,Easybox,2.2,0,4.6
+100575,2025-09-09,Cluj-Napoca,20171,45.0,F,Standard,Fashion,1,243.75,5,231.57,Card,Ridicare showroom,3.0,0,4.7
+100234,2025-09-09,Ploiesti,20598,29.0,M,Standard,Gaming,1,855.39,5,812.62,Rate online,Ridicare showroom,3.1,0,4.2
+100206,2025-09-09,Sibiu,20127,37.0,M,Genius,Telefoane,4,4150.53,10,14941.89,Rate online,Easybox,1.9,0,4.8
+100978,2025-09-11,Oradea,20304,37.0,F,Genius,Laptopuri,1,2803.73,5,2663.54,Card,Easybox,3.2,0,4.5
+100003,2025-09-11,Timisoara,20738,35.0,F,Business,Fashion,3,235.78,10,636.61,Rate online,Easybox,2.4,0,4.7
+101062,2025-09-11,Bucuresti,20779,51.0,F,Standard,Gaming,1,1844.03,15,1567.43,Rate online,Curier,3.1,0,4.7
+100058,2025-09-12,Iasi,20172,23.0,F,Business,Gaming,3,1420.14,10,3834.38,Ramburs,Easybox,3.3,0,4.7
+101318,2025-09-13,Brasov,20496,34.0,F,Standard,Electrocasnice,4,1095.91,5,4164.45,Transfer,Easybox,,0,5.0
+101225,2025-09-13,Bucuresti,20784,26.0,F,Standard,Telefoane,3,1121.37,10,3027.7,Rate online,Easybox,2.4,0,5.0
+100632,2025-09-13,Bucuresti,20343,37.0,M,Standard,Fashion,1,397.79,5,377.9,Ramburs,Curier,1.3,0,5.0
+101219,2025-09-15,Bucuresti,20447,46.0,F,Standard,TV,2,1248.56,0,2497.13,Ramburs,Ridicare showroom,2.4,0,4.4
+101369,2025-09-15,Iasi,20393,18.0,F,Standard,Telefoane,1,3943.63,0,3943.63,Rate online,Ridicare showroom,1.3,0,5.0
+100571,2025-09-15,Bucuresti,20335,30.0,M,Standard,Telefoane,4,3680.26,20,11776.84,Transfer,Easybox,1.6,0,4.2
+101404,2025-09-15,Bucuresti,20338,31.0,F,Genius,Telefoane,1,4189.16,5,3979.7,Ramburs,Easybox,1.0,0,5.0
+100279,2025-09-17,Craiova,20169,46.0,M,Genius,Fashion,1,225.35,10,202.81,Ramburs,Easybox,2.3,0,5.0
+100077,2025-09-17,Iasi,20121,22.0,M,Business,Telefoane,2,3434.12,5,6524.83,Card,Easybox,2.1,0,5.0
+101009,2025-09-17,Bucuresti,20188,34.0,M,Standard,TV,4,3329.66,0,13318.65,Card,Easybox,1.1,0,4.8
+100539,2025-09-17,Iasi,20467,33.0,M,Standard,Telefoane,2,2725.08,25,4087.62,Transfer,Easybox,,0,4.4
+101444,2025-09-18,Iasi,20772,27.0,M,Standard,Electrocasnice,3,560.81,15,1430.06,Card,Ridicare showroom,2.7,0,5.0
+100500,2025-09-19,Oradea,20730,38.0,M,Genius,Gaming,2,1472.17,15,2502.69,Rate online,Curier,2.3,0,4.8
+100541,2025-09-19,Constanta,20768,32.0,F,Genius,Casa si gradina,4,470.25,0,1881.0,Card,Curier,2.6,0,4.7
+100811,2025-09-20,Craiova,20475,42.0,M,Genius,Electrocasnice,4,1593.76,25,4781.29,Rate online,Curier,3.2,0,4.5
+101329,2025-09-21,Sibiu,20754,27.0,F,Standard,Telefoane,2,3506.31,5,6661.99,Card,Ridicare showroom,1.5,0,5.0
+100967,2025-09-21,Bucuresti,20250,29.0,F,Business,Casa si gradina,4,1175.67,5,4467.56,Card,Ridicare showroom,2.1,0,5.0
+101345,2025-09-22,Cluj-Napoca,20534,36.0,M,Standard,Casa si gradina,3,372.26,25,837.57,Ramburs,Curier,2.3,0,5.0
+100464,2025-09-22,Bucuresti,20404,35.0,F,Genius,Telefoane,1,1068.25,0,1068.25,Ramburs,Curier,1.4,1,4.9
+101255,2025-09-23,Iasi,20228,25.0,F,Genius,Electrocasnice,1,1452.6,0,1452.6,Ramburs,Curier,3.7,1,4.0
+101046,2025-09-23,Cluj-Napoca,20232,31.0,F,Standard,Telefoane,1,1888.53,5,1794.1,Card,Ridicare showroom,3.2,0,4.6
+101397,2025-09-23,Bucuresti,20430,40.0,M,Standard,Gaming,2,2540.08,20,4064.12,Card,Curier,1.0,1,4.4
+100819,2025-09-24,Iasi,20730,18.0,M,Business,TV,3,3185.15,10,8599.92,Card,Curier,3.2,0,4.1
+100237,2025-09-24,Bucuresti,20167,31.0,M,Standard,Gaming,4,2331.41,5,8859.35,Ramburs,Easybox,3.6,0,4.6
+100837,2025-09-25,Ploiesti,20790,33.0,F,Standard,Fashion,3,444.66,10,1200.58,Card,Easybox,1.6,0,4.8
+100438,2025-09-25,Iasi,20542,26.0,F,Standard,Gaming,2,1668.0,0,3336.01,Ramburs,Curier,2.6,0,4.7
+101161,2025-09-25,Cluj-Napoca,20160,24.0,M,Standard,Electrocasnice,1,1400.87,0,1400.87,Transfer,Curier,2.3,0,4.4
+100054,2025-09-25,Oradea,20079,27.0,F,Business,TV,2,2677.09,0,5354.18,Rate online,Curier,2.9,0,4.3
+100962,2025-09-25,Bucuresti,20067,52.0,F,Business,Laptopuri,2,5331.07,5,10129.03,Card,Easybox,1.2,0,5.0
+100865,2025-09-26,Iasi,20298,43.0,M,Genius,Electrocasnice,4,1181.52,5,4489.77,Rate online,Easybox,2.2,0,4.9
+100741,2025-09-26,Timisoara,20366,47.0,M,Standard,Electrocasnice,1,721.09,10,648.98,Ramburs,Curier,2.5,0,4.9
+101070,2025-09-27,Iasi,20141,42.0,M,Business,Laptopuri,3,6976.89,10,18837.6,Transfer,Easybox,2.8,0,4.7
+101437,2025-09-27,Sibiu,20586,29.0,F,Standard,Telefoane,4,1689.86,0,6759.44,Transfer,Curier,1.6,0,4.9
+100319,2025-09-27,Craiova,20015,27.0,F,Genius,Telefoane,2,2347.02,20,3755.23,Card,Curier,2.9,0,5.0
+100680,2025-09-28,Timisoara,20646,24.0,M,Standard,Laptopuri,3,6842.81,0,20528.44,Ramburs,Easybox,1.0,0,5.0
+101426,2025-09-28,Craiova,20423,31.0,M,Business,Laptopuri,4,4866.91,0,19467.63,Card,Easybox,2.1,0,4.4
+100239,2025-09-28,Bucuresti,20697,54.0,M,Standard,Electrocasnice,4,1014.12,25,3042.35,Card,Easybox,2.8,0,4.4
+100929,2025-09-29,Ploiesti,20046,40.0,F,Genius,Gaming,3,1734.33,0,5202.98,Card,Curier,3.3,0,4.1
+101258,2025-09-29,Brasov,20356,39.0,M,Standard,Fashion,3,373.34,15,952.02,Ramburs,Easybox,2.5,0,4.7
+100373,2025-10-02,Timisoara,20224,26.0,M,Business,Laptopuri,4,6925.23,20,22160.74,Card,Curier,2.4,0,4.8
+101029,2025-10-03,Oradea,20112,55.0,M,Standard,TV,2,4516.35,5,8581.07,Card,Curier,1.6,0,4.7
+100729,2025-10-04,Bucuresti,20084,31.0,M,Standard,Laptopuri,1,2001.51,20,1601.21,Card,Easybox,2.4,0,5.0
+100219,2025-10-05,Bucuresti,20094,,F,Standard,Casa si gradina,1,956.02,10,860.42,Ramburs,Curier,1.3,0,5.0
+100010,2025-10-05,Craiova,20389,,M,Standard,Laptopuri,1,5675.06,0,5675.06,Rate online,Curier,1.0,0,5.0
+101285,2025-10-05,Bucuresti,20032,35.0,F,Standard,Casa si gradina,1,381.62,10,343.46,Card,Curier,2.5,0,4.2
+101120,2025-10-05,Oradea,20442,,F,Standard,Casa si gradina,3,1272.79,10,3436.55,Transfer,Easybox,4.1,1,4.6
+100784,2025-10-05,Cluj-Napoca,20198,50.0,M,Standard,Gaming,3,1903.88,10,5140.47,Ramburs,Curier,1.8,0,4.5
+100949,2025-10-06,Craiova,20206,18.0,M,Business,Fashion,2,324.85,10,584.73,Rate online,Easybox,2.5,0,5.0
+100018,2025-10-07,Bucuresti,20103,,F,Business,Electrocasnice,1,1545.06,5,1467.81,Card,Curier,1.1,0,5.0
+100989,2025-10-07,Iasi,20384,49.0,M,Standard,Laptopuri,2,2376.27,0,4752.54,Card,Curier,2.1,0,5.0
+100215,2025-10-07,Bucuresti,20151,36.0,F,Standard,TV,3,2405.28,5,6855.05,Card,Ridicare showroom,1.0,1,4.5
+101184,2025-10-08,Iasi,20749,40.0,F,Standard,Telefoane,2,2655.93,5,5046.26,Rate online,Ridicare showroom,2.3,1,4.5
+101365,2025-10-09,Iasi,20163,30.0,F,Standard,Gaming,4,1224.9,0,4899.61,Rate online,Easybox,2.7,0,4.4
+100311,2025-10-09,Constanta,20754,33.0,M,Genius,Gaming,2,772.56,25,1158.85,Card,Easybox,2.5,1,4.0
+100719,2025-10-09,Brasov,20603,41.0,M,Standard,TV,1,4989.97,25,3742.48,Rate online,Curier,3.8,0,4.4
+100604,2025-10-10,Craiova,20364,18.0,F,Standard,TV,2,4947.63,0,9895.26,Ramburs,Curier,1.3,0,4.8
+100280,2025-10-10,Iasi,20687,18.0,M,Business,Fashion,2,276.41,20,442.26,Card,Ridicare showroom,3.1,0,4.5
+100429,2025-10-11,Constanta,20028,36.0,F,Genius,Electrocasnice,3,373.05,15,951.27,Card,Ridicare showroom,3.6,0,4.6
+100139,2025-10-11,Constanta,20542,33.0,M,Genius,Fashion,1,183.27,20,146.61,Card,Ridicare showroom,2.3,0,4.5
+100990,2025-10-12,Oradea,20193,21.0,F,Standard,Fashion,1,335.64,10,302.07,Ramburs,Ridicare showroom,2.7,1,4.8
+100345,2025-10-12,Iasi,20252,29.0,M,Standard,Fashion,1,150.29,5,142.78,Transfer,Easybox,1.6,0,4.8
+100098,2025-10-12,Bucuresti,20148,44.0,M,Standard,Electrocasnice,4,569.33,15,1935.71,Card,Easybox,1.4,0,4.5
+100894,2025-10-13,Cluj-Napoca,20665,33.0,M,Standard,Electrocasnice,3,363.67,0,1091.01,Card,Curier,1.5,0,5.0
+100901,2025-10-13,Cluj-Napoca,20282,28.0,F,Standard,Gaming,1,1651.65,20,1321.32,Ramburs,Curier,1.1,0,5.0
+100328,2025-10-13,Ploiesti,20760,27.0,F,Standard,Gaming,3,1381.74,10,3730.7,Ramburs,Ridicare showroom,3.4,0,5.0
+100702,2025-10-14,Timisoara,20311,30.0,M,Standard,Telefoane,1,3967.09,25,2975.32,Rate online,Easybox,3.3,0,4.9
+100064,2025-10-14,Bucuresti,20683,35.0,M,Standard,Fashion,1,461.62,0,461.62,Ramburs,Ridicare showroom,1.6,0,4.8
+100253,2025-10-14,Timisoara,20502,44.0,M,Business,Laptopuri,2,6417.91,20,10268.65,Card,Curier,1.7,0,5.0
+100832,2025-10-14,Sibiu,20569,20.0,F,Standard,Gaming,1,1135.33,15,965.03,Ramburs,Curier,2.0,0,
+100890,2025-10-15,Ploiesti,20668,44.0,M,Standard,TV,4,1487.45,5,5652.3,Rate online,Easybox,3.4,0,4.3
+100009,2025-10-16,Ploiesti,20178,31.0,M,Standard,Electrocasnice,1,619.37,20,495.5,Card,Curier,2.4,0,4.4
+100891,2025-10-16,Timisoara,20385,19.0,F,Business,Telefoane,1,2690.89,5,2556.35,Ramburs,Curier,1.9,0,5.0
+100123,2025-10-16,Cluj-Napoca,20301,25.0,F,Business,Electrocasnice,4,1362.43,0,5449.7,Ramburs,Easybox,3.1,0,4.3
+101473,2025-10-16,Brasov,20116,47.0,F,Standard,Electrocasnice,1,510.23,0,510.23,Card,Easybox,2.9,0,4.8
+100806,2025-10-17,Oradea,20507,32.0,M,Standard,Electrocasnice,3,755.8,15,1927.3,Transfer,Easybox,1.2,0,5.0
+101019,2025-10-17,Timisoara,20419,,F,Standard,Electrocasnice,2,1035.77,5,1967.96,Ramburs,Easybox,3.1,0,4.7
+100525,2025-10-18,Bucuresti,20653,20.0,M,Standard,Electrocasnice,2,920.68,5,1749.3,Card,Ridicare showroom,2.6,0,5.0
+101366,2025-10-20,Timisoara,20297,23.0,M,Standard,Gaming,2,541.06,20,865.7,Rate online,Curier,2.6,0,4.8
+101151,2025-10-20,Sibiu,20326,50.0,M,Standard,Electrocasnice,3,1591.37,10,4296.71,Card,Easybox,2.2,0,4.4
+101362,2025-10-21,Bucuresti,20080,26.0,M,Standard,Laptopuri,3,4531.47,10,12234.98,Card,Ridicare showroom,,0,4.0
+100028,2025-10-21,Bucuresti,20488,41.0,F,Genius,Electrocasnice,3,948.01,0,2844.02,Card,Curier,1.2,0,4.7
+100113,2025-10-21,Oradea,20156,32.0,M,Genius,Telefoane,2,3355.84,15,5704.93,Card,Curier,1.7,0,4.7
+101267,2025-10-22,Timisoara,20279,34.0,M,Business,Telefoane,4,2147.48,10,7730.94,Ramburs,Easybox,4.8,0,4.0
+100860,2025-10-22,Craiova,20729,32.0,F,Standard,Gaming,4,602.8,25,1808.41,Ramburs,Ridicare showroom,1.1,0,4.7
+100706,2025-10-22,Brasov,20125,36.0,M,Standard,Gaming,1,1630.94,5,1549.4,Rate online,Curier,3.1,0,4.4
+101085,2025-10-23,Cluj-Napoca,20046,46.0,M,Genius,Casa si gradina,3,105.06,5,299.43,Card,Easybox,1.1,0,5.0
+100491,2025-10-24,Craiova,20482,33.0,F,Genius,TV,4,1553.61,15,5282.27,Card,Curier,2.9,0,4.9
+100209,2025-10-25,Ploiesti,20670,23.0,M,Business,Electrocasnice,2,1444.42,0,2888.85,Card,Easybox,1.3,0,
+101123,2025-10-25,Sibiu,20193,36.0,F,Business,Fashion,3,175.9,15,448.55,Card,Curier,2.5,0,4.2
+100940,2025-10-25,Iasi,20216,40.0,F,Standard,Electrocasnice,4,1295.15,15,4403.51,Card,Easybox,3.8,1,3.9
+101038,2025-10-25,Brasov,20752,50.0,F,Standard,Laptopuri,3,3761.87,15,9592.76,Card,Easybox,2.9,0,4.4
+101354,2025-10-26,Bucuresti,20558,32.0,M,Genius,Telefoane,2,1687.1,10,3036.77,Ramburs,Ridicare showroom,1.1,1,4.4
+100471,2025-10-26,Cluj-Napoca,20037,27.0,F,Genius,Laptopuri,1,3423.51,5,3252.34,Card,Curier,2.5,0,4.7
+100596,2025-10-26,Bucuresti,20043,34.0,F,Standard,Telefoane,2,1767.81,25,2651.71,Card,Easybox,1.6,1,4.4
+100961,2025-10-27,Bucuresti,20046,41.0,F,Standard,Gaming,2,2301.52,15,3912.58,Transfer,Curier,3.4,0,4.2
+100260,2025-10-28,Iasi,20408,21.0,F,Standard,Gaming,4,2416.46,10,8699.25,Transfer,Easybox,1.0,0,4.9
+100757,2025-10-29,Cluj-Napoca,20618,33.0,M,Genius,Telefoane,3,3866.25,10,10438.88,Card,Curier,1.4,0,4.9
+100977,2025-10-30,Bucuresti,20498,51.0,M,Genius,Gaming,4,586.07,15,1992.63,Transfer,Curier,2.2,0,5.0
+101078,2025-10-30,Bucuresti,20669,33.0,F,Genius,Gaming,1,2268.57,10,2041.71,Rate online,Easybox,1.4,0,4.9
+100196,2025-10-31,Bucuresti,20098,27.0,F,Business,Telefoane,2,2435.43,20,3896.7,Card,Easybox,3.1,0,4.7
+101117,2025-11-01,Iasi,20514,46.0,M,Standard,Electrocasnice,3,596.85,5,1701.03,Ramburs,Easybox,3.1,0,4.7
+101287,2025-11-02,Bucuresti,20080,31.0,F,Standard,Laptopuri,3,5371.62,20,12891.88,Card,Easybox,2.0,0,5.0
+100291,2025-11-02,Brasov,20443,44.0,M,Standard,Fashion,2,401.31,10,722.36,Card,Ridicare showroom,2.5,0,4.6
+100056,2025-11-02,Iasi,20601,33.0,F,Standard,Fashion,4,400.53,0,1602.1,Card,Ridicare showroom,2.3,0,4.5
+101113,2025-11-02,Timisoara,20425,29.0,F,Standard,Gaming,4,1408.17,5,5351.04,Card,Curier,1.0,0,4.4
+100985,2025-11-03,Craiova,20411,32.0,M,Standard,Electrocasnice,4,1369.66,20,4382.92,Rate online,Ridicare showroom,1.8,0,
+100445,2025-11-03,Timisoara,20063,31.0,M,Genius,Telefoane,1,3550.34,5,3372.82,Rate online,Ridicare showroom,3.1,0,4.3
+100778,2025-11-04,Cluj-Napoca,20195,51.0,M,Standard,Telefoane,2,1300.2,15,2210.33,Transfer,Easybox,2.8,0,4.1
+100409,2025-11-05,Constanta,20564,22.0,M,Standard,Electrocasnice,3,1353.44,10,3654.29,Card,Ridicare showroom,1.5,0,
+100130,2025-11-06,Bucuresti,20740,39.0,F,Genius,Gaming,2,1213.61,10,2184.51,Ramburs,Curier,1.5,0,
+101293,2025-11-06,Iasi,20445,33.0,F,Standard,Gaming,2,1988.6,5,3778.35,Card,Ridicare showroom,2.7,0,4.6
+101387,2025-11-07,Timisoara,20399,33.0,M,Genius,TV,4,1296.92,0,5187.67,Transfer,Easybox,2.4,0,4.3
+101107,2025-11-08,Sibiu,20118,52.0,F,Business,Electrocasnice,1,1117.75,10,1005.97,Card,Ridicare showroom,2.2,0,
+100114,2025-11-08,Iasi,20329,42.0,F,Standard,Gaming,3,1139.05,5,3246.28,Transfer,Easybox,3.4,0,4.7
+101253,2025-11-08,Timisoara,20478,33.0,M,Genius,Electrocasnice,4,1396.73,15,4748.88,Transfer,Curier,2.2,0,4.9
+101396,2025-11-08,Ploiesti,20744,45.0,M,Business,Electrocasnice,1,460.55,20,368.44,Transfer,Curier,2.4,0,4.4
+100447,2025-11-09,Brasov,20774,40.0,F,Standard,Casa si gradina,2,361.75,0,723.51,Rate online,Ridicare showroom,2.2,0,4.8
+100650,2025-11-09,Constanta,20442,35.0,F,Standard,Electrocasnice,3,466.59,15,1189.8,Transfer,Easybox,1.0,0,5.0
+100353,2025-11-10,Brasov,20416,24.0,M,Standard,Gaming,1,1425.49,10,1282.94,Rate online,Ridicare showroom,1.3,0,5.0
+100558,2025-11-11,Constanta,20455,24.0,F,Standard,Gaming,2,1365.96,5,2595.33,Card,Curier,1.4,0,5.0
+100534,2025-11-11,Iasi,20717,38.0,M,Genius,TV,1,2885.12,0,2885.12,Card,Curier,3.5,0,4.7
+101463,2025-11-11,Craiova,20797,34.0,M,Business,Telefoane,1,872.82,25,654.61,Rate online,Curier,2.1,0,
+100443,2025-11-11,Timisoara,20289,36.0,M,Standard,TV,3,2855.72,10,7710.45,Rate online,Ridicare showroom,3.4,0,4.7
+100360,2025-11-11,Brasov,20448,53.0,M,Genius,Gaming,3,867.75,10,2342.92,Ramburs,Ridicare showroom,2.7,0,4.7
+100536,2025-11-13,Ploiesti,20419,31.0,F,Standard,Telefoane,4,3396.44,0,13585.74,Transfer,Easybox,3.6,0,4.9
+100877,2025-11-13,Sibiu,20278,40.0,M,Standard,Laptopuri,2,6334.94,20,10135.91,Rate online,Ridicare showroom,2.3,0,4.1
+100118,2025-11-13,Brasov,20243,45.0,F,Standard,TV,1,3484.67,5,3310.44,Card,Easybox,1.6,0,4.9
+100795,2025-11-14,Iasi,20185,51.0,M,Genius,Electrocasnice,3,723.91,5,2063.13,Card,Curier,2.3,0,4.8
+101036,2025-11-15,Brasov,20512,35.0,M,Standard,TV,1,3542.42,20,2833.93,Card,Ridicare showroom,1.7,0,5.0
+100641,2025-11-15,Bucuresti,20439,51.0,F,Genius,TV,2,4782.02,5,9085.83,Ramburs,Ridicare showroom,2.4,1,4.4
+100720,2025-11-15,Timisoara,20337,44.0,M,Standard,Casa si gradina,3,509.13,5,1451.03,Card,Easybox,2.0,1,4.6
+101233,2025-11-16,Oradea,20186,26.0,M,Genius,Telefoane,2,2553.66,5,4851.95,Card,Curier,1.0,0,5.0
+101181,2025-11-16,Ploiesti,20187,31.0,F,Standard,Fashion,2,416.24,15,707.61,Rate online,Curier,2.3,0,4.9
+100410,2025-11-19,Iasi,20562,,F,Genius,Casa si gradina,4,1260.97,5,4791.68,Card,Ridicare showroom,2.4,0,4.3
+100900,2025-11-20,Constanta,20414,35.0,M,Standard,Gaming,4,1554.85,10,5597.46,Ramburs,Curier,3.1,0,5.0
+100699,2025-11-21,Ploiesti,20653,39.0,M,Standard,TV,2,2234.23,10,4021.61,Card,Curier,2.5,0,4.3
+100433,2025-11-21,Bucuresti,20027,21.0,M,Standard,TV,2,4306.59,15,7321.21,Card,Curier,1.6,1,4.8
+101121,2025-11-22,Ploiesti,20482,29.0,M,Genius,TV,3,4709.91,10,12716.75,Ramburs,Curier,1.3,0,5.0
+100415,2025-11-22,Timisoara,20638,38.0,M,Business,Electrocasnice,1,537.55,10,483.79,Card,Curier,1.5,0,4.8
+101457,2025-11-23,Brasov,20348,38.0,M,Business,Telefoane,3,1080.99,0,3242.98,Card,Curier,4.6,0,4.6
+100522,2025-11-23,Oradea,20661,18.0,F,Standard,Laptopuri,1,2365.07,10,2128.56,Card,Easybox,1.0,1,4.4
+100838,2025-11-23,Constanta,20296,53.0,M,Genius,Casa si gradina,1,580.44,20,464.35,Card,Easybox,2.1,0,4.6
+100136,2025-11-24,Brasov,20440,39.0,M,Standard,Electrocasnice,1,864.8,0,864.8,Rate online,Easybox,2.3,0,4.6
+101261,2025-11-24,Constanta,20521,19.0,F,Standard,Electrocasnice,1,1165.98,5,1107.68,Ramburs,Curier,2.1,0,5.0
+101180,2025-11-24,Ploiesti,20152,18.0,M,Business,Telefoane,2,1763.1,5,3349.89,Card,Curier,3.3,1,4.3
+101246,2025-11-25,Iasi,20288,29.0,M,Genius,Telefoane,2,3396.22,5,6452.81,Card,Curier,2.5,0,4.8
+101451,2025-11-25,Bucuresti,20687,18.0,F,Business,Fashion,4,144.5,5,549.11,Card,Curier,2.6,0,4.7
+100451,2025-11-25,Ploiesti,20791,,F,Standard,Electrocasnice,4,1539.91,5,5851.66,Rate online,Curier,2.0,0,5.0
+100553,2025-11-26,Cluj-Napoca,20552,42.0,M,Standard,Telefoane,1,2174.28,25,1630.71,Transfer,Ridicare showroom,2.0,0,4.7
+100863,2025-11-27,Bucuresti,20135,29.0,M,Standard,Fashion,1,280.61,15,238.52,Card,Curier,1.7,0,4.5
+100309,2025-11-27,Cluj-Napoca,20168,27.0,M,Standard,Telefoane,2,2013.43,10,3624.17,Card,Easybox,2.5,0,4.7
+100094,2025-11-28,Constanta,20305,43.0,M,Genius,Laptopuri,2,3894.97,10,7010.95,Card,Ridicare showroom,2.6,0,4.5
+101417,2025-11-28,Brasov,20355,45.0,F,Genius,Gaming,4,823.68,5,3129.98,Ramburs,Curier,3.7,0,4.4
+100921,2025-11-29,Timisoara,20370,29.0,M,Standard,Electrocasnice,2,504.8,0,1009.61,Rate online,Curier,2.1,0,4.2
+100646,2025-12-01,Craiova,20470,33.0,F,Standard,Fashion,3,470.28,10,1269.76,Transfer,Easybox,2.4,0,4.9
+100295,2025-12-01,Timisoara,20425,22.0,F,Standard,Fashion,1,462.11,10,415.9,Rate online,Easybox,2.1,0,5.0
+101432,2025-12-02,Bucuresti,20690,29.0,M,Standard,Gaming,4,737.95,10,2656.61,Transfer,Easybox,1.4,0,5.0
+101148,2025-12-03,Timisoara,20389,33.0,F,Standard,Fashion,2,415.47,10,747.85,Ramburs,Easybox,3.0,1,4.3
+100414,2025-12-03,Constanta,20535,35.0,F,Business,Casa si gradina,1,814.34,10,732.91,Rate online,Curier,2.1,0,4.7
+100376,2025-12-03,Timisoara,20199,23.0,F,Standard,Electrocasnice,4,1348.06,0,5392.24,Rate online,Easybox,2.0,0,4.8
+100187,2025-12-03,Cluj-Napoca,20042,32.0,M,Standard,Laptopuri,2,4414.95,5,8388.4,Card,Easybox,2.1,0,4.0
+101061,2025-12-05,Bucuresti,20377,35.0,M,Standard,Casa si gradina,2,902.97,10,1625.35,Ramburs,Ridicare showroom,1.9,0,4.9
+100780,2025-12-05,Oradea,20219,35.0,F,Business,Fashion,2,352.33,10,634.19,Card,Easybox,1.6,1,4.1
+100580,2025-12-05,Bucuresti,20310,44.0,M,Standard,Laptopuri,2,1961.56,20,3138.5,Card,Easybox,1.6,0,5.0
+100127,2025-12-06,Iasi,20437,49.0,F,Standard,Telefoane,1,1874.71,0,1874.71,Ramburs,Curier,1.7,0,4.8
+101458,2025-12-07,Ploiesti,20098,33.0,F,Standard,Laptopuri,3,1861.41,20,4467.38,Ramburs,Ridicare showroom,2.0,0,4.7
+100892,2025-12-07,Brasov,20760,45.0,M,Genius,Casa si gradina,2,1082.9,0,2165.8,Transfer,Curier,1.0,0,4.7
+101325,2025-12-08,Iasi,20160,37.0,F,Standard,Telefoane,2,4128.8,25,6193.2,Ramburs,Easybox,1.7,0,4.7
+100771,2025-12-08,Bucuresti,20018,51.0,F,Standard,Telefoane,3,2827.11,0,8481.32,Card,Ridicare showroom,2.9,0,4.9
+101394,2025-12-08,Craiova,20222,45.0,F,Genius,Electrocasnice,2,1112.86,20,1780.58,Card,Easybox,1.5,0,4.8
+101491,2025-12-08,Iasi,20473,34.0,F,Standard,Electrocasnice,1,1338.58,0,1338.58,Rate online,Ridicare showroom,3.3,0,4.4
+100862,2025-12-08,Craiova,20243,36.0,F,Genius,TV,3,1407.0,5,4009.95,Card,Ridicare showroom,3.2,0,4.6
+101273,2025-12-08,Bucuresti,20752,41.0,F,Standard,Laptopuri,3,6414.6,20,15395.04,Rate online,Curier,1.3,0,5.0
+100204,2025-12-08,Brasov,20755,38.0,M,Standard,Electrocasnice,1,1147.78,15,975.61,Card,Easybox,2.0,1,4.6
+101146,2025-12-09,Cluj-Napoca,20064,39.0,F,Standard,Telefoane,2,3761.98,10,6771.57,Rate online,Curier,2.9,0,4.5
+101203,2025-12-09,Bucuresti,20089,36.0,M,Standard,Fashion,2,242.9,5,461.52,Rate online,Ridicare showroom,1.1,1,4.7
+101487,2025-12-10,Iasi,20214,35.0,F,Genius,Casa si gradina,4,178.92,5,679.89,Card,Curier,3.0,0,4.5
+101014,2025-12-10,Bucuresti,20176,51.0,M,Business,Casa si gradina,2,225.78,10,406.4,Ramburs,Curier,1.7,0,4.7
+100143,2025-12-10,Bucuresti,20195,26.0,M,Standard,Casa si gradina,3,708.7,10,1913.49,Card,Easybox,2.1,0,4.6
+101063,2025-12-10,Ploiesti,20033,32.0,F,Standard,Telefoane,4,3262.91,10,11746.47,Card,Ridicare showroom,1.9,0,4.9
+101140,2025-12-12,Cluj-Napoca,20438,38.0,M,Business,TV,2,1993.53,25,2990.3,Card,Easybox,2.4,1,4.5
+100856,2025-12-12,Bucuresti,20466,32.0,M,Standard,Gaming,4,2119.48,5,8054.04,Card,Easybox,2.6,0,4.8
+101335,2025-12-13,Constanta,20163,44.0,F,Standard,Casa si gradina,2,989.0,20,1582.4,Card,Easybox,1.7,0,4.8
+100368,2025-12-14,Craiova,20351,42.0,F,Standard,TV,1,2015.44,20,1612.35,Card,Curier,2.2,0,4.5
+100687,2025-12-14,Timisoara,20171,43.0,M,Business,Laptopuri,1,6054.78,20,4843.83,Card,Easybox,2.5,0,4.8
+101370,2025-12-15,Brasov,20332,34.0,F,Standard,Laptopuri,1,1988.36,10,1789.52,Rate online,Easybox,3.9,0,4.9
+100384,2025-12-15,Cluj-Napoca,20138,38.0,M,Standard,Gaming,1,2010.56,10,1809.5,Card,Easybox,2.4,0,4.4
+100842,2025-12-15,Sibiu,20583,35.0,F,Genius,Fashion,4,109.04,10,392.54,Rate online,Curier,3.5,0,4.9
+100487,2025-12-16,Bucuresti,20665,49.0,M,Standard,Gaming,4,856.05,10,3081.78,Ramburs,Ridicare showroom,1.0,0,5.0
+100670,2025-12-16,Bucuresti,20274,57.0,F,Standard,Laptopuri,2,4413.06,10,7943.51,Ramburs,Curier,2.0,0,4.3
+100645,2025-12-18,Ploiesti,20250,40.0,F,Standard,TV,4,2433.84,5,9248.59,Rate online,Curier,2.7,0,4.9
+100033,2025-12-19,Constanta,20207,18.0,F,Standard,Telefoane,4,2535.89,20,8114.84,Transfer,Easybox,3.1,0,4.5
+100111,2025-12-19,Brasov,20774,37.0,F,Standard,Laptopuri,4,3115.78,10,11216.81,Card,Easybox,1.5,0,4.8
+100934,2025-12-20,Bucuresti,20453,29.0,M,Genius,Fashion,3,215.43,15,549.36,Ramburs,Curier,2.4,0,5.0
+100943,2025-12-20,Bucuresti,20569,24.0,M,Standard,Telefoane,3,1248.9,15,3184.69,Card,Curier,1.0,0,5.0
+100739,2025-12-20,Cluj-Napoca,20126,18.0,M,Standard,Laptopuri,2,3715.39,5,7059.24,Card,Ridicare showroom,1.5,0,4.9
+101380,2025-12-20,Ploiesti,20109,28.0,F,Genius,Laptopuri,2,1805.15,25,2707.72,Card,Easybox,2.2,0,4.6
+101442,2025-12-21,Timisoara,20143,30.0,F,Standard,Electrocasnice,3,628.1,15,1601.66,Transfer,Ridicare showroom,2.9,0,5.0
+100959,2025-12-21,Iasi,20599,20.0,M,Genius,Gaming,2,891.92,0,1783.84,Ramburs,Curier,2.8,0,4.0
+100825,2025-12-22,Cluj-Napoca,20206,41.0,M,Genius,Fashion,3,190.35,20,456.83,Card,Ridicare showroom,2.9,0,5.0
+101381,2025-12-22,Constanta,20137,35.0,M,Standard,Laptopuri,3,2641.72,5,7528.9,Ramburs,Ridicare showroom,1.4,0,5.0
+100312,2025-12-22,Timisoara,20219,37.0,F,Standard,Laptopuri,2,4093.01,15,6958.11,Ramburs,Ridicare showroom,1.1,0,4.7
+101353,2025-12-22,Craiova,20164,32.0,F,Genius,Telefoane,2,3515.67,0,7031.33,Rate online,Easybox,1.7,0,4.6
+100366,2025-12-24,Iasi,20502,32.0,M,Standard,Laptopuri,2,6271.85,5,11916.51,Rate online,Curier,2.5,0,4.8
+100063,2025-12-24,Bucuresti,20241,24.0,F,Business,Gaming,2,2340.98,10,4213.77,Ramburs,Curier,1.8,0,5.0
+101425,2025-12-24,Cluj-Napoca,20499,23.0,M,Business,Laptopuri,4,2111.95,0,8447.81,Transfer,Easybox,1.9,0,4.9
+100772,2025-12-25,Constanta,20446,38.0,F,Standard,Gaming,3,1689.23,10,4560.93,Transfer,Curier,3.1,0,4.8
+100679,2025-12-25,Iasi,20631,30.0,F,Standard,Electrocasnice,4,670.9,5,2549.43,Card,Ridicare showroom,1.1,0,5.0
+101132,2025-12-25,Iasi,20492,23.0,F,Genius,Gaming,4,1416.93,10,5100.94,Ramburs,Easybox,1.7,1,5.0
+101402,2025-12-26,Bucuresti,20790,47.0,M,Standard,Electrocasnice,4,1514.05,0,6056.22,Card,Curier,3.3,0,4.4
+100156,2025-12-26,Oradea,20260,24.0,M,Genius,TV,3,2808.19,15,7160.89,Ramburs,Easybox,2.3,0,4.4
+101266,2025-12-26,Bucuresti,20007,38.0,F,Genius,Fashion,3,476.82,5,1358.93,Card,Ridicare showroom,1.3,1,4.9
+100628,2025-12-26,Timisoara,20604,25.0,M,Business,Electrocasnice,3,759.9,5,2165.73,Ramburs,Curier,2.1,0,4.6
+100446,2025-12-27,Cluj-Napoca,20007,18.0,F,Standard,TV,4,4902.75,10,17649.89,Card,Ridicare showroom,1.7,0,5.0
+101443,2025-12-27,Brasov,20623,22.0,M,Standard,Electrocasnice,3,1368.59,0,4105.78,Card,Curier,4.3,0,4.4
+101066,2025-12-28,Bucuresti,20634,21.0,M,Genius,Casa si gradina,2,614.88,0,1229.77,Ramburs,Ridicare showroom,2.7,0,4.6
+100255,2025-12-28,Oradea,20306,27.0,F,Standard,Telefoane,2,1793.39,10,3228.09,Ramburs,Curier,2.6,0,4.8
+101041,2025-12-29,Cluj-Napoca,20033,18.0,F,Business,Electrocasnice,3,983.99,10,2656.77,Card,Easybox,2.1,0,4.5
+100513,2025-12-29,Bucuresti,20666,40.0,F,Standard,Electrocasnice,1,524.73,5,498.5,Rate online,Easybox,1.5,0,5.0
+100537,2025-12-30,Cluj-Napoca,20085,37.0,M,Business,Gaming,2,2464.65,20,3943.44,Card,Easybox,1.8,0,4.5
+100852,2025-12-30,Iasi,20190,28.0,F,Genius,Telefoane,3,3658.43,20,8780.24,Card,Curier,2.1,0,4.2
+101479,2025-12-30,Cluj-Napoca,20500,21.0,M,Genius,Gaming,4,1932.91,5,7345.05,Rate online,Easybox,3.2,0,4.6
+100511,2025-12-30,Bucuresti,20115,46.0,F,Standard,Electrocasnice,2,409.22,25,613.82,Card,Ridicare showroom,3.2,0,4.8
+100866,2025-12-31,Oradea,20248,36.0,M,Standard,Casa si gradina,4,990.78,5,3764.96,Card,Curier,2.7,0,4.6
