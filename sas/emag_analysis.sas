@@ -1,7 +1,9 @@
-/* Proiect Pachete Software - analiza eMAG */
+/* Proiect Pachete Software - analiza eMAG
+   Varianta simplificata pentru prezentare: 8 facilitati SAS clare. */
 
 filename emagcsv "..\\data\\emag_orders.csv";
 
+/* 1. Crearea unui set de date SAS dintr-un fisier extern CSV */
 proc import datafile=emagcsv
     out=work.emag_raw
     dbms=csv
@@ -9,6 +11,7 @@ proc import datafile=emagcsv
     guessingrows=max;
 run;
 
+/* 2. Crearea si folosirea formatelor definite de utilizator */
 proc format;
     value agegrp
         low - <25 = '18-24'
@@ -21,6 +24,8 @@ proc format;
         1 = 'Cu retur';
 run;
 
+/* 3. Procesare conditionala a datelor si tratarea valorilor lipsa */
+/* 4. Utilizarea functiilor SAS: missing(), month() */
 data work.emag_clean;
     set work.emag_raw;
     format customer_age agegrp. returned returnfmt.;
@@ -33,15 +38,18 @@ data work.emag_clean;
     else if order_value >= 1500 then sales_level = 'Mediu';
     else sales_level = 'Scazut';
 
+    order_month = month(order_date);
     net_value = order_value * (1 - returned * 0.15);
 run;
 
+/* 5. Crearea de subseturi de date */
 data work.electronics work.other_categories;
     set work.emag_clean;
     if product_category in ('Telefoane', 'Laptopuri', 'TV', 'Gaming') then output work.electronics;
     else output work.other_categories;
 run;
 
+/* Set auxiliar pentru clasificarea oraselor */
 data work.city_targets;
     length city $20 region_type $15;
     input city $ region_type $;
@@ -59,6 +67,7 @@ Oradea Regional
 ;
 run;
 
+/* 6. Combinarea seturilor de date prin PROC SQL */
 proc sql;
     create table work.emag_joined as
     select a.*, b.region_type
@@ -67,16 +76,7 @@ proc sql;
     on a.city = b.city;
 quit;
 
-data work.array_flags;
-    set work.emag_joined;
-    array indicators[3] discount_pct delivery_time_days rating;
-    score_sum = 0;
-    do i = 1 to dim(indicators);
-        score_sum + indicators[i];
-    end;
-    drop i;
-run;
-
+/* 7. Proceduri pentru raportare si statistici descriptive */
 proc means data=work.emag_joined mean sum maxdec=2;
     class city product_category;
     var order_value net_value delivery_time_days rating;
@@ -86,20 +86,13 @@ proc freq data=work.emag_joined;
     tables returned*delivery_type loyalty_tier*product_category / norow nocol nopercent;
 run;
 
-proc report data=work.emag_joined nowd;
-    columns city product_category order_value returned rating;
-    define city / group;
-    define product_category / group;
-    define order_value / analysis mean;
-    define returned / analysis n;
-    define rating / analysis mean;
+proc print data=work.electronics(obs=20) noobs;
+    var order_id city product_category order_value sales_level returned rating;
+    title "Primele 20 de comenzi din categoria electronice";
 run;
 
+/* 8. Generarea de grafice */
 proc sgplot data=work.emag_joined;
     vbar product_category / response=order_value stat=sum;
     title "Vanzari totale pe categorii";
-run;
-
-proc corr data=work.emag_joined;
-    var order_value discount_pct delivery_time_days rating customer_age;
 run;

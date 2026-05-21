@@ -4,7 +4,7 @@
 
 1. Aplicatie `Streamlit` cu structura multi-pagina
 2. Widget-uri pentru filtrarea interactiva a datelor
-3. Import fișier `csv` si `json` prin `pandas`
+3. Import fisier `csv` si `json` prin `pandas`
 4. Tratarea valorilor lipsa
 5. Scalarea si codificarea variabilelor categoriale
 6. Prelucrari statistice, grupare si agregare in `pandas`
@@ -18,11 +18,9 @@
 
 1. Crearea unui set de date SAS din fisier extern
 2. Crearea si folosirea de formate definite de utilizator
-3. Procesarea iterativa si conditionala a datelor
+3. Procesarea conditionala a datelor si tratarea valorilor lipsa
 4. Crearea de subseturi de date
 5. Utilizarea de functii SAS
 6. Combinarea seturilor de date prin `PROC SQL`
-7. Utilizarea de masive
-8. Proceduri pentru raportare
-9. Proceduri statistice
-10. Generarea de grafice
+7. Proceduri pentru raportare si statistici descriptive
+8. Generarea de grafice
